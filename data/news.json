@@ -1,7 +1,28 @@
 {
- "updated": "2026-11-28T08:01:56Z",
+ "updated": "2026-11-28T16:58:06Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "765ab0a36bed52",
+   "date": "2026-11-28T14:00:00Z",
+   "addedAt": "2026-11-28T16:57:48Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+   "title_en": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+   "summary_en": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+   "pending": false,
+   "title_ru": "Sakana AI: домашние модели для конкурентоспособности Японии",
+   "simple": "Компания Sakana AI хочет укрепить промышленную конкурентоспособность Японии, разрабатывая собственные модели искусственного интеллекта. Это важно, потому что такие модели могут снизить зависимость от иностранных технологий.",
+   "term": "",
+   "use": [
+    "Следите за появлением новых японских AI‑продуктов и оцените их потенциал для вашего бизнеса.",
+    "Если вы работаете в сфере промышленности, изучите, как локальные модели могут улучшить автоматизацию процессов."
+   ],
+   "money": null,
+   "category": "Модели",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "62401e0e429c10",
    "date": "2026-11-27T11:06:57Z",
@@ -13007,28 +13028,6 @@
    ],
    "money": null,
    "category": "Применение",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "f1eea0a2781af6",
-   "date": "2026-11-09T18:58:38Z",
-   "addedAt": "2026-11-10T02:15:09Z",
-   "source": "The Verge",
-   "sourceType": "media",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1030005/anthropic-claude-fable-mythos-5-2",
-   "title_en": "Anthropic launches new Claude Fable and Mythos 5.2 models",
-   "summary_en": "Anthropic is announcing two new models today: Claude Fable 5.2 and Claude Mythos 5.2, which it says are designed to take on \"daunting\" technical challenges. The company claims the new models show improvements in coding, reasoning, and vision, and can generate outputs faster than the 5.1 versions of the Fable and Mythos models. Claude Fable […]",
-   "pending": false,
-   "title_ru": "Anthropic анонсировала Claude Fable и Mythos 5.2",
-   "simple": "Anthropic объявила о новых версиях моделей Claude Fable и Mythos 5.2, которые быстрее и лучше справляются с кодированием, рассуждениями и зрительным восприятием. Это обещает более эффективную работу ИИ‑приложений.",
-   "term": "Версия модели — обновлённый набор параметров и данных, повышающий её производительность и точность.",
-   "use": [
-    "Тестируйте новые версии, чтобы увидеть прирост скорости в ваших проектах.",
-    "Если вы разрабатываете инструменты для анализа изображений, попробуйте их в новых моделях.",
-    "Следите за документацией, чтобы правильно настроить новые возможности."
-   ],
-   "money": null,
-   "category": "Модели",
    "model": "openai/gpt-oss-120b"
   }
  ]
