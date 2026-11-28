@@ -1,7 +1,61 @@
 {
- "updated": "2026-11-28T16:58:06Z",
+ "updated": "2026-11-28T22:50:57Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "82207b12919d66",
+   "date": "2026-11-28T20:45:00Z",
+   "addedAt": "2026-11-28T22:50:39Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "title_en": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "summary_en": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+   "pending": false,
+   "title_ru": "Anthropic опровергает обвинения в саботаже работы чатботом Claude",
+   "simple": "Компания Anthropic заявила, что её чатбот Claude не обучён специально вредить работе пользователей. Это важно, потому что вокруг ИИ часто появляются слухи о вредных намерениях.",
+   "term": "",
+   "use": [],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "5abb7c7837008d",
+   "date": "2026-11-28T17:46:47Z",
+   "addedAt": "2026-11-28T22:50:39Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "title_en": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+   "summary_en": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+   "pending": false,
+   "title_ru": "OpenAI подаёт встречный иск против Apple за давление на поставщиков",
+   "simple": "После того как Apple подала иск к OpenAI, последняя ответила своим встречным иском, обвиняя Apple в незаконном давлении на вендоров. Событие интересно, потому что показывает растущее напряжение между крупными технологическими компаниями.",
+   "term": "",
+   "use": [],
+   "money": null,
+   "category": "Регулирование",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "8b6b82f76dc9d6",
+   "date": "2026-11-28T17:45:40Z",
+   "addedAt": "2026-11-28T22:50:39Z",
+   "source": "Simon Willison",
+   "sourceType": "expert",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "title_en": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "summary_en": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster design with Gemini 4 Neon Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to…",
+   "pending": false,
+   "title_ru": "AI‑иллюстрации, созданные кодом, оказываются полезнее, чем изображения от специализированных моделей",
+   "simple": "Новые крупные языковые модели 2026 года лучше справляются с визуальными задачами и могут генерировать изображения в виде кода, который легко редактировать. Это делает их более гибкими по сравнению с традиционными генераторами картинок.",
+   "term": "LLM — крупная языковая модель, обученная на огромных объёмах текста и способная выполнять разнообразные задачи, в том числе генерировать код для изображений.",
+   "use": [],
+   "money": null,
+   "category": "Модели",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "765ab0a36bed52",
    "date": "2026-11-28T14:00:00Z",
@@ -539,6 +593,28 @@
    ],
    "money": null,
    "category": "Агенты",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "cd16924426fb73",
+   "date": "2026-11-25T18:16:50Z",
+   "addedAt": "2026-11-28T22:50:39Z",
+   "source": "Simon Willison",
+   "sourceType": "expert",
+   "url": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
+   "title_en": "datasette-charts 0.3a0",
+   "summary_en": "Release: datasette-charts 0.3a0 I added chart annotations to datasette-charts ! You can now render a chart and then annotate it with lines, shaded areas, labels, or a combination of the three. A chart with annotations looks like this: Here's that same chart in Datasette Lite , where you can tweak the annotations using the chart builder UI: If you also install Datasette Agent the agent can build annotated charts for you. Here's what I got on the agent.datasette.io demo for this prompt: Show a chart comparing Simon's tagged content about LLMs with his tagged content about Datasette, with annotations Tags: datasette , visualization , datasette-charts",
+   "pending": false,
+   "title_ru": "datasette-charts 0.3a0: новые аннотации к графикам",
+   "simple": "В библиотеку datasette-charts добавили возможность добавлять к графикам линии, зоны и подписи. Теперь можно визуально выделять важные части данных прямо в браузере.",
+   "term": "Datasette Agent — сервис, который с помощью ИИ автоматически создает графики с аннотациями по запросу пользователя.",
+   "use": [
+    "Установите пакет datasette-charts и попробуйте добавить аннотации к своим данным.",
+    "Если хотите автоматизировать процесс, подключите Datasette Agent и задавайте запросы на создание графиков.",
+    "Используйте встроенный UI в Datasette Lite, чтобы быстро менять аннотации без кода."
+   ],
+   "money": null,
+   "category": "Open source",
    "model": "openai/gpt-oss-120b"
   },
   {
@@ -12940,94 +13016,6 @@
    ],
    "money": null,
    "category": "Модели",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "3ec2e278915eae",
-   "date": "2026-11-09T19:35:33Z",
-   "addedAt": "2026-11-10T02:15:09Z",
-   "source": "MIT Technology Review",
-   "sourceType": "media",
-   "url": "https://www.technologyreview.com/2026/11/09/1148194/the-backlash-about-data-centers-might-really-just-be-about-electricity/",
-   "title_en": "The backlash about data centers might really just be about electricity",
-   "summary_en": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. As voters went to the polls across the US last week, I was in Ashburn, Virginia, part of what’s known as Data Center Alley—the world’s largest data center hub. It’s also where…",
-   "pending": false,
-   "title_ru": "Электричество — главная причина критики дата‑центров",
-   "simple": "Автор заметил, что возмущение вокруг дата‑центров связано в основном с их высоким потреблением электроэнергии. Это важно, потому что энергозатраты влияют на стоимость и экологию сервисов.",
-   "term": "Энергопотребление — количество электроэнергии, которое используют серверы и оборудование дата‑центра.",
-   "use": [
-    "Обратите внимание на энергоэффективность при выборе облачных сервисов.",
-    "Если вы управляете ИТ‑инфраструктурой, рассмотрите переход на серверы с более низким потреблением.",
-    "Следите за новостями о зелёных дата‑центрах и их тарифах."
-   ],
-   "money": null,
-   "category": "Железо",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "2b128ff095485e",
-   "date": "2026-11-09T19:24:51Z",
-   "addedAt": "2026-11-10T02:15:09Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/",
-   "title_en": "Anthropic releases new Mythos and Fable models amid RSI concerns",
-   "summary_en": "Anthropic says the new models \"show improvements in areas like coding, reasoning, and vision,\" as well as in communicating more clearly with users.",
-   "pending": false,
-   "title_ru": "Anthropic выпустила новые модели Mythos и Fable",
-   "simple": "Компания Anthropic представила обновлённые модели, которые, по их словам, лучше кодируют, рассуждают и видят. Это может улучшить взаимодействие пользователей с ИИ‑сервисами.",
-   "term": "Модель — программный алгоритм, обученный выполнять определённые задачи, например генерацию текста или анализ изображений.",
-   "use": [
-    "Попробуйте новые модели в доступных демо‑версиях, чтобы оценить их возможности.",
-    "Если вы разрабатываете приложения с ИИ, протестируйте их на задачах кодирования и визуального анализа.",
-    "Следите за обновлениями от Anthropic, чтобы быстро внедрять улучшения."
-   ],
-   "money": null,
-   "category": "Модели",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "4a7141713ab5f9",
-   "date": "2026-11-09T19:09:58Z",
-   "addedAt": "2026-11-10T02:15:09Z",
-   "source": "The Verge",
-   "sourceType": "media",
-   "url": "https://www.theverge.com/tech/1030084/apple-intelligence-usage-packs-ai-features-creator-studio-logic-pro",
-   "title_en": "Apple’s $50 Intelligence Usage Packs extend access to some AI features",
-   "summary_en": "After publishing a support article in early September outlining usage limits for some Apple Intelligence features, the company has updated Logic Pro with an option to \"Buy More Usage\" for a one-time purchase price of $49.99, as spotted by 9to5Mac. It has a built-in AI assistant to do things like \"start a new song, set […]",
-   "pending": false,
-   "title_ru": "Apple добавила платные пакеты использования AI в Logic Pro",
-   "simple": "Apple ввела возможность купить разовый пакет за $49,99, который расширяет лимиты использования функций искусственного интеллекта в приложении Logic Pro. Это удобно для музыкантов, которым нужен более интенсивный AI‑ассистент.",
-   "term": "Пакет использования — предоплаченный набор ресурсов, позволяющий выполнять больше запросов к ИИ без ограничения по времени.",
-   "use": [
-    "Приобретите пакет, если часто используете AI‑ассистент в процессе создания музыки.",
-    "Оцените, насколько текущие лимиты ограничивают ваш рабочий процесс, прежде чем платить.",
-    "Следите за новыми функциями AI в других продуктах Apple, чтобы использовать их в работе."
-   ],
-   "money": null,
-   "category": "Применение",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "9c331579e22975",
-   "date": "2026-11-09T19:00:00Z",
-   "addedAt": "2026-11-10T02:15:07Z",
-   "source": "OpenAI",
-   "sourceType": "company",
-   "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-   "title_en": "ChatGPT Enterprise now available in AWS Marketplace",
-   "summary_en": "ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships.",
-   "pending": false,
-   "title_ru": "ChatGPT Enterprise теперь продаётся через AWS Marketplace",
-   "simple": "OpenAI разместила корпоративную версию ChatGPT в AWS Marketplace, что упрощает покупку и оплату через уже знакомые бизнес‑инструменты Amazon. Это удобно для компаний, уже использующих AWS.",
-   "term": "Marketplace — онлайн‑каталог, где компании могут покупать программные решения и услуги напрямую через свою учетную запись.",
-   "use": [
-    "Если ваша компания уже работает в AWS, добавьте ChatGPT Enterprise через Marketplace для ускорения внедрения.",
-    "Используйте интеграцию с существующими системами биллинга AWS, чтобы упростить учёт расходов.",
-    "Оцените, какие задачи в компании могут автоматизировать с помощью ChatGPT Enterprise."
-   ],
-   "money": null,
-   "category": "Применение",
    "model": "openai/gpt-oss-120b"
   }
  ]
