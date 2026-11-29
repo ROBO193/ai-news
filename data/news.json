@@ -1,7 +1,73 @@
 {
- "updated": "2026-11-29T13:32:00Z",
+ "updated": "2026-11-29T21:49:56Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "5e8e56494bfe81",
+   "date": "2026-11-29T21:43:48Z",
+   "addedAt": "2026-11-29T21:49:37Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+   "title_en": "Jensen Huang scheduled to testify before Congress this week",
+   "summary_en": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
+   "pending": false,
+   "title_ru": "Генеральный директор Nvidia Дженсен Хуанг даст показания в Конгрессе",
+   "simple": "На этой неделе глава Nvidia выступит перед обеими палатами Конгресса, где будет отвечать на вопросы о компании и её технологиях. Это важно, потому что Nvidia играет ключевую роль в развитии искусственного интеллекта.",
+   "term": "GPU — графический процессор, который используется не только для игр, но и для ускорения вычислений ИИ.",
+   "use": [
+    "Следите за новостями о регуляции ИИ, чтобы понимать, как могут измениться требования к продуктам.",
+    "Если вы разрабатываете решения на базе ИИ, учитывайте возможные ограничения, обсуждаемые в Конгрессе.",
+    "Подготовьте вопросы для специалистов, если планируете сотрудничать с Nvidia или использовать её оборудование."
+   ],
+   "money": null,
+   "category": "Регулирование",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "bffeba8e8f5bd0",
+   "date": "2026-11-29T21:29:31Z",
+   "addedAt": "2026-11-29T21:49:37Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+   "title_en": "Whatever you do with AI, don’t use it to secretly record your dates",
+   "summary_en": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+   "pending": false,
+   "title_ru": "Не используйте ИИ для тайной записи свиданий",
+   "simple": "Менеджер хедж‑фонда записывал свои свидания с помощью ИИ, пытаясь оптимизировать личную жизнь, что привело к этической проблеме. Это показывает, как технологии могут нарушать приватность, если их применять без оглядки на моральные нормы.",
+   "term": "Этика ИИ — набор принципов, определяющих правильное и безопасное использование искусственного интеллекта.",
+   "use": [
+    "Избегайте использования ИИ для скрытой записи разговоров без согласия участников.",
+    "Если планируете применять ИИ в личных проектах, проверьте юридические и этические нормы в своей стране.",
+    "Обучайте себя и команду принципам этичного использования ИИ."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "ab5e1d380a43a7",
+   "date": "2026-11-29T15:36:00Z",
+   "addedAt": "2026-11-29T21:49:37Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "title_en": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+   "summary_en": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+   "pending": false,
+   "title_ru": "Индийский стартап Rocket, конкурент Replit, закрывается",
+   "simple": "Индийская компания Rocket, предлагающая платформу для разработки ИИ‑приложений, объявила о закрытии после отмены инвесторами запланированного раунда финансирования. Это пример того, как стартапы в сфере ИИ зависят от инвестиций.",
+   "term": "Runway — срок, на который хватает финансов у стартапа для продолжения работы без новых инвестиций.",
+   "use": [
+    "Если вы разрабатываете ИИ‑продукт, планируйте финансовую подушку минимум на 12 месяцев.",
+    "Следите за новостями о финансировании в ИИ‑секторе, чтобы понять, какие направления привлекают инвесторов.",
+    "Рассмотрите возможность сотрудничества с уже существующими платформами вместо создания собственного решения."
+   ],
+   "money": null,
+   "category": "Рынки и экономика",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "b6726712486603",
    "date": "2026-11-29T09:00:10Z",
@@ -2406,6 +2472,39 @@
    "model": "openai/gpt-oss-120b"
   },
   {
+   "id": "e09aa9a8dd8048",
+   "date": "2026-11-23T15:46:18Z",
+   "addedAt": "2026-11-29T21:49:37Z",
+   "source": "Ars Technica",
+   "sourceType": "media",
+   "url": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/",
+   "title_en": "Jensen Huang reinstated as Nvidia CEO, board chair",
+   "summary_en": "Trump says he spoke to the board and that Huang \"did nothing wrong.\"",
+   "pending": false,
+   "title_ru": "Дженсен Хуанг вновь возглавил Nvidia как CEO и председатель совета",
+   "simple": "Совет директоров Nvidia reinstated Дженсена Хуанга на посты CEO и председателя после короткой отставки. Это важно, потому что компания лидирует в разработке графических процессоров, используемых в ИИ.",
+   "term": "GPU — графический процессор, который теперь широко применяется для ускорения вычислений в искусственном интеллекте.",
+   "use": [
+    "Следите за новостями Nvidia, чтобы понимать тенденции в области ИИ‑технологий.",
+    "Изучайте основы работы с GPU, например CUDA, чтобы быть готовыми к требованиям рынка.",
+    "Обратите внимание на новые продукты Nvidia, они могут открыть возможности для разработки приложений."
+   ],
+   "money": {
+    "idea": "Предоставлять услуги по ускоренной обработке данных на GPU для небольших компаний",
+    "how": [
+     "Изучить основы программирования на CUDA или OpenCL",
+     "Закупить или арендовать мощный GPU‑сервер",
+     "Создать простой сервис обработки данных (например, рендеринг или обучение моделей)",
+     "Продвигать сервис среди локальных бизнесов, нуждающихся в ускорении вычислений"
+    ],
+    "who": "Разработчики с навыками программирования на Python и базовыми знаниями параллельных вычислений",
+    "effort": "средний",
+    "risk": "Зависимость от стоимости и доступности GPU‑оборудования"
+   },
+   "category": "Железо",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
    "id": "594a8d6fa69747",
    "date": "2026-11-23T15:00:10Z",
    "addedAt": "2026-11-24T02:19:03Z",
@@ -2447,6 +2546,28 @@
    ],
    "money": null,
    "category": "Рынки и экономика",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "8425a12bb07203",
+   "date": "2026-11-23T14:27:35Z",
+   "addedAt": "2026-11-29T21:49:37Z",
+   "source": "Wired",
+   "sourceType": "media",
+   "url": "https://www.wired.com/story/jensen-huang-is-back-as-nvidia-ceo/",
+   "title_en": "Jensen Huang Is Back as Nvidia CEO",
+   "summary_en": "The company’s board of directors has reinstated Huang a little more than a week after the CEO resigned amid allegations of multiple affairs, including with a direct report.",
+   "pending": false,
+   "title_ru": "Дженсен Хуанг вернулся к руководству Nvidia после отставки",
+   "simple": "Совет директоров Nvidia reinstated Дженсена Хуанга спустя неделю после его отставки, связанной с личными скандалами. Это событие важно для отрасли ИИ, где Nvidia играет ключевую роль.",
+   "term": "GPU — графический процессор, используемый для ускорения вычислений в ИИ‑моделях.",
+   "use": [
+    "Подпишитесь на официальные каналы Nvidia, чтобы получать обновления о новых технологиях.",
+    "Изучайте, как использовать GPU для обучения нейронных сетей, это востребовано в индустрии.",
+    "Следите за изменениями в руководстве, они могут влиять на стратегию разработки продуктов."
+   ],
+   "money": null,
+   "category": "Железо",
    "model": "openai/gpt-oss-120b"
   },
   {
@@ -12907,115 +13028,6 @@
    ],
    "money": null,
    "category": "Регулирование",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "724fae9251483a",
-   "date": "2026-11-10T00:00:00Z",
-   "addedAt": "2026-11-10T17:56:40Z",
-   "source": "Hugging Face",
-   "sourceType": "company",
-   "url": "https://huggingface.co/blog/hub-gcp-marketplace",
-   "title_en": "Pay for Hugging Face Hub with your Google Cloud Account",
-   "summary_en": "",
-   "pending": false,
-   "title_ru": "Оплата Hugging Face Hub через Google Cloud",
-   "simple": "Hugging Face позволяет платить за доступ к своему хранилищу моделей, используя аккаунт Google Cloud. Это упрощает процесс оплаты для пользователей облачных сервисов.",
-   "term": "",
-   "use": [
-    "Подключите ваш Google Cloud аккаунт к Hugging Face в настройках аккаунта.",
-    "Выберите нужный тариф в Hugging Face и подтвердите оплату через Google Cloud.",
-    "Используйте полученный доступ к моделям в своих проектах, размещённых в Google Cloud."
-   ],
-   "money": null,
-   "category": "Open source",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "3229de0d919212",
-   "date": "2026-11-10T00:00:00Z",
-   "addedAt": "2026-11-10T17:56:40Z",
-   "source": "Hugging Face",
-   "sourceType": "company",
-   "url": "https://huggingface.co/blog/decision",
-   "title_en": "Decision Models in Hugging Face",
-   "summary_en": "",
-   "pending": false,
-   "title_ru": "Decision Models в Hugging Face: новые возможности",
-   "simple": "Hugging Face представила Decision Models — тип моделей, предназначенных для принятия решений на основе данных. Это расширяет применение платформы в бизнес‑аналитике и автоматизации.",
-   "term": "Decision Model — модель, обученная выбирать оптимальное действие из нескольких вариантов в заданных условиях.",
-   "use": [
-    "Изучите примеры Decision Models в документации Hugging Face.",
-    "Попробуйте адаптировать готовую модель под свою задачу, например, рекомендацию товаров.",
-    "Интегрируйте модель в ваш сервис через API Hugging Face."
-   ],
-   "money": null,
-   "category": "Модели",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "1ff74ee2cb1066",
-   "date": "2026-11-10T00:00:00Z",
-   "addedAt": "2026-11-11T06:42:45Z",
-   "source": "OpenAI",
-   "sourceType": "company",
-   "url": "https://openai.com/index/cogent-security",
-   "title_en": "Cogent and OpenAI build cyber defense factories for enterprises",
-   "summary_en": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
-   "pending": false,
-   "title_ru": "Cogent и OpenAI создают фабрики киберзащиты для компаний",
-   "simple": "Cogent объединяет модели OpenAI с корпоративными данными, чтобы автоматически устранять уязвимости с помощью агентов. Это ускоряет реакцию на угрозы и повышает безопасность.",
-   "term": "Cyber defense factory — система, автоматически обнаруживающая и исправляющая уязвимости с помощью ИИ‑агентов.",
-   "use": [
-    "Оцените, какие части вашей ИТ‑инфраструктуры могут быть защищены автоматическими агентами.",
-    "Подключите модели OpenAI к внутренним журналам событий для быстрого анализа угроз.",
-    "Обучите сотрудников работать с рекомендациями ИИ по исправлению уязвимостей."
-   ],
-   "money": null,
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "c93c64172e07cb",
-   "date": "2026-11-09T23:58:46Z",
-   "addedAt": "2026-11-10T02:15:10Z",
-   "source": "Simon Willison",
-   "sourceType": "expert",
-   "url": "https://simonwillison.net/2026/Nov/9/llm-anthropic/",
-   "title_en": "llm-anthropic 0.31",
-   "summary_en": "Release: llm-anthropic 0.31 Anthropic released Fable 5.2 and Mythos 5.2 today. I've added them to llm-anthropic , so you can now run prompts through Fable 5.2 like this: uv tool install llm llm install llm-anthropic llm keys set anthropic # paste key here llm -m claude-fable-5.2 \"Generate an SVG of a pelican riding a bicycle\" I ran pelicans at all five reasoning levels - low , medium , high , xhigh , and max . You can see them all here - here's the best result I got, from xhigh : max failed to return an image at all, running out of tokens after spending 128,000 thinking about them . That's the same bug that I saw with Opus 5.5 - but it's new for the Fable series, both Fable 5 and Fable 5.1…",
-   "pending": false,
-   "title_ru": "Обновление llm-anthropic 0.31: новые модели Fable и Mythos",
-   "simple": "Anthropic выпустила новые версии моделей Fable 5.2 и Mythos 5.2, их можно установить через инструмент llm‑anthropic и использовать для генерации изображений и текста.",
-   "term": "LLM — крупная языковая модель, способная генерировать текст на основе обученных данных.",
-   "use": [
-    "Установите пакет llm‑anthropic и попробуйте сгенерировать простую графику, например SVG‑изображение, чтобы оценить возможности новых моделей.",
-    "Если вы обучаете модели, сравните качество вывода Fable 5.2 и Mythos 5.2 на ваших задачах."
-   ],
-   "money": null,
-   "category": "Open source",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "d363b026f0d913",
-   "date": "2026-11-09T23:57:21Z",
-   "addedAt": "2026-11-10T02:15:10Z",
-   "source": "Simon Willison",
-   "sourceType": "expert",
-   "url": "https://simonwillison.net/2026/Nov/9/mysterious-beeps/",
-   "title_en": "Locating the source of a mysterious beep with Claude",
-   "summary_en": "Our house has a box room, full of boxes that we still haven't unpacked from our last move. A couple of weeks ago something in that room started intermittently beeping . The beeps were far enough apart that standing in the room and trying to determine the source of the noise was frustrating, and I really didn't want to dig through every one of those boxes. So I had Claude Code build Beep Locator , a software system for triangulating the source of a mysterious beep using multiple devices scattered around the room. Here's what Beep Locator looks like after it has been running for a while: You run Python web server to show the primary UI, and then use the QR code or URL to connect as many…",
-   "pending": false,
-   "title_ru": "Claude помог создать программу для поиска источника сигнала",
-   "simple": "Автор использовал Claude Code, чтобы написать Beep Locator — программу, которая определяет, откуда доносится периодический писк в комнате, используя несколько устройств. Это удобно, когда нужно найти звук, не разбирая всё вокруг.",
-   "term": "Триангуляция — метод определения положения объекта по измерениям расстояний от нескольких известных точек.",
-   "use": [
-    "Запустите несколько смартфонов с приложением для измерения звука и разместите их в разных точках помещения.",
-    "Скачайте или создайте простую программу, которая будет собирать данные о громкости и времени сигнала с каждого устройства.",
-    "Используйте полученные данные для расчёта координат источника звука, следуя инструкциям в коде Claude."
-   ],
-   "money": null,
-   "category": "Разработка",
    "model": "openai/gpt-oss-120b"
   }
  ]
