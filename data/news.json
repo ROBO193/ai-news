@@ -1,7 +1,29 @@
 {
- "updated": "2026-11-29T03:48:19Z",
+ "updated": "2026-11-29T13:32:00Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "b6726712486603",
+   "date": "2026-11-29T09:00:10Z",
+   "addedAt": "2026-11-29T13:31:44Z",
+   "source": "Help Net Security",
+   "sourceType": "media",
+   "url": "https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/",
+   "title_en": "Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised",
+   "summary_en": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Xalgorix: Open-source AI penetration testing tool Xalgorix, an open-source AI penetration testing tool, checks its work before it reports anything. When its main agent finds a bug, a second agent has to exploit that bug again. If the second agent can’t prove the bug is real or rule it out, Xalgorix keeps the finding and flags it for a person … More → The post Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised appeared first on Help Net Security .",
+   "pending": false,
+   "title_ru": "Открытый AI‑инструмент для тестирования безопасности обнаружил уязвимость в Microsoft Entra Connect Health",
+   "simple": "Разработан бесплатный инструмент Xalgorix, который использует искусственный интеллект для поиска и проверки уязвимостей. Он проверяет найденный баг вторым агентом, чтобы убедиться, что проблема реальна.",
+   "term": "penetration testing — проверка системы на наличие уязвимостей с целью их обнаружения и исправления",
+   "use": [
+    "Следите за обновлениями Xalgorix и пробуйте его в своих тестах безопасности.",
+    "Внедрите двойную проверку найденных уязвимостей, как делает Xalgorix, чтобы снизить количество ложных срабатываний.",
+    "Подключите специалистов к проверке флагов, которые инструмент помечает для ручного анализа."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "82207b12919d66",
    "date": "2026-11-28T20:45:00Z",
@@ -12994,28 +13016,6 @@
    ],
    "money": null,
    "category": "Разработка",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "a98763b80c842a",
-   "date": "2026-11-09T19:51:47Z",
-   "addedAt": "2026-11-10T17:56:38Z",
-   "source": "Google DeepMind",
-   "sourceType": "company",
-   "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-   "title_en": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-   "summary_en": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
-   "pending": false,
-   "title_ru": "Gemini Robotics 2.5 повышает гибкость роботов в реальном мире",
-   "simple": "Google DeepMind представила модель Gemini Robotics 2.5, которая сочетает зрение, язык и действия, делая роботов более ловкими, надёжными и безопасными. Это важный шаг к более универсальным роботам.",
-   "term": "vision-language-action model — модель, объединяющая визуальное восприятие, понимание текста и управление действиями робота",
-   "use": [
-    "Изучите возможности модели Gemini Robotics 2.5, чтобы понять, как её можно интегрировать в ваши автоматизированные процессы.",
-    "Протестируйте модель на простых задачах, например, сортировке предметов, чтобы оценить её точность и надёжность.",
-    "Обратите внимание на требования к оборудованию и датчикам, которые нужны для работы модели в реальном времени."
-   ],
-   "money": null,
-   "category": "Модели",
    "model": "openai/gpt-oss-120b"
   }
  ]
