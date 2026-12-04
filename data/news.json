@@ -1,7 +1,193 @@
 {
- "updated": "2026-12-04T15:02:51Z",
+ "updated": "2026-12-04T22:36:52Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "a37aed59ac67f8",
+   "date": "2026-12-04T21:02:42Z",
+   "addedAt": "2026-12-04T22:35:55Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "title_en": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "summary_en": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+   "pending": false,
+   "title_ru": "OpenAI ограничивает независимых оценщиков",
+   "simple": "OpenAI запустила программу для независимых экспертов, но уже сталкивается с жалобами. Это может повлиять на прозрачность оценки моделей.",
+   "term": "",
+   "use": [
+    "Следите за официальными анонсами OpenAI о новых правилах доступа к их лабораториям.",
+    "Если вы работаете в сфере AI‑консалтинга, уточните у клиентов, какие ограничения могут возникнуть при сотрудничестве с OpenAI."
+   ],
+   "money": null,
+   "category": "Регулирование",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "d11da8cbbe9cb6",
+   "date": "2026-12-04T20:37:49Z",
+   "addedAt": "2026-12-04T22:35:55Z",
+   "source": "Ars Technica",
+   "sourceType": "media",
+   "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+   "title_en": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+   "summary_en": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+   "pending": false,
+   "title_ru": "Стартап робособов падает после увольнения со‑основателя",
+   "simple": "В стартапе, разрабатывающем боевых роботов, произошёл конфликт: со‑основатель уволен, а компания не выплатила зарплату. Это привело к судебным разбирательствам.",
+   "term": "",
+   "use": [
+    "Будьте осторожны при выборе партнёров в проектах с робототехникой – проверяйте финансовую стабильность компании.",
+    "Если вы ищете работу в подобных стартапах, уточняйте условия оплаты и наличие резервных фондов."
+   ],
+   "money": null,
+   "category": "Применение",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "bc43c86f307822",
+   "date": "2026-12-04T19:48:39Z",
+   "addedAt": "2026-12-04T22:35:55Z",
+   "source": "Ars Technica",
+   "sourceType": "media",
+   "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+   "title_en": "Ars Live: How to make sure AI benefits society",
+   "summary_en": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+   "pending": false,
+   "title_ru": "Как обеспечить пользу ИИ для общества",
+   "simple": "В рамках мероприятия Ars Live эксперты обсуждают, как сделать так, чтобы искусственный интеллект приносил пользу людям. В разговоре участвует Алондра Нельсон, соавтор проекта «AI Bill of Rights».",
+   "term": "",
+   "use": [
+    "Посетите открытые вебинары и лекции по этике ИИ, чтобы понять, какие практики стоит внедрять в своей работе.",
+    "Если вы разрабатываете ИИ‑продукты, учитывайте принципы «AI Bill of Rights» при проектировании функций."
+   ],
+   "money": null,
+   "category": "Регулирование",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "14801dcea69b8d",
+   "date": "2026-12-04T18:48:52Z",
+   "addedAt": "2026-12-04T22:35:56Z",
+   "source": "Simon Willison",
+   "sourceType": "expert",
+   "url": "https://simonwillison.net/2026/Dec/4/november/",
+   "title_en": "November sponsors-only newsletter",
+   "summary_en": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here , as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy! Tags: newsletter",
+   "pending": false,
+   "title_ru": "Новостная рассылка о LLM для спонсоров",
+   "simple": "В ноябрьском выпуске закрытой рассылки рассказывается о новых точках роста больших языковых моделей (LLM), их влиянии на разработку и примерах применения. Подписка стоит $10 в месяц.",
+   "term": "LLM — большие языковые модели, обученные на огромных объёмах текста и способные генерировать связный текст.",
+   "use": [
+    "Подпишитесь на рассылку, если хотите получать свежие идеи о применении LLM в своих проектах.",
+    "Изучите упомянутые кейсы, чтобы понять, какие задачи в вашем бизнесе можно автоматизировать с помощью LLM."
+   ],
+   "money": null,
+   "category": "Применение",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "4e02ed2490cfa8",
+   "date": "2026-12-04T18:45:03Z",
+   "addedAt": "2026-12-04T22:35:55Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+   "title_en": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "summary_en": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
+   "pending": false,
+   "title_ru": "Трамп меняет позицию по Nvidia после слушаний в Сенате",
+   "simple": "Трамп заявил, что после допроса Дженсена Хуана в Сенате не увидел признаков преступления. Это может быть интересно, потому что Nvidia — ключевой игрок в сфере искусственного интеллекта.",
+   "term": "Сенатский комитет — группа сенаторов, рассматривающая законопроекты и вызывающая экспертов для допросов.",
+   "use": [],
+   "money": null,
+   "category": "Регулирование",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "3acae8b2289804",
+   "date": "2026-12-04T17:11:26Z",
+   "addedAt": "2026-12-04T22:35:55Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+   "title_en": "DoorDash systems were hacked using ‘automated AI tools’",
+   "summary_en": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
+   "pending": false,
+   "title_ru": "Хакеры использовали AI‑инструменты для взлома DoorDash",
+   "simple": "DoorDash сообщил о утечке адресов и контактов пользователей после атаки, в которой злоумышленники применяли автоматизированные AI‑инструменты. Это показывает, как ИИ может облегчать кибератаки.",
+   "term": "AI‑инструменты — программы, использующие искусственный интеллект для автоматизации задач, в том числе взлома.",
+   "use": [
+    "Проверьте, какие данные о вас находятся в сервисах и обновите пароли.",
+    "Подумайте о двухфакторной аутентификации для важных аккаунтов."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "9d208886566157",
+   "date": "2026-12-04T16:00:00Z",
+   "addedAt": "2026-12-04T22:35:51Z",
+   "source": "OpenAI",
+   "sourceType": "company",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "title_en": "Expanding AI access for California’s public servants",
+   "summary_en": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "pending": false,
+   "title_ru": "Калифорния предлагает бесплатный ChatGPT Enterprise для госслужащих",
+   "simple": "Госагентства Калифорнии могут получить ChatGPT Enterprise без ежемесячной платы и со скидкой на использование. Это упрощает доступ к ИИ‑инструментам для государственных задач.",
+   "term": "ChatGPT Enterprise — платформа с расширенными возможностями ИИ для бизнеса и организаций.",
+   "use": [
+    "Обратитесь в IT‑отдел вашего учреждения за доступом к ChatGPT Enterprise.",
+    "Используйте ИИ для автоматизации рутинных запросов граждан."
+   ],
+   "money": null,
+   "category": "Применение",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "294380d1fa5d8b",
+   "date": "2026-12-04T15:30:06Z",
+   "addedAt": "2026-12-04T22:35:55Z",
+   "source": "Hugging Face",
+   "sourceType": "company",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "title_en": "Ash: a leading Physical AI model built for the edge",
+   "summary_en": "",
+   "pending": false,
+   "title_ru": "Ash — физическая AI‑модель для работы на периферийных устройствах",
+   "simple": "Компания Hugging Face представила модель Ash, оптимизированную для выполнения ИИ‑задач непосредственно на небольших устройствах без облака. Это важно для приложений, где нужен быстрый отклик и конфиденциальность данных.",
+   "term": "Периферийные устройства — небольшие компьютеры (смартфоны, датчики), работающие рядом с источником данных.",
+   "use": [
+    "Изучите возможности модели Ash для своих проектов с ограниченными ресурсами.",
+    "Рассмотрите локальное развертывание ИИ, чтобы снизить задержки и повысить безопасность."
+   ],
+   "money": null,
+   "category": "Модели",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "23bfdd1f01f905",
+   "date": "2026-12-04T15:00:10Z",
+   "addedAt": "2026-12-04T22:35:56Z",
+   "source": "BleepingComputer",
+   "sourceType": "media",
+   "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+   "title_en": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+   "summary_en": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
+   "pending": false,
+   "title_ru": "AI упрощает взлом: «vibe hacking» становится доступнее",
+   "simple": "Исследователи отметили, что ИИ помогает людям легче модифицировать устройства, проводить исследования безопасности и даже совершать кибератаки. Технология снижает технический порог входа в хакерскую деятельность.",
+   "term": "vibe hacking — использование ИИ для автоматизации поиска уязвимостей и модификации поведения устройств.",
+   "use": [
+    "Следите за обновлениями безопасности ваших устройств и устанавливайте патчи.",
+    "Оцените риски использования сторонних скриптов, которые могут содержать AI‑генерированные эксплойты."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "dfd920e066291a",
    "date": "2026-12-04T13:00:00Z",
@@ -227,6 +413,27 @@
    ],
    "money": null,
    "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "8b6fa013cae634",
+   "date": "2026-12-04T00:35:52Z",
+   "addedAt": "2026-12-04T22:35:55Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "title_en": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+   "summary_en": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+   "pending": false,
+   "title_ru": "Сенаторы ставят под вопрос достоверность Дженсена Хуана",
+   "simple": "Во время слушаний в Сенате депутаты задавали Жэнсену Хуану вопросы о поставках чипов в Китай, его связях с Трампом и личных отношениях, ставя под сомнение его репутацию. Это важно, потому что Nvidia играет ключевую роль в развитии ИИ‑технологий.",
+   "term": "Чипы для ИИ — специализированные процессоры, ускоряющие вычисления нейронных сетей.",
+   "use": [
+    "Следите за новостями о регуляции ИИ‑технологий, они могут влиять на рынок оборудования.",
+    "Если вы работаете с ИИ‑моделями, учитывайте возможные ограничения на поставки чипов."
+   ],
+   "money": null,
+   "category": "Регулирование",
    "model": "openai/gpt-oss-120b"
   },
   {
@@ -2759,7 +2966,17 @@
    "url": "https://www.helpnetsecurity.com/2026/12/01/cobalt-continuous-pentest/",
    "title_en": "Cobalt pairs AI scanning with expert validation between scheduled pentests",
    "summary_en": "Cobalt has launched Cobalt Continuous Pentest, available now in early access, with general availability planned for Q1 2027. The new offering delivers continuous offensive security testing for an organization’s most critical and frequently updated applications, with ongoing coverage between scheduled tests. It combines AI-driven scanning, validation and curation with human-led pentests, all triggered as the attack surface changes. Cobalt Continuous Pentest is designed for the AI reality where threat actors exploit 29% of new critical … More → The post Cobalt pairs AI scanning with expert validation between scheduled pentests appeared first on Help Net Security .",
-   "pending": true
+   "pending": false,
+   "title_ru": "Cobalt представил непрерывный AI‑сканинг в тестах на проникновение",
+   "simple": "Компания Cobalt запустила сервис, который постоянно проверяет приложения на уязвимости, сочетая автоматический AI‑сканинг с проверкой экспертов. Это помогает защищать часто обновляемые системы между плановыми тестами.",
+   "term": "Pentest — проверка системы на уязвимости, обычно проводимая специалистами по безопасности.",
+   "use": [
+    "Следите за обновлениями критически важных приложений и планируйте их проверку с помощью автоматических сканеров.",
+    "Подумайте о внедрении сервисов, которые комбинируют AI‑анализ и человеческую экспертизу для более полной защиты."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
   },
   {
    "id": "66345cf26b0ce5",
@@ -2770,7 +2987,17 @@
    "url": "https://www.helpnetsecurity.com/2026/12/01/spectro-cloud-paletteai-agent-launchpad/",
    "title_en": "Spectro Cloud previews PaletteAI Agent Launchpad for air-gapped AI deployments",
    "summary_en": "Spectro Cloud has announced PaletteAI Agent Launchpad for running and governing AI agents, including disconnected, air-gapped and sovereign environments. Agent Launchpad is available now in early preview. Agents are reaching production faster than the controls to govern them. An agent that calls tools, spends tokens and reaches into systems of record is both an identity and a budget line, and most organizations are running them as neither. For federal agencies and regulated enterprises, the prompts, … More → The post Spectro Cloud previews PaletteAI Agent Launchpad for air-gapped AI deployments appeared first on Help Net Security .",
-   "pending": true
+   "pending": false,
+   "title_ru": "Spectro Cloud анонсировал PaletteAI для изолированных AI‑агентов",
+   "simple": "Spectro Cloud представила платформу PaletteAI, позволяющую запускать и управлять AI‑агентами в закрытых, без доступа к интернету средах. Это важно для организаций, которым нужен контроль над данными и безопасностью.",
+   "term": "Air-gapped — изолированная сеть без подключения к внешнему интернету, используемая для защиты конфиденциальных данных.",
+   "use": [
+    "Оцените, нужны ли вам AI‑агенты в изолированных средах, и протестируйте PaletteAI в режиме предварительного просмотра.",
+    "Обеспечьте соответствие требованиям безопасности, используя инструменты управления доступом, предоставляемые платформой."
+   ],
+   "money": null,
+   "category": "Агенты",
+   "model": "openai/gpt-oss-120b"
   },
   {
    "id": "a599c67566d2e7",
@@ -2781,7 +3008,18 @@
    "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
    "title_en": "Securing the enterprise with AI detection and response",
    "summary_en": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed…",
-   "pending": true
+   "pending": false,
+   "title_ru": "AI‑детекция и реагирование защищают компании",
+   "simple": "Менеджер попросил ИИ собрать материалы о клиенте, он прошёл по внутренним файлам, CRM и письмам, собрал и суммировал информацию. Но никто не знает, какие именно данные и права использовались, что вызывает вопросы о прозрачности.",
+   "term": "AI‑агент — программа, которая самостоятельно ищет и обрабатывает данные, имитируя действия человека.",
+   "use": [
+    "Проверьте, какие права доступа имеют используемые ИИ‑инструменты.",
+    "Внедрите журналирование запросов ИИ для последующего аудита.",
+    "Обучите сотрудников распознавать потенциальные риски скрытого доступа к данным."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
   },
   {
    "id": "9a96ec1d453584",
@@ -2792,18 +3030,18 @@
    "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
    "title_en": "Raising the stakes for enterprise networks with AI modernization",
    "summary_en": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As…",
-   "pending": true
-  },
-  {
-   "id": "17b0270f7c539d",
-   "date": "2026-12-01T11:48:41Z",
-   "addedAt": "2026-12-02T04:39:43Z",
-   "source": "The Verge",
-   "sourceType": "media",
-   "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
-   "title_en": "Valve cancels indie game showcase amid a deluge of AI slop",
-   "summary_en": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, and is instead shifting focus to ensure […]",
-   "pending": true
+   "pending": false,
+   "title_ru": "AI усиливает нагрузку на корпоративные сети",
+   "simple": "Внедрение ИИ в компании резко увеличивает трафик: задачи, выполненные ИИ‑агентами, генерируют в 4,5 раза больше сетевого трафика, чем те же задачи людей. Это создаёт новые требования к инфраструктуре.",
+   "term": "AI‑агент — программный модуль, автоматически выполняющий задачи без участия человека.",
+   "use": [
+    "Оцените текущую пропускную способность сети перед масштабированием ИИ‑сервисов.",
+    "Планируйте обновление сетевого оборудования с учётом роста трафика от ИИ.",
+    "Настройте приоритеты трафика, чтобы критические бизнес‑процессы оставались стабильными."
+   ],
+   "money": null,
+   "category": "Применение",
+   "model": "openai/gpt-oss-120b"
   },
   {
    "id": "d195376c865b20",
@@ -2814,7 +3052,18 @@
    "url": "https://www.helpnetsecurity.com/2026/12/01/boomi-autopilot/",
    "title_en": "Boomi Autopilot gives AI agents a live map of enterprise data flows",
    "summary_en": "Boomi has announced Boomi Autopilot, which uses AI agents to build, test, deploy, monitor, and secure integrations and automations. The agents work with the expanded Boomi Data Control Plane, which governs what data automated actions can use and supports human oversight. Boomi Autopilot automatically discovers vulnerabilities such as stale credentials and forgotten connections before they become incidents, freeing teams to accelerate modernization and AI growth. It also clears project backlogs and optimizes integration estates, while … More → The post Boomi Autopilot gives AI agents a live map of enterprise data flows appeared first on Help Net Security .",
-   "pending": true
+   "pending": false,
+   "title_ru": "Boomi Autopilot: карта данных для AI‑агентов",
+   "simple": "Boomi представила Autopilot, где AI‑агенты автоматически находят, тестируют и защищают интеграции, выявляя уязвимости вроде устаревших учётных данных. Это ускоряет модернизацию и рост AI в компании.",
+   "term": "Интеграция данных — соединение разных систем и приложений для совместного использования информации.",
+   "use": [
+    "Внедрите Boomi Autopilot для автоматического обнаружения уязвимостей в ваших интеграциях.",
+    "Настройте правила контроля доступа, чтобы AI‑агенты использовали только нужные данные.",
+    "Регулярно проверяйте отчёты Autopilot и устраняйте найденные проблемы."
+   ],
+   "money": null,
+   "category": "Применение",
+   "model": "openai/gpt-oss-120b"
   },
   {
    "id": "3946ea018d3357",
@@ -2825,29 +3074,18 @@
    "url": "https://www.helpnetsecurity.com/2026/12/01/github-ai-code-review-agents/",
    "title_en": "GitHub Copilot brings multiple AI reviewers to the same code change",
    "summary_en": "GitHub Copilot now gives the same code change to several AI reviewers, then combines their findings into one review. Each reviewer works independently, so one might catch a bug another misses. The company has updated its Lite and Balanced code review tiers and added a more thorough tier called Max. Separate runs of the same model can spot different bugs, and models from different providers can pick up issues their peers miss. GitHub tested GPT-6.1 … More → The post GitHub Copilot brings multiple AI reviewers to the same code change appeared first on Help Net Security .",
-   "pending": true
-  },
-  {
-   "id": "8e5b05f5bf7992",
-   "date": "2026-12-01T11:00:00Z",
-   "addedAt": "2026-12-02T04:39:43Z",
-   "source": "Wired",
-   "sourceType": "media",
-   "url": "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
-   "title_en": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
-   "summary_en": "In Blade Runner 2099, stars Hunter Schafer and Michelle Yeoh bring new energy to a science fiction classic.",
-   "pending": true
-  },
-  {
-   "id": "b9da48a799dd95",
-   "date": "2026-12-01T11:00:00Z",
-   "addedAt": "2026-12-02T04:39:43Z",
-   "source": "Wired",
-   "sourceType": "media",
-   "url": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
-   "title_en": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
-   "summary_en": "Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted Blade Runner 2099 to have a “sunshine noir” look. The secret? No AI.",
-   "pending": true
+   "pending": false,
+   "title_ru": "GitHub Copilot теперь использует несколько AI‑рецензентов",
+   "simple": "GitHub Copilot стал отправлять один и тот же код нескольким AI‑моделям, а затем объединять их замечания. Разные модели могут находить разные баги, повышая качество проверки кода.",
+   "term": "AI‑рецензент — модель, автоматически анализирующая код и предлагающая исправления.",
+   "use": [
+    "Подключите режим Max в Copilot для более глубокой проверки кода.",
+    "Сравнивайте результаты разных AI‑моделей, чтобы выявить скрытые ошибки.",
+    "Обучайте команду интерпретировать рекомендации AI и применять их в практике."
+   ],
+   "money": null,
+   "category": "Разработка",
+   "model": "openai/gpt-oss-120b"
   },
   {
    "id": "29001f8b8f4941",
@@ -2858,7 +3096,18 @@
    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
    "title_en": "CISA warns of hackers using AI tools to target federal agencies",
    "summary_en": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
-   "pending": true
+   "pending": false,
+   "title_ru": "Хакеры используют ИИ для атак на федеральные сети",
+   "simple": "CISA предупредила, что злоумышленники применяют инструменты искусственного интеллекта, чтобы взламывать правительственные системы. Это повышает риск утечки данных и требует новых мер защиты.",
+   "term": "Генеративный ИИ — модель, способная создавать новые тексты, коды или изображения, обучаясь на больших объёмах данных.",
+   "use": [
+    "Усилить мониторинг входящего трафика с помощью аналитических систем.",
+    "Обучить сотрудников распознавать фишинговые сообщения, сгенерированные ИИ.",
+    "Внедрить многофакторную аутентификацию для доступа к критическим ресурсам."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
   },
   {
    "id": "bd0ad0ab08848b",
@@ -2869,7 +3118,18 @@
    "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
    "title_en": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
    "summary_en": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…",
-   "pending": true
+   "pending": false,
+   "title_ru": "Anthropic объявила прорыв в квантовой криптографии",
+   "simple": "Компания представила новые методы шифрования, которые могут противостоять атакам квантовых компьютеров. Это важно для защиты данных в будущем, когда такие компьютеры станут реальностью.",
+   "term": "Квантовая криптография — способы защиты информации, устойчивые к взлому с помощью квантовых вычислений.",
+   "use": [
+    "Следить за развитием стандартов шифрования в своей отрасли.",
+    "Начать изучать основы постквантовой криптографии, если работаете с конфиденциальными данными.",
+    "Оценить, насколько текущие системы защиты соответствуют новым требованиям."
+   ],
+   "money": null,
+   "category": "Исследования",
+   "model": "openai/gpt-oss-120b"
   },
   {
    "id": "0c87a819f54389",
@@ -2880,7 +3140,18 @@
    "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
    "title_en": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
    "summary_en": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets […]",
-   "pending": true
+   "pending": false,
+   "title_ru": "NVIDIA использует сигналы 5G для физического ИИ",
+   "simple": "NVIDIA представила открытый набор инструментов Aerial Sense, который извлекает информацию из 5G‑сигналов, позволяя определять объекты без радаров. Это расширяет возможности ИИ в реальном мире.",
+   "term": "Физический ИИ — системы, которые используют данные из окружающей среды (например, радиосигналы) для восприятия и принятия решений.",
+   "use": [
+    "Изучить открытый набор Aerial Sense, если разрабатываете приложения для умных городов.",
+    "Подумать о интеграции 5G‑данных в существующие системы мониторинга.",
+    "Тестировать возможности определения объектов в своих проектах без дополнительного оборудования."
+   ],
+   "money": null,
+   "category": "Open source",
+   "model": "openai/gpt-oss-120b"
   },
   {
    "id": "ff35a7aa8d8a45",
@@ -2891,7 +3162,18 @@
    "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
    "title_en": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
    "summary_en": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]",
-   "pending": true
+   "pending": false,
+   "title_ru": "NVIDIA и медики ускоряют исследования с помощью ИИ",
+   "simple": "Партнёрство NVIDIA с лидерами биотехнологий использует ИИ для анализа биологических данных и разработки новых методов лечения, в том числе в области реабилитации после инсульта.",
+   "term": "Биологические данные — информация о генах, белках и других молекулярных компонентах организма, используемая в исследованиях.",
+   "use": [
+    "Следить за новыми ИИ‑инструментами в биомедицине, если работаете в фармацевтике.",
+    "Изучить возможности облачных сервисов NVIDIA для обработки больших наборов данных.",
+    "Рассмотреть сотрудничество с ИИ‑компаниями для ускорения собственных исследований."
+   ],
+   "money": null,
+   "category": "Применение",
+   "model": "openai/gpt-oss-120b"
   },
   {
    "id": "1dbc30a1f35646",
@@ -2902,7 +3184,18 @@
    "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
    "title_en": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
    "summary_en": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]",
-   "pending": true
+   "pending": false,
+   "title_ru": "Роботы с физическим ИИ от NVIDIA берут тяжёлую работу",
+   "simple": "NVIDIA представила платформу Halos, позволяющую создавать безопасные роботы, которые используют ИИ для выполнения тяжёлых и опасных задач в промышленности и сельском хозяйстве.",
+   "term": "Физический ИИ в роботах — использование сенсоров и моделей ИИ для восприятия и взаимодействия с реальной средой.",
+   "use": [
+    "Изучить SDK Halos, если планируете разрабатывать промышленные роботы.",
+    "Оценить, какие задачи в вашем бизнесе могут быть автоматизированы безопасными роботами.",
+    "Внедрить протоколы безопасности, предлагаемые NVIDIA, при работе с новыми роботами."
+   ],
+   "money": null,
+   "category": "Применение",
+   "model": "openai/gpt-oss-120b"
   },
   {
    "id": "5bb4e6ec6303a1",
@@ -2913,7 +3206,18 @@
    "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
    "title_en": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
    "summary_en": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared […]",
-   "pending": true
+   "pending": false,
+   "title_ru": "NVIDIA представила Model Risk Bench для оценки рисков ИИ‑моделей",
+   "simple": "NVIDIA запустила набор инструментов Model Risk Bench, который помогает разработчикам и компаниям проверять модели на потенциальные опасности и искать способы их снижения. Это важно, потому что безопасность ИИ становится всё более критичной.",
+   "term": "модельный риск — вероятность того, что ИИ‑модель даст нежелательный или опасный результат.",
+   "use": [
+    "Оцените используемые модели с помощью новых инструментов от NVIDIA.",
+    "Внедрите рекомендации по снижению рисков в процесс разработки.",
+    "Следите за обновлениями от Open Secure AI Alliance для получения новых методик."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
   },
   {
    "id": "8a04cca33c23ff",
@@ -2924,7 +3228,18 @@
    "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
    "title_en": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
    "summary_en": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercomputers. Originally designed for inference, the LPX has delivered a breakthrough in decoding for quantum computing, NVIDIA research has […]",
-   "pending": true
+   "pending": false,
+   "title_ru": "NVIDIA улучшила квантовую коррекцию ошибок с помощью Groq 3 LPX",
+   "simple": "Исследователи NVIDIA показали, что их система Groq 3 LPX ускоряет и повышает точность алгоритмов коррекции ошибок в квантовых компьютерах. Это ускоряет путь к практичным квантовым суперкомпьютерам.",
+   "term": "коррекция ошибок квантовых вычислений — процесс исправления ошибок, возникающих из‑за хрупкости квантовых битов, чтобы вычисления оставались верными.",
+   "use": [
+    "Изучите, как алгоритмы коррекции ошибок работают в вашей области.",
+    "Следите за новыми версиями Groq 3 LPX для возможного применения в проектах.",
+    "Подготовьте инфраструктуру для интеграции квантовых решений, когда они станут доступнее."
+   ],
+   "money": null,
+   "category": "Исследования",
+   "model": "openai/gpt-oss-120b"
   },
   {
    "id": "65ca7885f62941",
@@ -2935,7 +3250,18 @@
    "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
    "title_en": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
    "summary_en": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware — including NVIDIA RTX Spark, […]",
-   "pending": true
+   "pending": false,
+   "title_ru": "NVIDIA предлагает локальные AI‑системы для безопасного доступа к открытым моделям",
+   "simple": "NVIDIA анонсировала локальные решения, позволяющие запускать открытые модели и агенты прямо на пользовательском устройстве, без отправки данных в облако. Это повышает конфиденциальность и снижает зависимость от интернета.",
+   "term": "агент — программный помощник, который автоматически выполняет задачи от имени пользователя.",
+   "use": [
+    "Попробуйте установить локальную модель на свой ПК для экспериментов.",
+    "Обратите внимание на совместимость вашего оборудования с RTX Spark или аналогами.",
+    "Используйте локальные агенты для автоматизации рутинных задач без передачи данных наружу."
+   ],
+   "money": null,
+   "category": "Железо",
+   "model": "openai/gpt-oss-120b"
   },
   {
    "id": "ed7669a97ff743",
@@ -2946,7 +3272,18 @@
    "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
    "title_en": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
    "summary_en": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
-   "pending": true
+   "pending": false,
+   "title_ru": "India инвестирует в Soket AI, который планирует trillion‑parameter модель к 2027 году",
+   "simple": "Индийские инвесторы возглавили раунд в $27 млн для стартапа Soket AI, который собирается создать модель с триллионом параметров к 2027 году. Это показывает растущий интерес к крупным языковым моделям в Азии.",
+   "term": "",
+   "use": [
+    "Следите за публикациями Soket AI, чтобы понять новые возможности больших моделей.",
+    "Если вы работаете с обработкой естественного языка, изучайте подходы к масштабированию моделей.",
+    "Подготовьте инфраструктуру для работы с большими моделями, если планируете их использовать."
+   ],
+   "money": null,
+   "category": "Рынки и экономика",
+   "model": "openai/gpt-oss-120b"
   },
   {
    "id": "10b1c8b2dabe7d",
@@ -2957,7 +3294,18 @@
    "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
    "title_en": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
    "summary_en": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
-   "pending": true
+   "pending": false,
+   "title_ru": "Aries Global привлекла $500 млн без долевого участия для покупки софта и внедрения ИИ",
+   "simple": "Стартап Aries Global получил 500 млн долларов от General Catalyst без отдачи доли, чтобы покупать существующие программы и модернизировать их искусственным интеллектом. Это позволит им проводить более крупные сделки в будущем.",
+   "term": "",
+   "use": [
+    "Изучите, какие программные продукты могут выиграть от ИИ‑модернизации.",
+    "Если вы консультант, предлагайте услуги по интеграции ИИ в уже существующее ПО.",
+    "Следите за новостями о сделках Aries, чтобы понять тренды в AI‑трансформации бизнеса."
+   ],
+   "money": null,
+   "category": "Рынки и экономика",
+   "model": "openai/gpt-oss-120b"
   },
   {
    "id": "da2d5ec52b663c",
@@ -3067,7 +3415,18 @@
    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
    "title_en": "State of Open Source on Hugging Face: Fall 2026",
    "summary_en": "",
-   "pending": true
+   "pending": false,
+   "title_ru": "Отчёт Hugging Face о состоянии Open Source в осени 2026 года",
+   "simple": "Hugging Face опубликовал обзор текущего состояния открытого программного обеспечения в сфере ИИ за осень 2026 года. В нём собраны тенденции, популярные модели и активные проекты.",
+   "term": "",
+   "use": [
+    "Прочитайте отчёт, чтобы узнать, какие открытые модели сейчас востребованы.",
+    "Подключитесь к сообществу Hugging Face для обмена опытом и совместных проектов.",
+    "Используйте популярные открытые модели в своих прототипах, экономя на лицензиях."
+   ],
+   "money": null,
+   "category": "Open source",
+   "model": "openai/gpt-oss-120b"
   },
   {
    "id": "ad98d0887e322f",
@@ -12657,158 +13016,6 @@
    ],
    "money": null,
    "category": "Агенты",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "2059ff8340bbc5",
-   "date": "2026-11-14T23:59:28Z",
-   "addedAt": "2026-11-15T06:46:33Z",
-   "source": "Simon Willison",
-   "sourceType": "expert",
-   "url": "https://simonwillison.net/2026/Nov/14/datasette-llm/",
-   "title_en": "datasette-llm 0.1a11",
-   "summary_en": "Release: datasette-llm 0.1a11 datasette-llm is the intermediate plugin for Datasette that supports configuring LLMs for use with other Datasette plugins. This release adds support for OpenAI-compatible endpoints, so you can configure Datasette to use an LLM hosted anywhere that talks the OpenAI pseudo-standard web protocol. This means that if you're running local models with LM Studio or Ollama or llama.cpp (which just hit v1.0.0 ) you can run Datasette via uvx like this: wget https://datasette.io/content.db uvx --with datasette-agent datasette \\ --root --secret 1 \\ -s plugins.datasette-llm.default_model ' { \"model\": \"lmstudio-qwen\", \"model_name\": \"qwen/qwen3.8-27b\", \"api_base\":…",
-   "pending": false,
-   "title_ru": "Обновление плагина datasette-llm: поддержка любых OpenAI‑совместимых моделей",
-   "simple": "Вышла версия 0.1a11 плагина datasette-llm, который теперь умеет работать с любыми сервисами, поддерживающими OpenAI‑псевдостандарт. Это значит, что можно подключить локальные модели из LM Studio, Ollama или llama.cpp и использовать их в Datasette.",
-   "term": "LLM — крупная языковая модель, способная генерировать текст по запросу.",
-   "use": [
-    "Попробуйте установить datasette-llm и подключить локальную модель через OpenAI‑совместимый эндпоинт.",
-    "Настройте Datasette для работы с вашими данными и экспериментируйте с запросами к модели.",
-    "Изучите документацию по uvx, чтобы запускать Datasette в изолированном окружении."
-   ],
-   "money": null,
-   "category": "Open source",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "7134e7e1ad670b",
-   "date": "2026-11-14T17:30:00Z",
-   "addedAt": "2026-11-14T19:17:23Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-   "title_en": "The AI graveyard: a running list of projects and startups that didn’t make it",
-   "summary_en": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-   "pending": false,
-   "title_ru": "Неудавшиеся AI‑проекты: список закрытых стартапов",
-   "simple": "В статье перечислены известные проекты в области искусственного интеллекта, которые были закрыты или не оправдали ожиданий, например Siri от Apple и попытка OpenAI создать «суперприложение». Это показывает, что даже крупные компании могут ошибаться в AI.",
-   "term": "super app — приложение, объединяющее множество функций и сервисов в одном интерфейсе",
-   "use": [
-    "Следите за новостями о запуске новых AI‑продуктов, чтобы заранее оценивать их реальную ценность.",
-    "Изучайте причины провалов, чтобы избегать похожих ошибок в своих проектах.",
-    "Оценивайте, насколько заявленные возможности AI‑продукта соответствуют реальному спросу."
-   ],
-   "money": null,
-   "category": "Рынки и экономика",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "403e4bdfaeb683",
-   "date": "2026-11-14T17:27:25Z",
-   "addedAt": "2026-11-14T19:17:24Z",
-   "source": "BleepingComputer",
-   "sourceType": "media",
-   "url": "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/",
-   "title_en": "Cursor confirms security breach led to malicious Claude Code extension",
-   "summary_en": "Cursor confirmed it suffered a security breach that let hackers distribute a malicious Claude Code extension through its marketplace after stealing credentials from AI infrastructure provider Fireworks AI. [...]",
-   "pending": false,
-   "title_ru": "Cursor: взлом позволил распространить вредоносное расширение Claude Code",
-   "simple": "Компания Cursor сообщила о взломе, в результате которого хакеры получили доступ к учётным данным и разместили вредоносное расширение для Claude Code в их магазине. Это подчёркивает риски безопасности при работе с AI‑инструментами.",
-   "term": "security breach — несанкционированный доступ к системе, позволяющий злоумышленникам украсть данные или внедрить вредоносный код",
-   "use": [
-    "Обновляйте пароли и используйте двухфакторную аутентификацию для всех AI‑сервисов.",
-    "Проверяйте подписи и отзывы перед установкой новых расширений в AI‑инструментах.",
-    "Регулярно проверяйте логи доступа к своим AI‑аккаунтам."
-   ],
-   "money": null,
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "075bbfb634c2a8",
-   "date": "2026-11-14T16:34:15Z",
-   "addedAt": "2026-11-14T19:17:23Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/11/14/asian-governments-react-to-nvidia-ceo-jensen-huangs-exit/",
-   "title_en": "Asian governments react to Nvidia CEO Jensen Huang’s exit",
-   "summary_en": "Some governments moved to confirm chip supply commitments, while others are monitoring the impact on local projects or addressing ongoing investigations.",
-   "pending": false,
-   "title_ru": "Азиатские страны реагируют на уход Дженсена Хуана из Nvidia",
-   "simple": "После ухода главы Nvidia некоторые азиатские правительства уточняют обязательства поставок чипов, а другие следят за влиянием на местные проекты и расследования. Это важно для регионального развития AI‑технологий.",
-   "term": "",
-   "use": [
-    "Следите за официальными заявлениями правительств о поставках AI‑чипов, чтобы планировать свои проекты.",
-    "Учитывайте возможные задержки в поставках оборудования при разработке AI‑решений.",
-    "Ищите альтернативные поставщики, если возникнут проблемы с доступностью чипов."
-   ],
-   "money": null,
-   "category": "Железо",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "567fa298898a17",
-   "date": "2026-11-14T15:12:19Z",
-   "addedAt": "2026-11-14T19:17:23Z",
-   "source": "The Verge",
-   "sourceType": "media",
-   "url": "https://www.theverge.com/tech/1033781/nvidia-jensen-huang-last-visionary-showman-founder-ceo",
-   "title_en": "Jensen Huang and the decline of the visionary showman founder CEO",
-   "summary_en": "On January 6th, 2025, Nvidia CEO Jensen Huang got his rockstar moment at last. He strode triumphantly onstage, hand raised in the air, to the claps and cheers of a 14,000-person arena absolutely packed with influencers and fans, their faces awash in blue glow, as he made his entrance in a black leather jacket that […]",
-   "pending": false,
-   "title_ru": "Дженсен Хуанг: конец эпохи «визионер‑шоу‑мэна» в Nvidia",
-   "simple": "На крупном мероприятии в 2025 году CEO Nvidia Дженсен Хуанг выступил перед 14 000 человек, демонстрируя свой статус лидера в AI‑индустрии. Это событие отражает изменения в имидже руководителей технологических компаний.",
-   "term": "",
-   "use": [
-    "Обратите внимание на публичные выступления лидеров AI‑компаний для понимания отраслевых трендов.",
-    "Следите за тем, как меняются стратегии компаний после смены руководства.",
-    "Используйте такие события как источник вдохновения для собственного профессионального развития."
-   ],
-   "money": null,
-   "category": "Рынки и экономика",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "82ab3d6d079489",
-   "date": "2026-11-14T13:00:00Z",
-   "addedAt": "2026-11-14T14:16:11Z",
-   "source": "Wired",
-   "sourceType": "media",
-   "url": "https://www.wired.com/story/beware-the-new-ai-fueled-ransomware-boom/",
-   "title_en": "Beware the New AI-Fueled Ransomware Boom",
-   "summary_en": "Fully automated ransomware hasn’t arrived—yet. But seemingly unsophisticated attackers are using AI tools to wreak havoc.",
-   "pending": false,
-   "title_ru": "Новый бум AI‑поддерживаемого вымогательства",
-   "simple": "Злоумышленники используют инструменты искусственного интеллекта для создания более быстрых и «умных» атак вымогательского программного обеспечения. Пока полностью автоматизированные версии ещё не появились, но уже виден рост активности.",
-   "term": "Вымогательное ПО — вредоносная программа, блокирующая доступ к данным и требующая выкуп за их разблокировку.",
-   "use": [
-    "Следите за обновлениями антивирусов, которые учитывают новые AI‑методы.",
-    "Обучите сотрудников распознавать фишинговые письма, часто используемые как стартовая точка атак."
-   ],
-   "money": null,
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "b84b4c49c41de9",
-   "date": "2026-11-14T11:00:00Z",
-   "addedAt": "2026-11-14T14:16:11Z",
-   "source": "Wired",
-   "sourceType": "media",
-   "url": "https://www.wired.com/story/no-pilots-few-air-traffic-controllers-what-could-go-wrong/",
-   "title_en": "No Pilots. Few Air Traffic Controllers. What Could Go Wrong?",
-   "summary_en": "Normally, aviation is slow to embrace new technology—but AI has come for the skies.",
-   "pending": false,
-   "title_ru": "AI в авиации: что произойдёт без пилотов и диспетчеров?",
-   "simple": "Искусственный интеллект начинает проникать в управление полётами, заменяя часть пилотов и диспетчеров. Это может ускорить процессы, но также вызывает вопросы о надёжности и безопасности.",
-   "term": "Автономный полёт — система, способная управлять самолётом без участия человека, используя ИИ для принятия решений.",
-   "use": [
-    "Изучите базовые принципы ИИ в управлении транспортом, если работаете в авиационной отрасли.",
-    "Обратите внимание на новые регулятивные требования к системам автопилота."
-   ],
-   "money": null,
-   "category": "Применение",
    "model": "openai/gpt-oss-120b"
   }
  ]
