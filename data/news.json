@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-05T04:28:27Z",
+ "updated": "2026-12-05T14:29:41Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "ee1fd140c698d9",
+   "date": "2026-12-05T13:00:00Z",
+   "addedAt": "2026-12-05T14:29:23Z",
+   "source": "Wired",
+   "sourceType": "media",
+   "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+   "title_en": "Vagueposting Is Fueling AI-Related Encryption Panic",
+   "summary_en": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+   "pending": false,
+   "title_ru": "Паника вокруг шифрования из‑за слухов об ИИ",
+   "simple": "Неделя громких заявлений и спекуляций заставила людей думать, что шифрование уже взломано из‑за ИИ, но это не так. Это важно, потому что многие боятся, что их данные могут стать уязвимыми.",
+   "term": "шифрование — процесс преобразования данных в код, который нельзя прочитать без специального ключа.",
+   "use": [
+    "Проверьте, какие протоколы шифрования используют ваши сервисы, и убедитесь, что они актуальны.",
+    "Не меняйте настройки безопасности только из страха, а опирайтесь на официальные рекомендации экспертов."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "eb725a415862e7",
+   "date": "2026-12-05T06:14:18Z",
+   "addedAt": "2026-12-05T14:29:23Z",
+   "source": "Simon Willison",
+   "sourceType": "expert",
+   "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+   "title_en": "Quoting Lawrence Lessig",
+   "summary_en": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t ordinary people get the same privilege? [...] Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff. — Lawrence…",
+   "pending": false,
+   "title_ru": "Искусственный интеллект и двойные стандарты в написании текстов",
+   "simple": "Автор сравнивает, как известные люди используют помощников для написания, но обычных людей часто критикуют за то же самое с ИИ. Это поднимает вопрос о справедливости и этике использования ИИ в работе.",
+   "term": "",
+   "use": [
+    "Если вы используете ИИ для создания контента, открыто указывайте это в описании.",
+    "Сравните свои тексты, созданные ИИ, с оригинальными, чтобы контролировать качество."
+   ],
+   "money": null,
+   "category": "Регулирование",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "dde2fffd59d46f",
    "date": "2026-12-05T00:14:47Z",
@@ -13018,48 +13060,6 @@
    ],
    "money": null,
    "category": "Применение",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "8e707f9e30b1d6",
-   "date": "2026-11-15T09:00:37Z",
-   "addedAt": "2026-11-15T14:50:06Z",
-   "source": "Help Net Security",
-   "sourceType": "media",
-   "url": "https://www.helpnetsecurity.com/2026/11/15/week-in-review-secret-stealer-hits-github-repos-claude-code-turned-into-remote-controlled-implant/",
-   "title_en": "Week in review: Secret stealer hits GitHub repos, Claude Code turned into remote-controlled implant",
-   "summary_en": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: What a security leader should tell the CEO about leaked credentials In this Help Net Security interview, Eric Fourrier, CEO of GitGuardian, talks about leaked credentials and personal liability for security leaders and boards. He explains how fear of blame pushes mistakes out of sight, and what a security leader should be ready to tell a CEO about exposed keys. … More → The post Week in review: Secret stealer hits GitHub repos, Claude Code turned into remote-controlled implant appeared first on Help Net Security .",
-   "pending": false,
-   "title_ru": "Обзор недели: вредоносный код и AI‑имплант",
-   "simple": "На прошлой неделе обнаружили вредоносный код, крадущий данные из репозиториев GitHub, а также эксперимент, где код Claude был превращён в управляемый имплант. Это показывает, как AI может использоваться в киберугрозах.",
-   "term": "remote-controlled implant — удалённо управляемый программный модуль, внедряемый в систему для выполнения команд",
-   "use": [
-    "Обновляйте зависимости и проверяйте репозитории на наличие подозрительных скриптов.",
-    "Следите за новостями в сфере кибербезопасности, чтобы быстро реагировать на новые типы угроз."
-   ],
-   "money": null,
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "cc7b7d65085832",
-   "date": "2026-11-15T03:49:47Z",
-   "addedAt": "2026-11-16T01:07:14Z",
-   "source": "Simon Willison",
-   "sourceType": "expert",
-   "url": "https://simonwillison.net/2026/Nov/15/datasette-agent/",
-   "title_en": "datasette-agent 0.6a0",
-   "summary_en": "Release: datasette-agent 0.6a0 Accumulated small fixes for Datasette Agent, my agent plugin for Datasette that lets you ask questions about your data. Most notably, it now adds an agent prompt directly to the Datasette homepage, with support for hash-mentions of tables and queries: Tags: datasette-agent , llm , datasette , llms , ai , generative-ai",
-   "pending": false,
-   "title_ru": "datasette-agent 0.6a0: агент теперь доступен на главной странице",
-   "simple": "В новой версии 0.6a0 плагина datasette-agent добавлен вводный запрос прямо на главную страницу Datasette, позволяющий задавать вопросы к данным с поддержкой упоминаний таблиц и запросов. Это упрощает работу с данными через естественный язык.",
-   "term": "LLM — крупная языковая модель, способная генерировать текст и отвечать на вопросы, обученная на больших объёмах данных.",
-   "use": [
-    "Откройте главную страницу вашего Datasette и попробуйте задать простой вопрос о данных, используя новый вводный запрос.",
-    "Используйте упоминания таблиц (#table) в запросах, чтобы быстро переключаться между разными наборами данных."
-   ],
-   "money": null,
-   "category": "Агенты",
    "model": "openai/gpt-oss-120b"
   }
  ]
