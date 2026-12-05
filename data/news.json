@@ -1,7 +1,139 @@
 {
- "updated": "2026-12-05T14:29:41Z",
+ "updated": "2026-12-05T22:22:59Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "03ab832ce1952b",
+   "date": "2026-12-05T20:22:40Z",
+   "addedAt": "2026-12-05T22:22:30Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "title_en": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "summary_en": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+   "pending": false,
+   "title_ru": "OpenAI и Anthropic: уязвимости в криптографии не представляют немедленной угрозы",
+   "simple": "Компании OpenAI и Anthropic сообщили, что обнаружили слабости в математике, лежащей в основе интернет‑криптографии. Они заявили, что эти уязвимости не опасны для обычных пользователей сейчас.",
+   "term": "Криптография — наука о защите информации с помощью математических методов.",
+   "use": [
+    "Следите за обновлениями стандартов безопасности от NIST.",
+    "Если вы разрабатываете сервисы, проверьте, поддерживают ли они постквантовую криптографию.",
+    "Обратите внимание на рекомендации по переходу на новые алгоритмы в своей инфраструктуре."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "aa094c6772274c",
+   "date": "2026-12-05T19:52:40Z",
+   "addedAt": "2026-12-05T22:22:29Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "title_en": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "summary_en": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+   "pending": false,
+   "title_ru": "OpenAI и Anthropic нашли слабости в интернет‑криптографии",
+   "simple": "Исследователи OpenAI и Anthropic независимо обнаружили уязвимости в текущих криптографических алгоритмах, используемых в интернете. Они сразу сообщили об этом правительству США.",
+   "term": "Постквантовая криптография — новые алгоритмы, устойчивые к атакам квантовых компьютеров.",
+   "use": [
+    "Узнайте, какие протоколы в вашем проекте уже поддерживают постквантовые алгоритмы.",
+    "Планируйте обновление библиотек шифрования в ближайшие месяцы.",
+    "Следите за официальными рекомендациями NIST по переходу на новые стандарты."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "9b8de0da4a23b9",
+   "date": "2026-12-05T19:29:11Z",
+   "addedAt": "2026-12-05T22:22:30Z",
+   "source": "BleepingComputer",
+   "sourceType": "media",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+   "title_en": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+   "summary_en": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+   "pending": false,
+   "title_ru": "Anthropic и OpenAI подтвердили уязвимости в криптографии интернета",
+   "simple": "Компания Anthropic и OpenAI публично заявили, что их исследователи нашли слабости в криптографических методах, защищающих онлайн‑коммуникацию. Уязвимости связаны с фундаментальной математикой, но пока не представляют угрозы.",
+   "term": "Криптографические стандарты — набор правил и алгоритмов, определяющих, как шифровать и расшифровывать данные.",
+   "use": [
+    "Проверьте, используют ли ваши сервисы актуальные версии TLS‑протоколов.",
+    "Обновите зависимости до последних версий, где уже внедрены исправления.",
+    "Следите за новостями о переходе к постквантовым алгоритмам."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "ad0bab3d154fde",
+   "date": "2026-12-05T18:51:03Z",
+   "addedAt": "2026-12-05T22:22:30Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "title_en": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "summary_en": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+   "pending": false,
+   "title_ru": "YouTube прекращает выплаты за полностью AI‑созданные треки",
+   "simple": "YouTube объявил, что перестанет платить авторам музыки, полностью сгенерированной искусственным интеллектом. Платформа не будет полностью демонтировать такие треки, но их монетизация будет ограничена.",
+   "term": "AI‑генерированная музыка — композиции, созданные полностью алгоритмами без участия человека.",
+   "use": [
+    "Если вы музыкант, избегайте полностью AI‑созданных треков для монетизации на YouTube.",
+    "Используйте AI как вспомогательный инструмент, а не как единственный источник контента.",
+    "Следите за политикой YouTube по поводу AI‑контента, чтобы не нарушить правила."
+   ],
+   "money": null,
+   "category": "Применение",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "eae8be8904435b",
+   "date": "2026-12-05T18:13:53Z",
+   "addedAt": "2026-12-05T22:22:30Z",
+   "source": "Simon Willison",
+   "sourceType": "expert",
+   "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+   "title_en": "Quoting Joint statement from OpenAI and Anthropic",
+   "summary_en": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography⁠ . — Joint statement from OpenAI and Anthropic , on recent…",
+   "pending": false,
+   "title_ru": "OpenAI и Anthropic поддерживают переход к постквантовой криптографии",
+   "simple": "В совместном заявлении OpenAI и Anthropic подтвердили, что найденные уязвимости не влияют на новые постквантовые стандарты и призвали ускорить их внедрение. Они считают, что новые алгоритмы безопаснее.",
+   "term": "Постквантовая криптография — методы шифрования, которые остаются надёжными даже при наличии мощных квантовых компьютеров.",
+   "use": [
+    "Рассмотрите возможность обучения персонала новым принципам постквантовой криптографии.",
+    "Внедрите в свои проекты библиотеки, поддерживающие постквантовые алгоритмы.",
+    "Следите за официальными рекомендациями NIST о сроках перехода."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "84099a80f39a3b",
+   "date": "2026-12-05T14:09:12Z",
+   "addedAt": "2026-12-05T22:22:29Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+   "title_en": "How to train your robot, with Odyssey CEO Oliver Cameron",
+   "summary_en": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+   "pending": false,
+   "title_ru": "Как обучать роботов: интервью с CEO Odyssey Оливером Кэмероном",
+   "simple": "В подкасте обсуждают, как компания Odyssey создает так называемые world models — модели, способные управлять роботами в реальном мире. Это интересно, потому что такие модели могут сделать роботов более автономными.",
+   "term": "world model — модель, которая предсказывает последствия действий в реальном мире и использует эти предсказания для управления устройствами",
+   "use": [
+    "Посмотрите запись интервью, чтобы понять подход к обучению роботов.",
+    "Изучите базовые принципы world models, если работаете с робототехникой или планируете её внедрять.",
+    "Попробуйте применить идеи из интервью в небольших проектах с симуляторами роботов."
+   ],
+   "money": null,
+   "category": "Модели",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "ee1fd140c698d9",
    "date": "2026-12-05T13:00:00Z",
@@ -18,6 +150,28 @@
    "use": [
     "Проверьте, какие протоколы шифрования используют ваши сервисы, и убедитесь, что они актуальны.",
     "Не меняйте настройки безопасности только из страха, а опирайтесь на официальные рекомендации экспертов."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "819f28e69b8a52",
+   "date": "2026-12-05T09:00:00Z",
+   "addedAt": "2026-12-05T22:22:26Z",
+   "source": "OpenAI",
+   "sourceType": "company",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "title_en": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "summary_en": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "pending": false,
+   "title_ru": "OpenAI и Anthropic призвали ускорить переход к постквантовой криптографии",
+   "simple": "OpenAI и Anthropic сообщили о слабостях в текущих онлайн‑криптосистемах и поддержали более быстрый переход к стандартам NIST, устойчивым к квантовым компьютерам. Это важно, потому что безопасность данных может зависеть от этих технологий.",
+   "term": "постквантовая криптография — методы шифрования, которые остаются надёжными даже в эпоху мощных квантовых компьютеров",
+   "use": [
+    "Следите за обновлениями стандартов NIST, если отвечаете за безопасность ИТ‑систем.",
+    "Обновите используемые библиотеки шифрования до версий, поддерживающих постквантовые алгоритмы.",
+    "Проведите аудит текущих криптопротоколов на наличие известных уязвимостей."
    ],
    "money": null,
    "category": "Безопасность",
@@ -755,6 +909,28 @@
    "model": "openai/gpt-oss-120b"
   },
   {
+   "id": "03329e0b5db78d",
+   "date": "2026-12-03T19:52:11Z",
+   "addedAt": "2026-12-05T22:22:30Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+   "title_en": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+   "summary_en": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+   "pending": false,
+   "title_ru": "Глава Nvidia обвинил утечки в цепочке поставок в контрабанде чипов",
+   "simple": "Генеральный директор Nvidia Дженсен Хуанг сказал, что из‑за утечек в цепочке поставок компания не может отследить, куда уходят её микросхемы, если покупатели их перепродают. Это важно, потому что такие потери могут влиять на доступность технологий для разработчиков ИИ.",
+   "term": "чип‑смuggling — незаконная перепродажа микросхем, когда они уходят от оригинального покупателя к третьим лицам.",
+   "use": [
+    "Обратите внимание на поставщиков компонентов, выбирая тех, у кого прозрачная логистика.",
+    "Если вы работаете в сфере разработки, планируйте запасные варианты поставок микросхем.",
+    "Следите за новостями о регулировании цепочек поставок, чтобы своевременно адаптировать свои проекты."
+   ],
+   "money": null,
+   "category": "Железо",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
    "id": "cc1f9018dde7f1",
    "date": "2026-12-03T18:00:00Z",
    "addedAt": "2026-12-04T06:05:40Z",
@@ -1265,6 +1441,28 @@
    ],
    "money": null,
    "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "376037a3eed9b9",
+   "date": "2026-12-03T10:00:00Z",
+   "addedAt": "2026-12-05T22:22:30Z",
+   "source": "Wired",
+   "sourceType": "media",
+   "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+   "title_en": "The Jensen Huang Scandal Has Only Gotten Worse",
+   "summary_en": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
+   "pending": false,
+   "title_ru": "Скандал вокруг Дженсена Хуанга усиливается: новые детали в Конгрессе",
+   "simple": "Во время слушаний в Конгрессе о поставках микросхем появляются новые сведения о связях Дженсена Хуанга и Nvidia с возможными нарушениями. Это может повлиять на репутацию компании и её позиции на рынке ИИ‑технологий.",
+   "term": "",
+   "use": [
+    "Следите за официальными заявлениями Nvidia, чтобы корректировать свои планы по использованию их продуктов.",
+    "Если вы работаете с оборудованием Nvidia, проверяйте наличие альтернативных поставщиков.",
+    "Оценивайте риски сотрудничества с компаниями, находящимися под публичным расследованием."
+   ],
+   "money": null,
+   "category": "Железо",
    "model": "openai/gpt-oss-120b"
   },
   {
@@ -12869,197 +13067,6 @@
    ],
    "money": null,
    "category": "Open source",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "fa232e2aaf8a19",
-   "date": "2026-11-15T23:30:00Z",
-   "addedAt": "2026-11-16T01:07:14Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market/",
-   "title_en": "Indian chip startup Bharat Semi lands $24M seed round as it eyes global AI sensor market",
-   "summary_en": "Bharat Semi says it has secured design wins for its AI-enabled sensor technology with companies including General Atomics.",
-   "pending": false,
-   "title_ru": "Индийский стартап Bharat Semi привлек $24 млн для AI‑сенсоров",
-   "simple": "Стартап из Индии получил инвестиции для разработки сенсоров с искусственным интеллектом и уже заключил контракты с крупными клиентами. Это открывает возможности для новых продуктов в сфере датчиков.",
-   "term": "",
-   "use": [
-    "Изучите, какие типы AI‑сенсоров могут улучшить ваши устройства или процессы.",
-    "Подумайте о сотрудничестве с поставщиками подобных сенсоров для прототипов."
-   ],
-   "money": null,
-   "category": "Железо",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "67eb98ac1cd8e0",
-   "date": "2026-11-15T23:20:27Z",
-   "addedAt": "2026-11-19T11:52:18Z",
-   "source": "Simon Willison",
-   "sourceType": "expert",
-   "url": "https://simonwillison.net/2026/Nov/15/datasette/",
-   "title_en": "datasette 1.0a43",
-   "summary_en": "Release: datasette 1.0a43 I've been leaning hard into Claude Fable 5.2 to help knock things off the 1.0 milestone , which is now 53% complete. The biggest 1.0 item in this release is streaming support for output renderers - the built-in TSV and CSV export mechanisms now use this as well, and plugins can register themselves as capable of streaming every row in a table in one go via the new Response.stream() method. There are a couple of security fixes, one of which I deemed deserving of a GitHub advisory : private stored queries could be exposed, granting access to the title and SQL of the query (but not allowing that query to be executed). There are dozens of smaller improvements. The row…",
-   "pending": false,
-   "title_ru": "datasette 1.0a43: потоковая поддержка CSV/TSV и исправления безопасности",
-   "simple": "Обновление Datasette вводит потоковую выгрузку CSV и TSV, позволяя экспортировать миллионы строк без полной загрузки в память. Также исправлены уязвимости, связанные с приватными запросами.",
-   "term": "Потоковая выгрузка — процесс передачи данных частями, а не целиком, что снижает нагрузку на память.",
-   "use": [
-    "Обновите Datasette до версии 1.0a43, чтобы выгружать большие таблицы эффективно.",
-    "Проверьте настройки безопасности после обновления, чтобы убедиться, что приватные запросы защищены."
-   ],
-   "money": null,
-   "category": "Open source",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "87d7014c15ee68",
-   "date": "2026-11-15T22:00:01Z",
-   "addedAt": "2026-11-16T01:07:12Z",
-   "source": "OpenAI",
-   "sourceType": "company",
-   "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-   "title_en": "A step toward defining the Standard Model on a lattice",
-   "summary_en": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
-   "pending": false,
-   "title_ru": "GPT‑6 помог доказать кандидатуру модели Стандартной модели на решётке",
-   "simple": "Исследователи использовали модель GPT‑6 Astra, чтобы оформить доказательство новой идеи о нелинейном определении Стандартной модели в физике. Это показывает, как ИИ может помогать в сложных теоретических задачах.",
-   "term": "GPT‑6 Astra — крупная языковая модель, обученная генерировать научные тексты и помогать в формулировании доказательств.",
-   "use": [
-    "Следите за публикациями, где ИИ используется в фундаментальных исследованиях, чтобы понять новые методы работы.",
-    "Если вы учёный, попробуйте использовать крупные языковые модели для генерации идей и проверок гипотез."
-   ],
-   "money": null,
-   "category": "Исследования",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "4b0fc5b701ffd7",
-   "date": "2026-11-15T22:00:00Z",
-   "addedAt": "2026-11-16T01:07:12Z",
-   "source": "OpenAI",
-   "sourceType": "company",
-   "url": "https://openai.com/index/our-new-blog-for-science",
-   "title_en": "Our new blog for science",
-   "summary_en": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.",
-   "pending": false,
-   "title_ru": "Открыт новый блог OpenAI о науке",
-   "simple": "OpenAI запустил блог, где публикуются результаты исследований, практические методы и истории учёных, использующих ИИ для научных открытий. Это полезный ресурс для тех, кто интересуется применением ИИ в науке.",
-   "term": "",
-   "use": [
-    "Подпишитесь на блог, чтобы получать свежие идеи о том, как ИИ может ускорить исследования.",
-    "Применяйте описанные в статьях методы в своих проектах, если работаете над научными задачами."
-   ],
-   "money": null,
-   "category": "Исследования",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "9e3d554c6cb56d",
-   "date": "2026-11-15T21:56:35Z",
-   "addedAt": "2026-11-16T01:07:14Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/11/15/is-bad-news-for-jensen-huang-also-bad-news-for-the-ai-industry/",
-   "title_en": "Is bad news for Jensen Huang also bad news for the AI industry?",
-   "summary_en": "\"Jensen is Nvidia, right? And so much of this economy is riding on Nvidia.\"",
-   "pending": false,
-   "title_ru": "Падение Nvidia может отразиться на всей AI‑индустрии?",
-   "simple": "Статья обсуждает, насколько экономика зависит от Nvidia и её CEO Дженсена Хуана, и какие последствия могут быть, если компания столкнётся с проблемами. Это важно, потому что многие AI‑проекты используют её оборудование.",
-   "term": "",
-   "use": [
-    "Следите за новостями о Nvidia, чтобы оценивать риски при выборе её решений для своих проектов.",
-    "Рассмотрите альтернативные поставщики GPU, если хотите снизить зависимость от одной компании."
-   ],
-   "money": null,
-   "category": "Рынки и экономика",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "1207b5c1c70bbc",
-   "date": "2026-11-15T19:15:43Z",
-   "addedAt": "2026-11-15T20:26:00Z",
-   "source": "The Verge",
-   "sourceType": "media",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china",
-   "title_en": "Congress wants to tighten export rules on AI chips after Nvidia spy scandal",
-   "summary_en": "Unsurprisingly, following the scandal involving now-former Nvidia CEO Jensen Huang and a suspected Chinese spy, Congress is looking to further restrict exports of AI chips. Both Democrats and Republicans have voiced support for various measures and bills that would tighten rules and have demanded that Huang and other Nvidia leaders testify before Congress. Senate Minority […]",
-   "pending": false,
-   "title_ru": "Конгресс хочет ужесточить экспорт правил для AI‑чипов после скандала с Nvidia",
-   "simple": "После скандала с подозреваемым шпионом в Nvidia, законодатели планируют ограничить экспорт процессоров, используемых в искусственном интеллекте. Это важно, потому что такие ограничения могут изменить рынок технологий.",
-   "term": "AI‑чипы — специализированные процессоры, ускоряющие вычисления моделей искусственного интеллекта.",
-   "use": [
-    "Следите за изменениями в законодательстве, если ваша компания работает с экспортом технологий.",
-    "Оцените, насколько ваши поставки зависят от американских AI‑чипов и ищите альтернативы.",
-    "Подготовьте документы для возможных новых требований к экспорту."
-   ],
-   "money": null,
-   "category": "Регулирование",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "4201db3ac6828c",
-   "date": "2026-11-15T18:29:53Z",
-   "addedAt": "2026-11-15T20:26:01Z",
-   "source": "BleepingComputer",
-   "sourceType": "media",
-   "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
-   "title_en": "FBI warns ARTEX AI hacking tool is powering global cyberattacks",
-   "summary_en": "The FBI is warning that hackers are using an AI-powered penetration testing framework called ARTEX to automate cyberattacks against organizations worldwide, including a recent ConnectWise supply-chain breach that compromised Microsoft 365 customer environments. [...]",
-   "pending": false,
-   "title_ru": "FBI предупреждает, что инструмент ARTEX AI используется в глобальных кибератаках",
-   "simple": "ФБР сообщает, что хакеры применяют AI‑инструмент ARTEX для автоматизации взломов, в том числе в недавнем инциденте с ConnectWise. Это показывает, как искусственный интеллект может усиливать киберугрозы.",
-   "term": "penetration testing — проверка безопасности системы имитацией реальных атак.",
-   "use": [
-    "Обновите антивирусные и защитные решения, учитывая новые AI‑инструменты.",
-    "Проведите аудит безопасности, особенно в цепочках поставок программного обеспечения.",
-    "Обучите сотрудников распознавать подозрительные активности, связанные с автоматизированными сканерами."
-   ],
-   "money": null,
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "0a0eb0d9ab0ecc",
-   "date": "2026-11-15T12:00:00Z",
-   "addedAt": "2026-11-15T14:50:06Z",
-   "source": "Wired",
-   "sourceType": "media",
-   "url": "https://www.wired.com/story/ai-djs-completely-kill-my-groove/",
-   "title_en": "AI DJs Completely Kill My Groove",
-   "summary_en": "YouTube Music and Spotify want synthetic hosts to curate your playlists. Their awkward banter and bogus song trivia are ruining the vibe.",
-   "pending": false,
-   "title_ru": "AI‑диджеи портят настроение в плейлистах",
-   "simple": "Сервисы YouTube Music и Spotify тестируют искусственных ведущих, которые комментируют песни. Их неуклюжие реплики и выдуманные факты портят атмосферу прослушивания.",
-   "term": "synthetic host — искусственный ведущий, генерирующий речь для подбора музыки",
-   "use": [
-    "Попробуйте отключить автоматические комментарии в настройках сервиса, если они доступны.",
-    "Следите за обновлениями сервисов, чтобы вовремя отключать новые функции, если они вам не нравятся."
-   ],
-   "money": null,
-   "category": "Применение",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "fd252e616a38b9",
-   "date": "2026-11-15T11:00:00Z",
-   "addedAt": "2026-11-15T14:50:06Z",
-   "source": "Wired",
-   "sourceType": "media",
-   "url": "https://www.wired.com/story/this-ai-tamagotchi-oats-turns-everyday-objects-into-needy-virtual-pets/",
-   "title_en": "This AI Tamagotchi Turns Everyday Objects Into Needy Virtual Pets",
-   "summary_en": "A Carnegie Mellon student’s tiny E Ink gadgets, called OATs, give houseplants, skateboards, and dumbbells expressive personalities to nudge you toward better habits.",
-   "pending": false,
-   "title_ru": "AI‑тамагочи оживляют обычные вещи",
-   "simple": "Студент из Carnegie Mellon создал небольшие гаджеты на E‑ink, которые превращают растения, скейтборды и гантели в виртуальных питомцев. Они подсказывают, как лучше ухаживать за вещью и формировать привычки.",
-   "term": "E Ink — технология электронных чернил, позволяющая отображать информацию без подсветки и с низким энергопотреблением",
-   "use": [
-    "Прикрепите такой гаджет к любимому предмету, чтобы получать мягкие напоминания о уходе за ним.",
-    "Используйте идеи подобных устройств для создания собственных простых напоминаний в доме."
-   ],
-   "money": null,
-   "category": "Применение",
    "model": "openai/gpt-oss-120b"
   }
  ]
