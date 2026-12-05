@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-04T22:36:52Z",
+ "updated": "2026-12-05T04:28:27Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "dde2fffd59d46f",
+   "date": "2026-12-05T00:14:47Z",
+   "addedAt": "2026-12-05T04:28:08Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "title_en": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "summary_en": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+   "pending": false,
+   "title_ru": "OpenAI сообщает о годовом доходе около $50 млрд",
+   "simple": "OpenAI, по сообщениям, имеет годовой доход около 50 миллиардов долларов, но квартальный рост застыл и возникли проблемы с биллингом новых моделей. Это важно для понимания масштабов рынка ИИ.",
+   "term": "",
+   "use": [
+    "Отслеживайте новости о новых моделях OpenAI, чтобы понять, какие возможности они открывают для вашего бизнеса.",
+    "Подумайте, как интегрировать готовые сервисы OpenAI в свои продукты, учитывая возможные проблемы с оплатой.",
+    "Следите за изменениями рекламных доходов, если используете рекламные инструменты в своих проектах."
+   ],
+   "money": null,
+   "category": "Рынки и экономика",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "a37aed59ac67f8",
    "date": "2026-12-04T21:02:42Z",
@@ -456,6 +478,28 @@
    ],
    "money": null,
    "category": "Модели",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "6c7d117aaa8ba0",
+   "date": "2026-12-04T00:00:00Z",
+   "addedAt": "2026-12-05T04:28:05Z",
+   "source": "OpenAI",
+   "sourceType": "company",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "title_en": "Sierra completes 3 months of work in 2 days with Codex",
+   "summary_en": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+   "pending": false,
+   "title_ru": "Sierra ускорила работу с Codex за 2 дня вместо 3 месяцев",
+   "simple": "Компания Sierra использовала Codex от OpenAI, чтобы за два дня создать внутреннюю AI‑платформу, помогающую сотрудникам искать ответы, готовиться к встречам и писать код. Это демонстрирует, как генеративный ИИ может ускорять бизнес‑процессы.",
+   "term": "Codex — модель от OpenAI, умеющая генерировать программный код и выполнять задачи, похожие на работу разработчика.",
+   "use": [
+    "Попробуйте внедрить готовый API Codex в свои внутренние инструменты для автоматизации рутинных задач.",
+    "Обучите сотрудников пользоваться AI‑помощником для быстрого поиска информации и подготовки к встречам.",
+    "Используйте Codex для ускорения написания и тестирования кода в небольших проектах."
+   ],
+   "money": null,
+   "category": "Разработка",
    "model": "openai/gpt-oss-120b"
   },
   {
@@ -3429,17 +3473,6 @@
    "model": "openai/gpt-oss-120b"
   },
   {
-   "id": "ad98d0887e322f",
-   "date": "2026-11-30T22:07:30Z",
-   "addedAt": "2026-12-02T04:39:43Z",
-   "source": "Ars Technica",
-   "sourceType": "media",
-   "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-   "title_en": "China’s new export rules may block US access to robotics hardware",
-   "summary_en": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-   "pending": true
-  },
-  {
    "id": "2ba6e89eb1d1ba",
    "date": "2026-11-30T21:17:40Z",
    "addedAt": "2026-12-01T07:00:50Z",
@@ -4490,7 +4523,29 @@
    "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
    "title_en": "Evaluating agents entirely on the Hub",
    "summary_en": "",
-   "pending": true
+   "pending": false,
+   "title_ru": "Оценка агентов полностью на Hub",
+   "simple": "Платформа Hugging Face предлагает проводить тесты и сравнения AI‑агентов прямо в своём сервисе Hub, без необходимости локального развертывания. Это упрощает работу исследователей и разработчиков.",
+   "term": "Агент — программный модуль, который принимает решения и действует в заданной среде, часто используя ИИ.",
+   "use": [
+    "Попробуйте загрузить свой агент в Hub и запустить базовые тесты там.",
+    "Сравните результаты вашего агента с публичными бенчмарк‑моделями, доступными в Hub.",
+    "Обратите внимание на требования к формату входных данных, указанные в документации Hub."
+   ],
+   "money": {
+    "idea": "Предложить услуги по настройке и оценке AI‑агентов для клиентов",
+    "how": [
+     "Изучите документацию Hub по оценке агентов",
+     "Создайте шаблоны тестов для типовых задач клиентов",
+     "Предложите клиентам провести оценку их моделей через Hub",
+     "Подготовьте отчёт с рекомендациями по улучшению"
+    ],
+    "who": "Разработчики и аналитики с опытом работы в машинном обучении и знакомые с платформой Hugging Face",
+    "effort": "средний",
+    "risk": "Зависимость от доступности и политики сервиса Hub"
+   },
+   "category": "Агенты",
+   "model": "openai/gpt-oss-120b"
   },
   {
    "id": "c91c032e523155",
@@ -5119,17 +5174,6 @@
    "money": null,
    "category": "Регулирование",
    "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "148a75b422c2ea",
-   "date": "2026-11-25T16:47:14Z",
-   "addedAt": "2026-12-02T04:39:43Z",
-   "source": "Ars Technica",
-   "sourceType": "media",
-   "url": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
-   "title_en": "Ars Live recap: Don’t expect military attacks on data centers to stop",
-   "summary_en": "Militaries have many reasons to target data centers and the cloud in wartime.",
-   "pending": true
   },
   {
    "id": "6b1c4ab3d05600",
