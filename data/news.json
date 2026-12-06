@@ -1,7 +1,51 @@
 {
- "updated": "2026-12-05T22:22:59Z",
+ "updated": "2026-12-06T04:01:32Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "3472e9852ecd16",
+   "date": "2026-12-05T23:57:34Z",
+   "addedAt": "2026-12-06T04:01:14Z",
+   "source": "Simon Willison",
+   "sourceType": "expert",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "title_en": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "summary_en": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've also updated the datasette.io homepage to show the advent calendar: Tags: sqlite , youtube , ai ,…",
+   "pending": false,
+   "title_ru": "Datasette Agent — AI‑помощник для анализа SQLite",
+   "simple": "Появился AI‑ассистент Datasette Agent, который помогает исследовать данные в базе SQLite и работать с графиками. Его можно попробовать в демо‑версии, войдя через GitHub.",
+   "term": "LLM — крупная языковая модель, способная генерировать текст и отвечать на запросы",
+   "use": [
+    "Попробуйте подключить свой SQLite‑файл к агенту через сайт agent.datasette.io.",
+    "Спросите у агента, как построить нужный график и добавить к нему пояснения.",
+    "Используйте полученные подсказки для самостоятельного анализа данных без программирования."
+   ],
+   "money": null,
+   "category": "Агенты",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "78c9d60c21dd67",
+   "date": "2026-12-05T23:12:52Z",
+   "addedAt": "2026-12-06T04:01:14Z",
+   "source": "Simon Willison",
+   "sourceType": "expert",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+   "title_en": "datasette-llm 0.2a0",
+   "summary_en": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai , llms",
+   "pending": false,
+   "title_ru": "Обновление datasette-llm 0.2a0: новые команды LLM в Datasette",
+   "simple": "В новой версии плагина добавлена подкоманда datasette llm, позволяющая управлять LLM‑моделью прямо из Datasette. Теперь можно задавать ключ API и выполнять запросы без отдельного инструмента.",
+   "term": "API‑ключ — код доступа, позволяющий программам использовать внешние сервисы",
+   "use": [
+    "Установите плагин datasette-llm и задайте свой OpenAI‑ключ через команду datasette llm keys set openai.",
+    "Запускайте запросы к модели LLM прямо из командной строки Datasette.",
+    "Интегрируйте полученные ответы в свои аналитические отчёты."
+   ],
+   "money": null,
+   "category": "Агенты",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "03ab832ce1952b",
    "date": "2026-12-05T20:22:40Z",
@@ -278,6 +322,28 @@
    "use": [
     "Посетите открытые вебинары и лекции по этике ИИ, чтобы понять, какие практики стоит внедрять в своей работе.",
     "Если вы разрабатываете ИИ‑продукты, учитывайте принципы «AI Bill of Rights» при проектировании функций."
+   ],
+   "money": null,
+   "category": "Регулирование",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "b8ef15878878f6",
+   "date": "2026-12-04T18:52:15Z",
+   "addedAt": "2026-12-06T04:01:14Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "title_en": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+   "summary_en": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+   "pending": false,
+   "title_ru": "Свидетельство Дженсена Хуана усилило проблемы Nvidia",
+   "simple": "Глава Nvidia Дженсен Хуанг выступил в Конгрессе, пытаясь опровергнуть историю о контрабанде чипов, но его слова лишь усугубили ситуацию. Это важно, потому что компания находится под повышенным вниманием регуляторов и инвесторов.",
+   "term": "Контрабанда чипов — незаконный ввоз микросхем, часто для обхода экспортных ограничений.",
+   "use": [
+    "Следите за новостями о регулятивных рисках в сфере полупроводников.",
+    "Если вы работаете в ИТ‑секторе, учитывайте возможные задержки поставок чипов.",
+    "Для инвесторов: оценивайте влияние политических заявлений на стоимость акций компаний."
    ],
    "money": null,
    "category": "Регулирование",
@@ -649,6 +715,27 @@
    "use": [
     "Следите за новостями о регуляции ИИ‑технологий, они могут влиять на рынок оборудования.",
     "Если вы работаете с ИИ‑моделями, учитывайте возможные ограничения на поставки чипов."
+   ],
+   "money": null,
+   "category": "Регулирование",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "65c68bfa98c850",
+   "date": "2026-12-04T00:14:12Z",
+   "addedAt": "2026-12-06T04:01:14Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+   "title_en": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+   "summary_en": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+   "pending": false,
+   "title_ru": "Воррен требует расследования лжи Хуана перед Конгрессом",
+   "simple": "Демократ Сена Уоррен заявила, что Дженсен Хуанг ввёл в заблуждение Конгресс и предложила передать дело в Министерство юстиции. Это может привести к юридическим последствиям для Nvidia.",
+   "term": "",
+   "use": [
+    "Отслеживайте развитие судебных разбирательств, которые могут влиять на рынок технологий.",
+    "Если вы консультант, готовьте рекомендации по управлению репутационными рисками для технологических компаний."
    ],
    "money": null,
    "category": "Регулирование",
@@ -3710,6 +3797,28 @@
    ],
    "money": null,
    "category": "Open source",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "ad98d0887e322f",
+   "date": "2026-11-30T22:07:30Z",
+   "addedAt": "2026-12-06T04:01:14Z",
+   "source": "Ars Technica",
+   "sourceType": "media",
+   "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+   "title_en": "China’s new export rules may block US access to robotics hardware",
+   "summary_en": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+   "pending": false,
+   "title_ru": "Новые правила экспорта Китая могут закрыть доступ США к робототехнике",
+   "simple": "Китай ввёл новые экспортные ограничения, которые могут ограничить поставки робототехнического оборудования в США, где компании, такие как Tesla, сильно зависят от китайских поставок. Это важный сигнал для производителей и пользователей робототехники.",
+   "term": "Экспортные ограничения — государственные меры, ограничивающие вывоз определённых товаров за границу.",
+   "use": [
+    "Следите за изменениями в цепочках поставок робототехники и ищите альтернативных поставщиков.",
+    "Если вы инженер, изучайте возможности локального производства компонентов.",
+    "Для бизнесов: планируйте запасы критически важных деталей заранее."
+   ],
+   "money": null,
+   "category": "Железо",
    "model": "openai/gpt-oss-120b"
   },
   {
@@ -12962,111 +13071,6 @@
    ],
    "money": null,
    "category": "Исследования",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "0ea5fbe79c2f43",
-   "date": "2026-11-16T00:00:28Z",
-   "addedAt": "2026-11-16T01:07:13Z",
-   "source": "NVIDIA",
-   "sourceType": "company",
-   "url": "https://blogs.nvidia.com/blog/ai-day-seoul-wrapup/",
-   "title_en": "AI Day Seoul Brings Together Korea’s Industry Leaders, Startups and Developer Communities",
-   "summary_en": "Over two days at COEX, more than 2,000 attendees converged for AI Day Seoul, bringing together Korea’s industry leaders, startups and developer communities advancing physical AI and AI agents. At the plenary sessions, Deepu Talla, vice president of robotics and edge AI at NVIDIA, said Korea is “punching above its weight,” with Doosan Robotics, Hyundai […]",
-   "pending": false,
-   "title_ru": "AI Day Seoul собрал лидеров индустрии, стартапы и разработчиков",
-   "simple": "На конференции в Сеуле более 2000 человек обсудили физический ИИ и ИИ‑агентов. Было интересно увидеть, как крупные компании и стартапы показывают свои разработки.",
-   "term": "",
-   "use": [
-    "Посетите онлайн‑трансляцию, если она будет доступна, чтобы узнать о новых решениях в робототехнике.",
-    "Следите за анонсами компаний‑участников, чтобы понять, какие технологии могут появиться в вашем секторе."
-   ],
-   "money": null,
-   "category": "Рынки и экономика",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "e3915f7e4cf071",
-   "date": "2026-11-16T00:00:00Z",
-   "addedAt": "2026-11-16T18:39:47Z",
-   "source": "OpenAI",
-   "sourceType": "company",
-   "url": "https://openai.com/index/the-kings-trust-and-openai",
-   "title_en": "The King’s Trust and OpenAI launch £1m partnership",
-   "summary_en": "The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work.",
-   "pending": false,
-   "title_ru": "The King’s Trust и OpenAI вложат £1 млн в обучение молодёжи ИИ",
-   "simple": "The King’s Trust совместно с OpenAI выделят миллион фунтов, чтобы обучить до 25 000 молодых людей в Великобритании практическим навыкам работы с ИИ. Это откроет новые карьерные возможности.",
-   "term": "",
-   "use": [
-    "Ищите бесплатные онлайн‑курсы и воркшопы, организуемые в рамках этой инициативы.",
-    "Если вы преподаватель, предложите включить ИИ‑модули в свои программы, используя материалы партнёров."
-   ],
-   "money": null,
-   "category": "Разработка",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "853b24ff0d6ecd",
-   "date": "2026-11-16T00:00:00Z",
-   "addedAt": "2026-11-16T18:39:48Z",
-   "source": "Hugging Face",
-   "sourceType": "company",
-   "url": "https://huggingface.co/blog/openrouter",
-   "title_en": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
-   "summary_en": "",
-   "pending": false,
-   "title_ru": "Hugging Face и OpenRouter упростят запуск открытых моделей",
-   "simple": "Hugging Face и OpenRouter объявили о сотрудничестве, которое сделает запуск открытых (open-weight) моделей проще и доступнее. Это поможет разработчикам быстрее экспериментировать с ИИ.",
-   "term": "",
-   "use": [
-    "Посетите платформы Hugging Face и OpenRouter, чтобы попробовать готовые модели без сложной настройки.",
-    "Если вы фрилансер‑разработчик, предлагайте клиентам быстрые прототипы на основе открытых моделей."
-   ],
-   "money": null,
-   "category": "Open source",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "3899b6e8ee3cc1",
-   "date": "2026-11-16T00:00:00Z",
-   "addedAt": "2026-11-17T02:29:47Z",
-   "source": "OpenAI",
-   "sourceType": "company",
-   "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
-   "title_en": "At Holiday Extras, dots get to work before anyone asks",
-   "summary_en": "Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work.",
-   "pending": false,
-   "title_ru": "В Holiday Extras автоматические подсказки помогают сотрудникам заранее",
-   "simple": "В компании Holiday Extras внедрили систему, которая сама предлагает отчёты и предупреждает о проблемах до того, как их заметят люди. Это ускоряет работу и снижает количество ошибок.",
-   "term": "",
-   "use": [
-    "Исследуйте возможности автоматических помощников для своих бизнес‑процессов.",
-    "Внедрите простые скрипты, которые будут отправлять напоминания о важных задачах."
-   ],
-   "money": null,
-   "category": "Разработка",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "128a04bf78b6cc",
-   "date": "2026-11-15T23:58:36Z",
-   "addedAt": "2026-11-19T11:52:18Z",
-   "source": "Simon Willison",
-   "sourceType": "expert",
-   "url": "https://simonwillison.net/2026/Nov/15/datasette-maplibre/",
-   "title_en": "datasette-maplibre 0.1a0",
-   "summary_en": "Release: datasette-maplibre 0.1a0 The first new Datasette geospatial plugin in quite a while! This one combines the excellent MapLibre GL library with OpenFreeMap , the free vector map server operated by Zsolt Ero (you should sponsor Zsolt on GitHub .) I built most of this with a single prompt to Claude Fable 5.2: Look at datasette-cluster-map and datasette-leaflet-geojson plugins, then look at ~/dev/tools/openfreemap-demo.html - then build a brand new Datasette plugin that uses maplibreGL and openfreemap and combines the features of those other two plugins - but be creative and think outside the box for other useful features the plugin might have \"Be creative and think outside the box\"…",
-   "pending": false,
-   "title_ru": "datasette‑maplibre 0.1a0: новый гео‑плагин с MapLibre GL и OpenFreeMap",
-   "simple": "Вышел плагин для Datasette, который соединяет библиотеку MapLibre GL и бесплатный векторный сервер OpenFreeMap, позволяя визуализировать геоданные прямо в интерфейсе. Плагин создан с помощью ИИ‑подсказок.",
-   "term": "MapLibre GL — открытая библиотека для отображения интерактивных карт в браузере.",
-   "use": [
-    "Установите плагин, если нужно быстро добавить карты в свои данные.",
-    "Проверьте совместимость с вашими текущими геоданными перед использованием."
-   ],
-   "money": null,
-   "category": "Open source",
    "model": "openai/gpt-oss-120b"
   }
  ]
