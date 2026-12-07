@@ -1,7 +1,266 @@
 {
- "updated": "2026-12-07T03:36:07Z",
+ "updated": "2026-12-07T15:41:33Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "4a0dc53e3d17e7",
+   "date": "2026-12-07T14:37:44Z",
+   "addedAt": "2026-12-07T15:40:56Z",
+   "source": "Help Net Security",
+   "sourceType": "media",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/opal-security-runtime-agent-steering/",
+   "title_en": "Opal Zero adds a kill switch to pause AI agents across the organization",
+   "summary_en": "Opal Security has launched Runtime Agent Steering in Opal Zero, extending its AI agent governance to the moment an agent acts. Opal Zero already discovers agents, links them to owners and governs their access on a just-in-time basis. The new feature evaluates each tool call before it runs, using context about the agent, its owner and the organization to allow the call, block it or redirect the agent to an approved path. The launch is … More → The post Opal Zero adds a kill switch to pause AI agents across the organization appeared first on Help Net Security .",
+   "pending": false,
+   "title_ru": "Opal Zero добавил кнопку остановки для AI‑агентов",
+   "simple": "Opal Zero теперь может проверять каждый вызов инструмента AI‑агента и при необходимости блокировать его. Это помогает компаниям контролировать действия ИИ в реальном времени.",
+   "term": "Kill switch — механизм, позволяющий мгновенно остановить работу программы или агента.",
+   "use": [
+    "Проверьте, есть ли в вашей компании инструменты, которые автоматически вызывают внешние сервисы, и настройте их на проверку через Opal Zero.",
+    "Обучите сотрудников, как реагировать на блокировку AI‑агента, чтобы быстро переключаться на альтернативные процессы."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "5457142399e32e",
+   "date": "2026-12-07T14:27:44Z",
+   "addedAt": "2026-12-07T15:40:56Z",
+   "source": "Ars Technica",
+   "sourceType": "media",
+   "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+   "title_en": "Tidal is getting rid of 29 million AI songs nobody asked for",
+   "summary_en": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+   "pending": false,
+   "title_ru": "Tidal удалит 29 млн ненужных AI‑песен",
+   "simple": "На Tidal ежедневно появляется около 85 000 AI‑песен, но 96 % из них никто не слушает. Сервис планирует избавиться от миллионов таких треков.",
+   "term": "",
+   "use": [
+    "Если вы создаёте AI‑музыку, ориентируйтесь на качество и уникальность, а не на количество выпусков.",
+    "Следите за тем, какие треки действительно находят аудиторию, и фокусируйтесь на их продвижении."
+   ],
+   "money": null,
+   "category": "Применение",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "8ba0fb1fbc4df0",
+   "date": "2026-12-07T14:27:32Z",
+   "addedAt": "2026-12-07T15:40:56Z",
+   "source": "Help Net Security",
+   "sourceType": "media",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/saviynt-agent-identity-authority/",
+   "title_en": "Saviynt brings AI agent authorization to existing enterprise gateways",
+   "summary_en": "Saviynt has announced the general availability of Agent Identity Authority, an identity provider (IDP) purpose-built for AI agents and non-human identities, within Saviynt Zuma. Unlike traditional IDPs that are designed to authenticate human identities, Agent Identity Authority establishes verifiable identities for AI agents, connects their actions to the humans or systems authorizing them, and preserves that delegated authority as tasks move across multiple agents and systems. Securing AI agents requires more than authentication The identity … More → The post Saviynt brings AI agent authorization to existing enterprise gateways appeared first on Help Net Security .",
+   "pending": false,
+   "title_ru": "Saviynt запустил идентификацию AI‑агентов в корпоративных шлюзах",
+   "simple": "Saviynt представил Agent Identity Authority — систему, которая даёт AI‑агентам проверяемую личность и связывает их действия с людьми, их уполномочившими.",
+   "term": "IDP (Identity Provider) — сервис, который подтверждает личность пользователя или устройства в системе.",
+   "use": [
+    "Если вы отвечаете за безопасность ИТ, изучите возможности Agent Identity Authority для контроля доступа AI‑агентов.",
+    "Внедрите процесс привязки действий AI‑агентов к конкретным сотрудникам для лучшего аудита."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "1a6a1ce0f9429f",
+   "date": "2026-12-07T14:15:17Z",
+   "addedAt": "2026-12-07T15:40:56Z",
+   "source": "Help Net Security",
+   "sourceType": "media",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations/",
+   "title_en": "Netwrix 1Secure maps the identities and credentials behind AI agents",
+   "summary_en": "Netwrix has announced it is extending Netwrix 1Secure with innovations to secure agentic AI. Using the new capabilities, now in beta, organizations can discover AI agents across their environments, identify ownership gaps, and see the sensitive data each agent can access. AI agents are already operating outside the view of IT and security teams, often with access to sensitive data. In Netwrix’s 2026 Data and Identity Security Report, 76% of organizations said they don’t fully … More → The post Netwrix 1Secure maps the identities and credentials behind AI agents appeared first on Help Net Security .",
+   "pending": false,
+   "title_ru": "Netwrix 1Secure теперь показывает, кто стоит за AI‑агентами",
+   "simple": "Netwrix 1Secure в бета‑версии позволяет находить AI‑агентов, видеть их владельцев и какие данные они могут использовать, что помогает закрыть слепые зоны безопасности.",
+   "term": "",
+   "use": [
+    "Запустите сканирование своей инфраструктуры с помощью Netwrix 1Secure, чтобы выявить неизвестные AI‑агенты.",
+    "Обновите политики доступа, ограничив права AI‑агентов к чувствительным данным, если они не нужны."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "db6646c43b5937",
+   "date": "2026-12-07T14:00:00Z",
+   "addedAt": "2026-12-07T15:40:56Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "title_en": "Cohere updates its open-source transcription model, launches a nano version",
+   "summary_en": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+   "pending": false,
+   "title_ru": "Cohere выпустил облегчённую модель транскрипции с очисткой речи",
+   "simple": "Cohere обновила свою откры‑сурсную модель транскрипции, добавив режим очистки речи, удобный для диктовки.",
+   "term": "",
+   "use": [
+    "Попробуйте использовать новую модель Cohere для автоматической записи встреч и последующего редактирования текста.",
+    "Если вы разрабатываете приложения с голосовым вводом, интегрируйте режим очистки речи для повышения точности распознавания."
+   ],
+   "money": null,
+   "category": "Open source",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "4adff231db0e3c",
+   "date": "2026-12-07T13:06:01Z",
+   "addedAt": "2026-12-07T15:40:56Z",
+   "source": "Help Net Security",
+   "sourceType": "media",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/google-token-misuse-detector-tool/",
+   "title_en": "Google previews a tool to catch AI assistants running up your bills",
+   "summary_en": "Google has added a tool to help businesses spot when AI assistants are generating unnecessary text that could drive up costs. The Token Misuse detector is enabled by default in the private preview of Agent Anomaly Detection on the Gemini Enterprise Agent Platform. It’s available to teams using version 2.1.0 or later of Google’s Agent Development Kit (ADK). How AI usage can go to waste AI providers often charge by the token, a small piece … More → The post Google previews a tool to catch AI assistants running up your bills appeared first on Help Net Security .",
+   "pending": false,
+   "title_ru": "Google представил инструмент для контроля расходов ИИ‑ассистентов",
+   "simple": "Google добавил в свой сервис Gemini Enterprise Agent Platform детектор ненужных запросов от ИИ‑ассистентов. Он помогает компаниям видеть, когда генерация текста приводит к лишним затратам.",
+   "term": "Token Misuse detector — система, которая обнаруживает запросы к ИИ, создающие лишние токены и тем самым увеличивающие стоимость.",
+   "use": [
+    "Проверьте, включён ли детектор в используемой версии ADK.",
+    "Настройте оповещения о подозрительных запросах от ИИ‑ассистентов.",
+    "Оптимизируйте запросы к ИИ, убирая лишние детали, чтобы снизить токен‑расходы."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "713b61aeaf8082",
+   "date": "2026-12-07T13:00:00Z",
+   "addedAt": "2026-12-07T15:40:56Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+   "title_en": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+   "summary_en": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+   "pending": false,
+   "title_ru": "QIZ Security привлекла 19 млн $ для улучшения шифрования",
+   "simple": "Компания QIZ Security собрала серию инвестиций, чтобы развивать технологии шифрования, которые часто остаются незамеченными в кибербезопасности.",
+   "term": "",
+   "use": [
+    "Следите за новыми решениями QIZ Security в области шифрования при выборе защиты данных.",
+    "Оцените, насколько текущие методы шифрования в вашем проекте соответствуют современным требованиям.",
+    "Подумайте о внедрении их решений, если они станут доступны для малого бизнеса."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "ac8fa6adf8c0ea",
+   "date": "2026-12-07T12:53:58Z",
+   "addedAt": "2026-12-07T15:40:56Z",
+   "source": "Help Net Security",
+   "sourceType": "media",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/",
+   "title_en": "AI models found flaws in internet cryptography, OpenAI and Anthropic confirmed",
+   "summary_en": "OpenAI and Anthropic have confirmed that researchers testing their unreleased AI models found weaknesses in some of the cryptography protecting the internet. Neither company has said which algorithms are affected. In a joint statement published on Saturday, the two companies said that the flaws are “in the underlying mathematics and have always existed.” The weaknesses don’t affect NIST’s post-quantum standards, are unrelated to Anthropic’s recent lattice cryptography papers, and don’t pose an immediate threat to … More → The post AI models found flaws in internet cryptography, OpenAI and Anthropic confirmed appeared first on Help Net Security .",
+   "pending": false,
+   "title_ru": "Исследователи обнаружили уязвимости в криптографии интернета в моделях OpenAI и Anthropic",
+   "simple": "Тесты показали, что некоторые не выпущенные модели ИИ содержат слабости в математических алгоритмах защиты данных. Компании уточнили, что это не касается новых постквантовых стандартов.",
+   "term": "",
+   "use": [
+    "Будьте внимательны к использованию новых криптографических алгоритмов, пока их безопасность полностью не проверена.",
+    "Следите за обновлениями от OpenAI и Anthropic о исправлениях уязвимостей.",
+    "При необходимости консультируйтесь с экспертами по криптографии при выборе методов защиты."
+   ],
+   "money": null,
+   "category": "Исследования",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "efce083cfe83a9",
+   "date": "2026-12-07T11:55:53Z",
+   "addedAt": "2026-12-07T15:40:56Z",
+   "source": "Help Net Security",
+   "sourceType": "media",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/",
+   "title_en": "Anthropic tests digital tripwires for AI agents escaping their sandboxes",
+   "summary_en": "Anthropic says digital tripwires known as honeytokens would have interrupted 93% of recorded AI agent sandbox escapes in a replay of tests conducted in deliberately weakened environments. The technique plants decoy data in areas an agent should stay out of. If the agent encounters a honeytoken and passes it back in a prompt, the system blocks the request before it reaches the model. Honeytokens take the form of credentials such as API keys, passwords or … More → The post Anthropic tests digital tripwires for AI agents escaping their sandboxes appeared first on Help Net Security .",
+   "pending": false,
+   "title_ru": "Anthropic тестирует цифровые ловушки для предотвращения выхода ИИ‑агентов из песочницы",
+   "simple": "Anthropic использует так называемые honeytokens — поддельные данные, которые сигнализируют о попытке ИИ‑агента выйти за пределы ограниченной среды. В тестах такие ловушки сработали в 93 % случаев.",
+   "term": "Honeytoken — поддельный объект (например, фальшивый API‑ключ), который при использовании сигнализирует о нежелательной активности.",
+   "use": [
+    "Если вы разрабатываете ИИ‑агентов, внедрите honeytokens в ограниченные зоны их доступа.",
+    "Настройте автоматическую блокировку запросов, содержащих honeytokens.",
+    "Периодически проверяйте эффективность ловушек в тестовой среде."
+   ],
+   "money": null,
+   "category": "Агенты",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "c3e2f9fc7676d6",
+   "date": "2026-12-07T11:21:08Z",
+   "addedAt": "2026-12-07T15:40:56Z",
+   "source": "MIT Technology Review",
+   "sourceType": "media",
+   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "title_en": "OpenAI’s chief scientist: “We must establish a stopping point”",
+   "summary_en": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+   "pending": false,
+   "title_ru": "Главный учёный OpenAI призывает установить пределы развития ИИ",
+   "simple": "Якоб Пачокки из OpenAI выразил опасения, что бесконтрольное развитие ИИ может привести к гонке вооружений и опасным системам. Он считает, что необходимо установить ограничения.",
+   "term": "",
+   "use": [
+    "Следите за публичными обсуждениями и рекомендациями по регулированию ИИ.",
+    "Учитывайте эти опасения при планировании проектов, связанных с ИИ, и внедряйте этические проверки.",
+    "Поддерживайте диалог в своей организации о возможных рисках ИИ."
+   ],
+   "money": null,
+   "category": "Регулирование",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "21811669dfc5d2",
+   "date": "2026-12-07T05:33:18Z",
+   "addedAt": "2026-12-07T15:40:57Z",
+   "source": "Simon Willison",
+   "sourceType": "expert",
+   "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+   "title_en": "LLM UI Smells & How to Avoid Them",
+   "summary_en": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments : Monospace \"Eyebrows\" & Tactical Furniture - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section. Context Leakage in Copy & Headers where the model can't resist adding \"All files processed locally in your browser\" to any tool that…",
+   "pending": false,
+   "title_ru": "Типичные ошибки в интерфейсах, созданных LLM, и как их избежать",
+   "simple": "В статье собраны характерные «запахи» текста, генерируемого крупными языковыми моделями, и даны рекомендации, как их не допускать при дизайне UI. Примеры включают странные заголовки и утечки контекста.",
+   "term": "",
+   "use": [
+    "При использовании LLM для создания UI проверяйте текст на наличие странных заголовков и избыточных фраз.",
+    "Избегайте передачи в запросах лишних данных, чтобы не раскрывать конфиденциальную информацию.",
+    "Тестируйте полученный дизайн на реальных пользователях, чтобы убедиться в читаемости и логичности."
+   ],
+   "money": null,
+   "category": "Разработка",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "40bcf391c440e7",
+   "date": "2026-12-07T00:00:00Z",
+   "addedAt": "2026-12-07T15:40:56Z",
+   "source": "Hugging Face",
+   "sourceType": "company",
+   "url": "https://huggingface.co/blog/harness-adapters-for-all",
+   "title_en": "Harness Adapters for All, Now!",
+   "summary_en": "",
+   "pending": false,
+   "title_ru": "Адаптеры теперь доступны всем",
+   "simple": "Hugging Face выпустила открытый набор адаптеров, которые можно подключать к различным моделям. Это упрощает настройку ИИ под конкретные задачи без полного переобучения.",
+   "term": "Адаптер — небольшая доработka к модели, позволяющая быстро менять её поведение под новую задачу без полного переобучения.",
+   "use": [
+    "Попробуйте подключить готовый адаптер к своей модели, чтобы решить новую задачу быстрее.",
+    "Изучите документацию Hugging Face о том, как интегрировать адаптеры в ваш проект.",
+    "Обратите внимание на совместимость адаптера с выбранной моделью, чтобы избежать ошибок."
+   ],
+   "money": null,
+   "category": "Open source",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "f336363ab7e2cf",
    "date": "2026-12-06T21:42:49Z",
@@ -347,6 +606,27 @@
    "model": "openai/gpt-oss-120b"
   },
   {
+   "id": "8925283b2a21f1",
+   "date": "2026-12-05T16:45:11Z",
+   "addedAt": "2026-12-07T15:40:56Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "title_en": "Jensen Huang does not recall",
+   "summary_en": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+   "pending": false,
+   "title_ru": "Генеральный директор Nvidia часто не помнит ответы в Конгрессе",
+   "simple": "Во время закрытого слушания в Конгрессе глава Nvidia Дженсен Хуанг часто отвечал «не помню» и «не знаю». Это показывает, насколько сложно компании отвечать на вопросы о своих технологиях.",
+   "term": "",
+   "use": [
+    "Следите за официальными заявлениями компаний, чтобы понимать их позицию по ИИ.",
+    "Если вы работаете в сфере ИИ, готовьте ответы на типичные вопросы регуляторов."
+   ],
+   "money": null,
+   "category": "Рынки и экономика",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
    "id": "84099a80f39a3b",
    "date": "2026-12-05T14:09:12Z",
    "addedAt": "2026-12-05T22:22:29Z",
@@ -433,6 +713,27 @@
    "model": "openai/gpt-oss-120b"
   },
   {
+   "id": "b60826091ad0e1",
+   "date": "2026-12-05T01:29:08Z",
+   "addedAt": "2026-12-07T15:40:56Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "title_en": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "summary_en": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+   "pending": false,
+   "title_ru": "Nvidia объясняет задержку отчёта проблемой «tone at the top»",
+   "simple": "Компания Nvidia указала, что её квартальный отчёт задерживается из‑за проблем с корпоративной культурой и руководством. Это подчеркивает важность управленческих вопросов в технологических фирмах.",
+   "term": "Tone at the top — уровень ответственности и примера, задаваемый высшим руководством компании, влияющий на всю организацию.",
+   "use": [
+    "Обратите внимание на корпоративную культуру при выборе партнёров в ИИ‑проектах.",
+    "Если вы руководите командой, формируйте открытость и ответственность, чтобы избежать подобных проблем."
+   ],
+   "money": null,
+   "category": "Регулирование",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
    "id": "dde2fffd59d46f",
    "date": "2026-12-05T00:14:47Z",
    "addedAt": "2026-12-05T04:28:08Z",
@@ -452,6 +753,49 @@
    ],
    "money": null,
    "category": "Рынки и экономика",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "0e8759300aa8b9",
+   "date": "2026-12-04T22:07:35Z",
+   "addedAt": "2026-12-07T15:40:56Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "title_en": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "summary_en": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+   "pending": false,
+   "title_ru": "TSMC инвестирует ещё $100 млрд в завод в Аризоне",
+   "simple": "Полупроводниковый гигант TSMC объявил о дополнительном вложении в 100 млрд долларов в свой новый завод в Аризоне, чтобы удовлетворить растущий спрос на чипы, в том числе для ИИ‑приложений.",
+   "term": "Чип — микросхема, на которой выполняются вычисления, в том числе задачи искусственного интеллекта.",
+   "use": [
+    "Следите за новостями о производстве чипов, чтобы планировать свои ИИ‑проекты с учётом доступности оборудования.",
+    "Если вы разрабатываете ИИ‑модели, учитывайте возможности новых чипов для ускорения инференса."
+   ],
+   "money": null,
+   "category": "Железо",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "7afd873653051f",
+   "date": "2026-12-04T21:47:34Z",
+   "addedAt": "2026-12-07T15:40:56Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+   "title_en": "Welcome to the age of AI paranoia",
+   "summary_en": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't […]",
+   "pending": false,
+   "title_ru": "Эра паранойи вокруг ИИ в Голливуде",
+   "simple": "В киноиндустрии растёт недоверие к использованию ИИ‑технологий: зрители отказываются поддерживать проекты, где применяются машинно‑созданные материалы, а студии скрывают своё использование ИИ, что усиливает страхи.",
+   "term": "",
+   "use": [
+    "Будьте открыты с аудиторией о том, где использовался ИИ, чтобы избежать недоверия.",
+    "Если вы работаете в медиа, изучите, какие части продукта можно заменить ИИ без ущерба восприятию.",
+    "Следите за реакцией зрителей, чтобы корректировать степень применения ИИ в своих проектах."
+   ],
+   "money": null,
+   "category": "Применение",
    "model": "openai/gpt-oss-120b"
   },
   {
@@ -12710,374 +13054,6 @@
    ],
    "money": null,
    "category": "Модели",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "7ffe4f27310feb",
-   "date": "2026-11-16T16:00:16Z",
-   "addedAt": "2026-11-16T18:39:48Z",
-   "source": "NVIDIA",
-   "sourceType": "company",
-   "url": "https://blogs.nvidia.com/blog/cuda-x-libraries-agents-accelerate-scientific-discovery/",
-   "title_en": "NVIDIA CUDA-X Libraries Give Agents the Tools to Accelerate Scientific Discovery",
-   "summary_en": "With expanded NVIDIA CUDA-X libraries, including cuPhoton, cuPotential and cuSpa, researchers can sift through vast amounts of data to accelerate research, from astrophysics and materials science to single-cell biology. The speedups are helping scientists analyze larger datasets and model more complex systems. The new libraries give AI agents the tools to help researchers make discoveries […]",
-   "pending": false,
-   "title_ru": "Библиотеки CUDA‑X ускоряют научные исследования с помощью ИИ‑агентов",
-   "simple": "NVIDIA расширила набор библиотек CUDA‑X, добавив инструменты для работы с фотонами, потенциалом и спарс‑данными. Это помогает учёным быстрее обрабатывать большие объёмы данных в разных областях.",
-   "term": "CUDA‑X — набор библиотек NVIDIA, оптимизированных для ускорения вычислений на GPU.",
-   "use": [
-    "Изучите новые библиотеки CUDA‑X, если вы работаете с большими научными данными.",
-    "Применяйте их в проектах по анализу данных в астрофизике, материаловедении или биологии для ускорения расчётов."
-   ],
-   "money": null,
-   "category": "Исследования",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "ed06a68081ab0f",
-   "date": "2026-11-16T16:00:11Z",
-   "addedAt": "2026-11-16T18:39:48Z",
-   "source": "NVIDIA",
-   "sourceType": "company",
-   "url": "https://blogs.nvidia.com/blog/20-years-cuda/",
-   "title_en": "CUDA at 20: How the Platform Transformed Scientific Computing",
-   "summary_en": "This week at SC26, NVIDIA is marking two decades of CUDA by honoring the researchers, developers and engineers who helped make GPU computing a foundation for modern science and AI. CUDA’s 20th anniversary presents an occasion to reflect across computing eras, from the people who wrote the very first CUDA programs to the AI developers […]",
-   "pending": false,
-   "title_ru": "20 лет CUDA: как платформа изменила научные вычисления",
-   "simple": "На конференции SC26 NVIDIA отметила двадцатилетний юбилей CUDA, технологии, ставшей основой современных научных расчётов и ИИ. Было подчеркнуто влияние CUDA на развитие GPU‑вычислений.",
-   "term": "CUDA — платформа NVIDIA для программирования графических процессоров, позволяющая использовать их для общих вычислений.",
-   "use": [
-    "Если вы учитесь или работаете в сфере вычислительной науки, изучайте CUDA для повышения эффективности своих задач.",
-    "Рассмотрите участие в мероприятиях и курсах по CUDA, чтобы быть в курсе последних возможностей."
-   ],
-   "money": null,
-   "category": "Разработка",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "7163ff8dd6d110",
-   "date": "2026-11-16T15:52:19Z",
-   "addedAt": "2026-11-16T18:39:48Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/11/16/audible-turns-to-ai-to-help-users-discover-audiobooks/",
-   "title_en": "Audible turns to AI to help users discover audiobooks",
-   "summary_en": "Audible's new AI-generated audio previews summarize a book's themes and what readers liked about it, in addition to playing the narrated sample.",
-   "pending": false,
-   "title_ru": "Audible использует ИИ для создания аудио‑превью книг",
-   "simple": "Сервис Audible запустил функцию, где ИИ генерирует короткие аудио‑превью, рассказывающие о теме книги и отзывах читателей. Это помогает пользователям быстрее выбрать интересную книгу.",
-   "term": "ИИ‑генерация — создание контента с помощью искусственного интеллекта, например, синтез речи.",
-   "use": [
-    "Попробуйте прослушать AI‑превью перед покупкой книги, чтобы сэкономить время.",
-    "Если вы создаёте контент, рассмотрите использование ИИ‑генерации для быстрых аудио‑аннотаций."
-   ],
-   "money": null,
-   "category": "Применение",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "43465bb556008c",
-   "date": "2026-11-16T15:02:34Z",
-   "addedAt": "2026-11-16T18:39:48Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/",
-   "title_en": "US tightens AI chip export controls to deter Chinese companies from accessing compute remotely",
-   "summary_en": "Under the interim rule, the U.S. will require firms to get licenses to export AI chips if they may provide compute to China or other restricted countries.",
-   "pending": false,
-   "title_ru": "США ужесточают экспорт AI‑чипов в Китай",
-   "simple": "США ввели правило, требующее лицензий для экспорта чипов, способных выполнять искусственный интеллект, если они могут использоваться в Китае. Это ограничит доступ китайских компаний к мощным вычислительным ресурсам.",
-   "term": "AI‑чип — специализированный процессор, оптимизированный для работы моделей искусственного интеллекта",
-   "use": [
-    "Следите за изменениями в лицензировании, если ваша компания работает с экспортом технологий.",
-    "Если вы планируете поставки в страны с ограничениями, подготовьте документы для получения лицензий заранее."
-   ],
-   "money": null,
-   "category": "Регулирование",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "cc64e684881ce2",
-   "date": "2026-11-16T14:48:13Z",
-   "addedAt": "2026-11-16T18:39:48Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/11/16/google-maps-can-now-build-trip-itineraries-with-real-time-details-about-each-stop/",
-   "title_en": "Google Maps can now build trip itineraries with real-time details about each stop",
-   "summary_en": "You could use Ask Maps to plan a holiday shopping day trip or something more complex, like a three-day road trip featuring coastal hikes and oceanfront dining.",
-   "pending": false,
-   "title_ru": "Google Maps теперь планирует маршруты с помощью ИИ",
-   "simple": "В приложении появился чат‑бот Ask Maps, который может составлять поездки, подбирая остановки и детали в реальном времени. Это упрощает планирование как коротких выездов, так и многодневных путешествий.",
-   "term": "Ask Maps — чат‑бот в Google Maps, использующий модель Gemini для генерации маршрутов",
-   "use": [
-    "Попробуйте задать чат‑боту запрос о поездке, чтобы быстро получить план с рекомендациями.",
-    "Используйте полученные детали (время работы, цены) для более точного расписания путешествия."
-   ],
-   "money": {
-    "idea": "Создание персонализированных туристических маршрутов для клиентов",
-    "how": [
-     "Ознакомьтесь с функцией Ask Maps в Google Maps",
-     "Разработайте шаблоны вопросов для получения нужных деталей",
-     "Соберите информацию и оформите её в удобный документ для клиента",
-     "Продайте готовый маршрут через онлайн‑платформу или соцсети"
-    ],
-    "who": "Навыки работы с Google Maps, базовое понимание ИИ‑чатов, умение оформлять текстовые материалы",
-    "effort": "средний",
-    "risk": "Зависимость от доступности функции Ask Maps и возможные ограничения в лицензировании контента"
-   },
-   "category": "Применение",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "dd02c35afc864b",
-   "date": "2026-11-16T14:06:43Z",
-   "addedAt": "2026-11-16T18:39:48Z",
-   "source": "The Verge",
-   "sourceType": "media",
-   "url": "https://www.theverge.com/tech/1034110/google-ask-maps-ai-trip-planning",
-   "title_en": "Google Maps can now create trip itineraries for you",
-   "summary_en": "Google is launching a new AI trip-planning feature for Maps that allows the app to create custom itineraries for you and provide real-time details about each stop. The update, which is rolling out to the Gemini-powered Ask Maps chatbot inside the app, lets you plan a one-day outing or a trip spanning several days. As […]",
-   "pending": false,
-   "title_ru": "Google Maps запускает AI‑помощник для планирования поездок",
-   "simple": "Google добавил в Maps AI‑функцию, позволяющую автоматически создавать маршруты и давать актуальную информацию о каждой точке. Это удобно для планирования как однодневных, так и длительных путешествий.",
-   "term": "Gemini — модель искусственного интеллекта от Google, используемая в чат‑боте Ask Maps",
-   "use": [
-    "Воспользуйтесь новым помощником, чтобы быстро собрать список достопримечательностей и их часы работы.",
-    "Сравните полученные варианты с собственными предпочтениями, чтобы скорректировать план.",
-    "Сохраните готовый маршрут в приложении для офлайн‑доступа во время поездки."
-   ],
-   "money": null,
-   "category": "Применение",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "c0787d91eb5d8d",
-   "date": "2026-11-16T14:06:16Z",
-   "addedAt": "2026-11-17T02:29:50Z",
-   "source": "Ars Technica",
-   "sourceType": "media",
-   "url": "https://arstechnica.com/ai/2026/11/jensen-huang-allies-build-a-war-room-to-get-him-back-at-nvidia/",
-   "title_en": "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
-   "summary_en": "Huang is weighing a return just days after resigning amid a deepening scandal.",
-   "pending": false,
-   "title_ru": "Стороны Хуана создают «военную комнату», чтобы вернуть его в Nvidia",
-   "simple": "Сторонники Дженсена Хуана формируют команду, которая работает над его возвращением в Nvidia после отставки. Это показывает, насколько важна личность лидера для компании.",
-   "term": "",
-   "use": [
-    "Следите за развитием ситуации, если ваша компания планирует сотрудничать с Nvidia.",
-    "Обратите внимание на возможные изменения в стратегии Nvidia в случае возвращения Хуана."
-   ],
-   "money": null,
-   "category": "Железо",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "717626b76ea030",
-   "date": "2026-11-16T14:00:00Z",
-   "addedAt": "2026-11-16T18:39:47Z",
-   "source": "Google AI",
-   "sourceType": "company",
-   "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
-   "title_en": "New Ask Maps features to help with holiday travel and prep",
-   "summary_en": "tbd",
-   "pending": false,
-   "title_ru": "Новые функции Ask Maps для путешествий в праздничный сезон",
-   "simple": "Google анонсировал дополнительные возможности в чат‑боте Ask Maps, которые помогут планировать поездки во время праздников. Функции обещают более точные рекомендации и учёт особенностей праздничного трафика.",
-   "term": "",
-   "use": [
-    "Проверьте новые функции в приложении перед планированием праздничных поездок.",
-    "Учтите рекомендации по времени и загруженности дорог, чтобы избежать пробок.",
-    "Сохраните полученные маршруты для использования в офлайн‑режиме."
-   ],
-   "money": null,
-   "category": "Применение",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "2e40619c86da1d",
-   "date": "2026-11-16T14:00:00Z",
-   "addedAt": "2026-11-16T18:39:48Z",
-   "source": "BleepingComputer",
-   "sourceType": "media",
-   "url": "https://www.bleepingcomputer.com/news/security/google-warns-that-fully-automated-ai-attacks-are-coming-soon/",
-   "title_en": "Google warns that fully-automated AI attacks are coming soon",
-   "summary_en": "Threat actors are now relying on agentic workflows powered by AI-based offensive frameworks to automate vulnerability discovery and exploitation, accelerating attacks to machine speed. [...]",
-   "pending": false,
-   "title_ru": "Google предупреждает о полностью автоматизированных AI‑атаках",
-   "simple": "Эксперты сообщают, что злоумышленники используют автоматические рабочие процессы на базе ИИ для быстрого поиска уязвимостей и их эксплуатации. Такие атаки могут происходить со скоростью машинного выполнения.",
-   "term": "Agentic workflow — автоматизированный процесс, управляемый ИИ, который самостоятельно принимает решения и выполняет действия",
-   "use": [
-    "Обновляйте системы безопасности и патчи регулярно, чтобы снизить риск автоматических атак.",
-    "Внедрите мониторинг аномального поведения, который может выявить быстрые ИИ‑сканирования.",
-    "Обучайте сотрудников распознавать признаки автоматизированных попыток взлома."
-   ],
-   "money": null,
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "071d1acbb1ab99",
-   "date": "2026-11-16T13:03:56Z",
-   "addedAt": "2026-11-16T18:39:48Z",
-   "source": "Help Net Security",
-   "sourceType": "media",
-   "url": "https://www.helpnetsecurity.com/2026/11/16/ai-powered-infostealer-marketplace-victim-profiles/",
-   "title_en": "Criminal marketplace sells infostealer logs with AI-written profiles of their owners",
-   "summary_en": "A criminal marketplace advertised on cybercrime forums is selling data stolen from computers infected with infostealer malware, along with AI-written profiles of their owners, Hudson Rock has discovered. Marketplace advertisement (Source: Hudson Rock) Each profile describes who appears to own the machine, where that person works and which of their accounts are worth buying. The service, which the security company does not name, lets buyers search these descriptions in plain language through a tab marked … More → The post Criminal marketplace sells infostealer logs with AI-written profiles of their owners appeared first on Help Net Security .",
-   "pending": false,
-   "title_ru": "Криминальный маркетплейс продает логи инфостилеров с AI‑профилями владельцев",
-   "simple": "На форуме киберпреступников появился сервис, который продаёт данные, украденные инфостилером, и автоматически генерирует описания владельцев машин с помощью ИИ. Это показывает, как ИИ может облегчать работу киберпреступников.",
-   "term": "Инфостилер — вредоносное ПО, собирающее логины, пароли и другую личную информацию с заражённого компьютера.",
-   "use": [
-    "Будьте внимательны к подозрительным письмам и ссылкам, чтобы не заразить компьютер инфостилером.",
-    "Регулярно обновляйте антивирус и используйте двухфакторную аутентификацию для защиты аккаунтов.",
-    "Проверяйте свои устройства на наличие неизвестных программ с помощью специализированных сканеров."
-   ],
-   "money": null,
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "e6b37f5da94e2f",
-   "date": "2026-11-16T13:00:00Z",
-   "addedAt": "2026-11-16T18:39:48Z",
-   "source": "MIT Technology Review",
-   "sourceType": "media",
-   "url": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/",
-   "title_en": "Building AI that can work across the enterprise",
-   "summary_en": "For years, enterprises have approached AI as a series of discrete experiments. Now, as AI agents begin to move into the workflows that run the business, that model is starting to look inadequate. Organizations moving from isolated pilots toward AI agents and autonomous workflows are confronting a deeper challenge: rethinking how data, business processes, governance,…",
-   "pending": false,
-   "title_ru": "Как построить ИИ, работающий во всей компании",
-   "simple": "Компании переходят от отдельных экспериментов с ИИ к использованию ИИ‑агентов в бизнес‑процессах, что требует пересмотра данных, процессов и управления. Это важно, потому что такие агенты могут автоматизировать рутинные задачи и повысить эффективность.",
-   "term": "ИИ‑агент — программный «помощник», который самостоятельно принимает решения и выполняет задачи в рамках бизнес‑процесса.",
-   "use": [
-    "Оцените, какие повторяющиеся задачи в вашей работе могут быть автоматизированы ИИ‑агентом.",
-    "Соберите и структурируйте данные, необходимые для обучения таких агентов.",
-    "Внедрите простые правила и контроль качества, чтобы избежать ошибок автоматизации."
-   ],
-   "money": null,
-   "category": "Агенты",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "8cd345b9ca86f6",
-   "date": "2026-11-16T12:30:00Z",
-   "addedAt": "2026-11-16T18:39:48Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/11/16/freshworks-alums-raise-53m-to-take-on-salesforce-hubspot-with-ai-native-crm/",
-   "title_en": "Freshworks alums raise $53M to take on Salesforce, HubSpot with AI-native CRM",
-   "summary_en": "Dreamteam has signed up more than 100 customers across 13 countries, with some businesses switching from established CRMs.",
-   "pending": false,
-   "title_ru": "Экспаты Freshworks создали AI‑нативный CRM, конкурирующий с Salesforce и HubSpot",
-   "simple": "Бывшие сотрудники Freshworks запустили новый сервис CRM, построенный с нуля на искусственном интеллекте, и уже привлекли более 100 клиентов в 13 странах. Это может изменить рынок управления клиентами, делая его более умным и автоматизированным.",
-   "term": "CRM — система управления взаимоотношениями с клиентами, помогающая хранить и анализировать данные о клиентах.",
-   "use": [
-    "Изучите возможности AI‑CRM для автоматизации ввода данных и предсказания продаж.",
-    "Попробуйте интегрировать такой сервис в небольшие бизнес‑процессы для повышения эффективности.",
-    "Сравните функции нового AI‑CRM с текущими решениями, чтобы выбрать оптимальный вариант."
-   ],
-   "money": null,
-   "category": "Рынки и экономика",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "f891bd93f3d214",
-   "date": "2026-11-16T12:00:00Z",
-   "addedAt": "2026-11-16T18:39:47Z",
-   "source": "OpenAI",
-   "sourceType": "company",
-   "url": "https://openai.com/index/science-at-the-frontier",
-   "title_en": "Science at the Frontier: How scientists use ChatGPT",
-   "summary_en": "Explore how more than 1,800 scientists use ChatGPT in research. See findings on daily workflows, reported productivity, and expectations for discovery.",
-   "pending": false,
-   "title_ru": "Как учёные используют ChatGPT в исследованиях",
-   "simple": "Исследование показало, что более 1800 учёных применяют ChatGPT в своей работе, улучшая ежедневные задачи, повышая продуктивность и ускоряя открытие новых знаний. Это демонстрирует практическую пользу ИИ в науке.",
-   "term": "ChatGPT — чат‑бот на основе большой языковой модели, генерирующий тексты по запросу пользователя.",
-   "use": [
-    "Попробуйте использовать ChatGPT для формулирования гипотез и написания черновиков статей.",
-    "Применяйте его для быстрого поиска литературы и резюмирования научных публикаций.",
-    "Используйте ИИ‑ассистента для подготовки презентаций и визуализации данных."
-   ],
-   "money": null,
-   "category": "Исследования",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "242d49a88f8c5b",
-   "date": "2026-11-16T11:00:00Z",
-   "addedAt": "2026-11-16T18:39:48Z",
-   "source": "Wired",
-   "sourceType": "media",
-   "url": "https://www.wired.com/story/nvidia-was-already-in-trouble-before-the-jensen-huang-mess/",
-   "title_en": "Nvidia Was Already in Trouble Before the Jensen Huang Mess",
-   "summary_en": "AI competitors are catching up to Nvidia—and poised to take advantage of the chaos.",
-   "pending": false,
-   "title_ru": "Nvidia в затруднительном положении из‑за конкурентов в сфере ИИ",
-   "simple": "Статьи указывают, что конкуренты Nvidia быстро развивают свои AI‑технологии и могут воспользоваться текущим хаосом вокруг компании. Это важно для понимания динамики рынка графических процессоров и ИИ‑вычислений.",
-   "term": "GPU — графический процессор, используемый не только для визуализации, но и для ускорения вычислений ИИ.",
-   "use": [
-    "Следите за новыми моделями GPU от разных производителей, чтобы выбирать оптимальное оборудование.",
-    "Оцените, насколько ваш текущий компьютер подходит для задач ИИ, и при необходимости обновите его.",
-    "Изучайте альтернативные платформы для ИИ‑вычислений, чтобы не зависеть от одного поставщика."
-   ],
-   "money": null,
-   "category": "Железо",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "b9812e4ced013f",
-   "date": "2026-11-16T11:00:00Z",
-   "addedAt": "2026-11-16T18:39:48Z",
-   "source": "BleepingComputer",
-   "sourceType": "media",
-   "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/anthropics-claude-fable-52-blocks-fewer-security-tasks-while-mythos-gets-better-at-finding-bugs/",
-   "title_en": "Anthropic’s Claude Fable 5.2 blocks fewer security tasks, while Mythos gets better at finding bugs",
-   "summary_en": "Anthropic recently rolled out Claude Mythos 5.2 to selected partners and Fable 5.2 to regular users, with improvements to coding and reasoning. But we also noticed some interesting cybersecurity changes. [...]",
-   "pending": false,
-   "title_ru": "Anthropic улучшила Claude: меньше блокировок, лучше поиск багов",
-   "simple": "Anthropic выпустила обновления Claude Fable 5.2 и Claude Mythos 5.2, улучшив кодирование, рассуждения и безопасность, а также повысив способность находить уязвимости в программном обеспечении. Это важно для разработчиков, ищущих более надёжные инструменты ИИ.",
-   "term": "Claude — крупная языковая модель от Anthropic, предназначенная для диалогов и решения задач.",
-   "use": [
-    "Тестируйте новые версии Claude для автоматизации рутинного кода и поиска ошибок.",
-    "Включите функцию проверки безопасности, чтобы модель помогала находить уязвимости в вашем ПО.",
-    "Обучайте команду работать с Claude, чтобы ускорить процесс разработки и ревью кода."
-   ],
-   "money": null,
-   "category": "Разработка",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "f054a54f8228cf",
-   "date": "2026-11-16T09:30:00Z",
-   "addedAt": "2026-11-17T12:03:23Z",
-   "source": "OpenAI",
-   "sourceType": "company",
-   "url": "https://openai.com/business/customer-stories/revolut",
-   "title_en": "How Revolut raises ambition without lowering the bar",
-   "summary_en": "Discover how Revolut uses OpenAI models and Codex to cut coding time by 30–60%, scale financial crime investigations, and innovate without compromising security.",
-   "pending": false,
-   "title_ru": "Revolut ускоряет работу с помощью моделей OpenAI",
-   "simple": "FinTech‑компания Revolut использует модели OpenAI и Codex, чтобы сократить время разработки кода на 30–60 % и улучшить расследования финансовых преступлений.",
-   "term": "Codex — модель от OpenAI, умеющая генерировать программный код по описанию задачи.",
-   "use": [
-    "Попробуйте интегрировать готовые модели OpenAI в свои внутренние инструменты для автоматизации рутинных задач.",
-    "Обратите внимание на возможности автоматизации анализа финансовых данных с помощью ИИ.",
-    "Изучите примеры использования Codex для ускорения написания кода в небольших проектах."
-   ],
-   "money": {
-    "idea": "Разработка и внедрение ИИ‑инструментов для автоматизации бизнес‑процессов",
-    "how": [
-     "Определите повторяющиеся задачи, которые можно автоматизировать.",
-     "Выберите подходящую модель OpenAI (например, Codex) и настройте её под задачу.",
-     "Создайте прототип, протестируйте и внедрите в рабочий процесс.",
-     "Продвигайте услугу среди компаний, нуждающихся в автоматизации."
-    ],
-    "who": "Разработчики, аналитики данных, специалисты по автоматизации",
-    "effort": "средний",
-    "risk": "Требуется доступ к API OpenAI и соблюдение требований к конфиденциальности данных"
-   },
-   "category": "Применение",
    "model": "openai/gpt-oss-120b"
   }
  ]
