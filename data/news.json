@@ -1,9 +1,117 @@
 {
- "updated": "2026-12-11T16:32:42Z",
- "failedSources": [
-  "Microsoft Research"
- ],
+ "updated": "2026-12-12T08:50:43Z",
+ "failedSources": [],
  "items": [
+  {
+   "id": "9d66665f419c78",
+   "date": "2026-12-11T23:52:35Z",
+   "addedAt": "2026-12-12T08:50:06Z",
+   "source": "Simon Willison",
+   "sourceType": "expert",
+   "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+   "title_en": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+   "summary_en": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data. Tags: sqlite , youtube , graphql , datasette , datasette-agent",
+   "pending": false,
+   "title_ru": "GraphQL в Datasette и помощь ИИ в построении запросов",
+   "simple": "Плагин datasette-graphql добавил возможность выполнять GraphQL‑запросы к SQLite‑данным, а теперь он работает с Datasette Agent, который помогает ИИ формировать запросы. Это упрощает работу с данными без глубоких знаний запросов.",
+   "term": "GraphQL — язык запросов, позволяющий получать именно те данные, которые нужны, в одной структуре ответа.",
+   "use": [
+    "Попробуйте установить плагин datasette-graphql и протестировать запросы к своим SQLite‑базам.",
+    "Используйте Datasette Agent, чтобы получать подсказки по формированию запросов без написания кода.",
+    "Внедрите такой стек в небольшие проекты аналитики данных для ускорения работы."
+   ],
+   "money": null,
+   "category": "Open source",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "1c8aad50fffc5e",
+   "date": "2026-12-11T23:13:05Z",
+   "addedAt": "2026-12-12T08:50:05Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "title_en": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "summary_en": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
+   "pending": false,
+   "title_ru": "Google расширил SynthID Detector проверкой метаданных C2PA",
+   "simple": "Detektor SynthID теперь умеет распознавать метаданные C2PA, что позволяет лучше определять, было ли изображение создано или изменено ИИ. Это помогает бороться с недостоверным контентом.",
+   "term": "C2PA — стандарт, позволяющий добавить к медиа‑файлам информацию о том, кто и как их создал.",
+   "use": [
+    "При загрузке изображений проверяйте, помечены ли они метками C2PA через SynthID Detector.",
+    "Обучайте сотрудников распознавать такие метки для повышения медиаграмотности.",
+    "Включайте проверку в рабочие процессы контент‑модерации."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "cdb713280ca992",
+   "date": "2026-12-11T22:30:41Z",
+   "addedAt": "2026-12-12T08:50:06Z",
+   "source": "Simon Willison",
+   "sourceType": "expert",
+   "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+   "title_en": "GPT-6.3 Astra",
+   "summary_en": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead And notably for OpenAI subscribers and API users: We’re increasing GPT-6.3 Astra usage by 3x compared to…",
+   "pending": false,
+   "title_ru": "GPT‑6.3 Astra — новый флагманский ИИ‑модель OpenAI",
+   "simple": "OpenAI представила модель GPT‑6.3 Astra, которая, по их словам, превосходит конкурентов по качеству и стоимости. Это может стать новым инструментом для разработки приложений, требующих продвинутого ИИ.",
+   "term": "Токены вывода — количество слов или символов, которые модель генерирует в ответе; влияет на стоимость работы модели.",
+   "use": [
+    "Экспериментируйте с GPT‑6.3 Astra в прототипах чат‑ботов и генерации текста.",
+    "Сравните её эффективность с текущими моделями в ваших задачах.",
+    "Учтите, что модель может требовать обновления API‑ключей."
+   ],
+   "money": null,
+   "category": "Модели",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "b981da76d36a5b",
+   "date": "2026-12-11T21:05:42Z",
+   "addedAt": "2026-12-12T08:50:05Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "title_en": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "summary_en": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
+   "pending": false,
+   "title_ru": "GPT‑6.3 Astra теперь понимает видео и аудио напрямую",
+   "simple": "OpenAI объявила, что GPT‑6.3 Astra умеет воспринимать звук и изображение без предварительного преобразования в текст. Это упрощает создание приложений, работающих с мультимедийным контентом.",
+   "term": "Нативное восприятие — способность модели обрабатывать данные (видео, аудио) без промежуточных преобразований в текст.",
+   "use": [
+    "Разрабатывайте сервисы, которые сразу анализируют видеопотоки, например, для автоматической расшифровки.",
+    "Используйте модель для создания интерактивных обучающих приложений с аудио‑ и видеовводом.",
+    "Тестируйте качество распознавания на небольших наборах данных перед масштабированием."
+   ],
+   "money": null,
+   "category": "Модели",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "a0beaac744c132",
+   "date": "2026-12-11T19:00:00Z",
+   "addedAt": "2026-12-12T08:50:04Z",
+   "source": "OpenAI",
+   "sourceType": "company",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "title_en": "Introducing GPT‑6.3 Astra",
+   "summary_en": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "pending": false,
+   "title_ru": "Новый флагманский ИИ‑модель GPT‑6.3 Astra от OpenAI",
+   "simple": "OpenAI представила GPT‑6.3 Astra — последнюю модель, предназначенную для самых сложных задач. Это может быть интересно тем, кто ищет более мощные инструменты для работы с текстом и данными.",
+   "term": "флагманская модель — самый продвинутый и мощный вариант ИИ, предлагаемый компанией.",
+   "use": [
+    "Оцените возможности модели на небольших тестовых проектах, чтобы понять её сильные стороны.",
+    "Сравните её с текущими инструментами, чтобы решить, стоит ли переходить на новую модель.",
+    "Следите за официальными рекомендациями OpenAI по интеграции модели в свои сервисы."
+   ],
+   "money": null,
+   "category": "Модели",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "2d350c2846b78b",
    "date": "2026-12-11T16:05:06Z",
@@ -241,6 +349,28 @@
    "model": "openai/gpt-oss-120b"
   },
   {
+   "id": "fc2ed65c0ac1b7",
+   "date": "2026-12-11T02:00:19Z",
+   "addedAt": "2026-12-12T08:50:05Z",
+   "source": "Microsoft Research",
+   "sourceType": "research",
+   "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+   "title_en": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+   "summary_en": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across businesses, governments, and communities around the world. Research is happening across the company on nearly every area of AI, where new ideas have a real path to reaching billions of people. This year at NeurIPS, Microsoft researchers and their collaborators are sharing work spanning frontier AI capabilities, foundational research, efficiency, and real-world impact. Explore seven Microsoft papers selected for oral presentation. The post Research Shaping the Future of AI: Microsoft at NeurIPS 2026 appeared first on Microsoft Research .",
+   "pending": false,
+   "title_ru": "Исследования Microsoft на NeurIPS 2026: новые идеи в ИИ",
+   "simple": "Microsoft представила семь своих работ на конференции NeurIPS, охватывающих передовые возможности ИИ, эффективность и практическое применение. Это важно для понимания, куда движется отрасль.",
+   "term": "NeurIPS — крупнейшая ежегодная конференция по машинному обучению, где учёные делятся новейшими исследованиями.",
+   "use": [
+    "Подпишитесь на публикации Microsoft, чтобы получать свежие идеи и инструменты.",
+    "Изучите представленные статьи, чтобы понять, какие технологии могут стать востребованными в ближайшее время.",
+    "Попробуйте применить описанные методы в своих проектах, начиная с небольших прототипов."
+   ],
+   "money": null,
+   "category": "Исследования",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
    "id": "5341a2437fc3b6",
    "date": "2026-12-11T00:00:13Z",
    "addedAt": "2026-12-11T00:20:20Z",
@@ -278,6 +408,27 @@
    ],
    "money": null,
    "category": "Агенты",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "e9e709dd7903ba",
+   "date": "2026-12-11T00:00:00Z",
+   "addedAt": "2026-12-12T08:50:04Z",
+   "source": "OpenAI",
+   "sourceType": "company",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "title_en": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "summary_en": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+   "pending": false,
+   "title_ru": "Mozilla нашла 146 багов в Firefox с помощью GPT‑6 Cyber",
+   "simple": "Mozilla использовала модель GPT‑6 Cyber для автоматического поиска багов в браузере и за три недели обнаружила 146 проблем. Инженеры проверяют найденные ошибки перед выпуском исправлений.",
+   "term": "GPT‑6 Cyber — продвинутая языковая модель, способная анализировать код и находить ошибки.",
+   "use": [
+    "Попробуйте использовать современные языковые модели для автоматической проверки кода в своих проектах.",
+    "Обратите внимание на инструменты, которые позволяют быстро проверять найденные баги перед релизом."
+   ],
+   "money": null,
+   "category": "Исследования",
    "model": "openai/gpt-oss-120b"
   },
   {
@@ -1599,17 +1750,6 @@
    "model": "openai/gpt-oss-120b"
   },
   {
-   "id": "e5726087fcaabd",
-   "date": "2026-12-09T21:15:28Z",
-   "addedAt": "2026-12-11T00:20:20Z",
-   "source": "Ars Technica",
-   "sourceType": "media",
-   "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-   "title_en": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-   "summary_en": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
-   "pending": true
-  },
-  {
    "id": "c29e0437a52cad",
    "date": "2026-12-09T21:00:00Z",
    "addedAt": "2026-12-10T06:57:14Z",
@@ -1626,17 +1766,6 @@
    "money": null,
    "category": "Безопасность",
    "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "c8daf44ca4b775",
-   "date": "2026-12-09T20:53:13Z",
-   "addedAt": "2026-12-11T00:20:20Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-   "title_en": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-   "summary_en": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
-   "pending": true
   },
   {
    "id": "ec4d3306f13241",
@@ -1745,17 +1874,6 @@
    "model": "openai/gpt-oss-120b"
   },
   {
-   "id": "f7dad23ebb3da7",
-   "date": "2026-12-09T18:20:18Z",
-   "addedAt": "2026-12-11T00:20:20Z",
-   "source": "The Verge",
-   "sourceType": "media",
-   "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-   "title_en": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-   "summary_en": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed […]",
-   "pending": true
-  },
-  {
    "id": "550e879ddd76b9",
    "date": "2026-12-09T18:00:00Z",
    "addedAt": "2026-12-10T06:57:10Z",
@@ -1820,17 +1938,6 @@
    "money": null,
    "category": "Применение",
    "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "3db4b79d8fba5f",
-   "date": "2026-12-09T17:34:17Z",
-   "addedAt": "2026-12-11T00:20:20Z",
-   "source": "The Verge",
-   "sourceType": "media",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-   "title_en": "The transition to post-quantum cryptography is urgent but confusing",
-   "summary_en": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about secretive AI findings that underscore \"weaknesses in some […]",
-   "pending": true
   },
   {
    "id": "ea9365aaf40a53",
@@ -2049,17 +2156,6 @@
    "money": null,
    "category": "Агенты",
    "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "967ee173229c6b",
-   "date": "2026-12-09T14:22:13Z",
-   "addedAt": "2026-12-11T00:20:20Z",
-   "source": "MIT Technology Review",
-   "sourceType": "media",
-   "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-   "title_en": "Fraud prevention as a catalyst for growth",
-   "summary_en": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring…",
-   "pending": true
   },
   {
    "id": "7f03a6474c589a",
@@ -3365,17 +3461,6 @@
    "model": "openai/gpt-oss-120b"
   },
   {
-   "id": "58b934a41ffdc6",
-   "date": "2026-12-08T00:00:00Z",
-   "addedAt": "2026-12-11T00:20:20Z",
-   "source": "Hugging Face",
-   "sourceType": "company",
-   "url": "https://huggingface.co/blog/ssh-post-quantum",
-   "title_en": "Post-quantum SSH on the Hub",
-   "summary_en": "",
-   "pending": true
-  },
-  {
    "id": "a941d232ddf26b",
    "date": "2026-12-07T23:57:32Z",
    "addedAt": "2026-12-08T05:09:24Z",
@@ -3572,17 +3657,6 @@
    "money": null,
    "category": "Применение",
    "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "b6e5ccdd648202",
-   "date": "2026-12-07T19:02:43Z",
-   "addedAt": "2026-12-11T00:20:20Z",
-   "source": "Ars Technica",
-   "sourceType": "media",
-   "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
-   "title_en": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-   "summary_en": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
-   "pending": true
   },
   {
    "id": "7c6e87c8ffebf5",
