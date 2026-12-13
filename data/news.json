@@ -1,7 +1,73 @@
 {
- "updated": "2026-12-13T01:18:48Z",
+ "updated": "2026-12-13T16:11:28Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "4d64bf9561c2cf",
+   "date": "2026-12-13T15:00:00Z",
+   "addedAt": "2026-12-13T16:11:01Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "title_en": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "summary_en": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+   "pending": false,
+   "title_ru": "Игры вроде Тетриса могут замедлять AI‑кибератаки",
+   "simple": "Учёные обнаружили, что простые видеоигры могут стать неожиданным инструментом против растущей угрозы кибератак, управляемых искусственным интеллектом. Это открывает новые способы защиты от автоматизированных угроз.",
+   "term": "генеративный ИИ — система, способная создавать новые данные, например тексты или коды, на основе обученных образцов",
+   "use": [
+    "Попробуйте использовать простые игровые задачи в обучающих программах по кибербезопасности.",
+    "Обратите внимание на нестандартные методы защиты, включая игровые механики, в своих проектах.",
+    "Внедрите игровые элементы в тестирование систем безопасности для выявления уязвимостей."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "cece2a20a76440",
+   "date": "2026-12-13T11:30:00Z",
+   "addedAt": "2026-12-13T16:11:01Z",
+   "source": "Wired",
+   "sourceType": "media",
+   "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+   "title_en": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+   "summary_en": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+   "pending": false,
+   "title_ru": "Google Nano Banana 3: редактировать изображения с ИИ‑точностью",
+   "simple": "Google представила новую модель, позволяющую менять освещение, отделять слои и редактировать текст на фото с высокой точностью. Это упрощает создание правдоподобных визуальных правок.",
+   "term": "синтетическое редактирование — изменение изображений с помощью ИИ, имитирующее реальное фото‑изменение",
+   "use": [
+    "Экспериментируйте с Nano Banana для быстрой корректировки рекламных материалов.",
+    "Проверьте, как модель справляется с удалением нежелательных объектов в ваших проектах.",
+    "Используйте функцию слоевого разделения для создания композитных изображений без сложных программ."
+   ],
+   "money": null,
+   "category": "Модели",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "0a3de4ee843000",
+   "date": "2026-12-13T09:00:12Z",
+   "addedAt": "2026-12-13T16:11:02Z",
+   "source": "Help Net Security",
+   "sourceType": "media",
+   "url": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/",
+   "title_en": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
+   "summary_en": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Most risky AI agent behavior needs no attacker Most of the trouble with AI agents at work starts without an attacker. Agents take shortcuts with permissions they were legitimately given, and Pluto Security’s data shows how common that is and how often the safety prompts are off. The same data leaves two questions open: whether non-developers running coding agents are … More → The post Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached appeared first on Help Net Security .",
+   "pending": false,
+   "title_ru": "Неделя в обзоре: уязвимости в IIS и проблемы с AI‑агентами",
+   "simple": "В прошлой неделе Microsoft быстро исправила новую уязвимость в веб‑сервере IIS, а исследователи показали, что AI‑агенты часто нарушают правила без злого умысла, используя легитимные права. Это подчёркивает важность контроля доступа для ИИ‑систем.",
+   "term": "AI‑агент — программный помощник, который самостоятельно принимает решения в рамках заданных задач",
+   "use": [
+    "Проверьте настройки прав доступа для всех автоматизированных скриптов в своей компании.",
+    "Следите за обновлениями безопасности серверов и быстро применяйте патчи.",
+    "Внедрите мониторинг поведения AI‑агентов, чтобы обнаруживать отклонения от ожидаемых действий."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "3f095e39711bff",
    "date": "2026-12-12T23:35:39Z",
@@ -1251,6 +1317,28 @@
    ],
    "money": null,
    "category": "Модели",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "6038bf24f14a4b",
+   "date": "2026-12-10T15:00:00Z",
+   "addedAt": "2026-12-13T16:11:00Z",
+   "source": "OpenAI",
+   "sourceType": "company",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "title_en": "Investing in San Francisco",
+   "summary_en": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+   "pending": false,
+   "title_ru": "OpenAI выделит до 100 млн долларов в виде займов для жилья в Сан‑Франциско",
+   "simple": "OpenAI планирует предоставить займы в размере до 100 млн долларов фонду ускорения строительства жилья, чтобы помочь возобновить застрявшие проекты в городе. Это может ускорить развитие недвижимости и создать новые возможности для строительства.",
+   "term": "",
+   "use": [
+    "Обратите внимание на программы субсидий и займов в вашем регионе, они могут стать источником финансирования.",
+    "Если вы работаете в строительстве, изучите требования фонда, чтобы подготовить заявку.",
+    "Следите за новостями о подобных инициативах, они могут открыть новые партнерства."
+   ],
+   "money": null,
+   "category": "Регулирование",
    "model": "openai/gpt-oss-120b"
   },
   {
@@ -12821,90 +12909,6 @@
     "effort": "средний",
     "risk": "Неправильное использование инструмента может нарушить закон о несанкционированном доступе"
    },
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "859ee3ec8c206b",
-   "date": "2026-11-20T16:57:47Z",
-   "addedAt": "2026-11-20T20:30:30Z",
-   "source": "The Verge",
-   "sourceType": "media",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem",
-   "title_en": "Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude",
-   "summary_en": "Anthropic mathematician Levent Alpöge claims he has proved the Riemann hypothesis, one of mathematics's most notoriously difficult problems, with the help of Claude, cracking a puzzle that has eluded some of the world's best mathematicians for decades. If verified, it would mark yet another seismic achievement for AI in mathematics and add to the upheaval […]",
-   "pending": false,
-   "title_ru": "Учёный утверждает, что с помощью Claude доказал гипотезу Римана",
-   "simple": "Исследователь из Anthropic заявил, что совместно с ИИ Claude смог доказать одну из самых сложных математических проблем — гипотезу Римана. Если подтвердится, это будет крупным достижением ИИ в математике.",
-   "term": "",
-   "use": [
-    "Следите за публикациями, чтобы понять, какие задачи в науке могут решаться с помощью ИИ.",
-    "Если вы студент‑математик, попробуйте использовать большие языковые модели для генерации идей и проверок гипотез."
-   ],
-   "money": null,
-   "category": "Исследования",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "9e188d65b5accd",
-   "date": "2026-11-20T16:30:48Z",
-   "addedAt": "2026-11-20T20:30:30Z",
-   "source": "Simon Willison",
-   "sourceType": "expert",
-   "url": "https://simonwillison.net/2026/Nov/20/levent-alpoge/",
-   "title_en": "Quoting Levent Alpöge",
-   "summary_en": "I believe I have, working with Claude, discovered a proof of the Riemann Hypothesis. In fact, the method easily extends much further, resolving the so-called Generalized Riemann Hypothesis, and I expect, with more time, the Extended Riemann Hypothesis too. Claude and I have also formalized the arguments without assumptions. It is natural to feel that this is an end, in my case a loss of a principal guiding light, but what I saw during the course of progress so amazed me that I believe it is one dawn across science of something far greater. [...] Claude and I have had a great time together with such breadth in recent months, but this time Claude far outpaced me near the finish line. No,…",
-   "pending": false,
-   "title_ru": "Цитата Levent Alpöge о доказательстве гипотезы Римана с Claude",
-   "simple": "Levent Alpöge поделился, что совместно с ИИ Claude они, по его словам, нашли доказательство гипотезы Римана и её обобщений, считая это важным научным прорывом.",
-   "term": "",
-   "use": [
-    "Читайте интервью и блоги учёных, работающих с ИИ, чтобы понять, как такие инструменты меняют исследовательскую практику.",
-    "Если вы работаете в научных проектах, обсудите с командой возможность привлечения ИИ для генерации и проверки гипотез."
-   ],
-   "money": null,
-   "category": "Исследования",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "92c1cc867c0142",
-   "date": "2026-11-20T14:55:44Z",
-   "addedAt": "2026-11-20T20:30:30Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues/",
-   "title_en": "The fallout from Nvidia’s Jensen Huang scandal continues",
-   "summary_en": "In the midst of dealing with the fallout from its ouster of CEO Jensen Huang, Nvidia delivered its latest earnings report this week, with healthy growth and promises that the good times will continue. At the same time, the chipmaker said it will stop selling its H200 chips in China, and it dismissed calls to […]",
-   "pending": false,
-   "title_ru": "Nvidia продолжает рост, но прекращает продажи H200 в Китае",
-   "simple": "После скандала с уходом Дженсена Хуана Nvidia опубликовала хорошие финансовые результаты и обещала дальнейший рост, но объявила о прекращении поставок чипов H200 в Китай.",
-   "term": "",
-   "use": [
-    "Если вы разрабатываете решения на базе GPU, учитывайте возможные ограничения поставок в определённые регионы.",
-    "Следите за новостями Nvidia, чтобы планировать обновление оборудования в соответствии с доступностью моделей."
-   ],
-   "money": null,
-   "category": "Рынки и экономика",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "779ccf54081cfd",
-   "date": "2026-11-20T14:36:42Z",
-   "addedAt": "2026-11-20T20:30:30Z",
-   "source": "The Verge",
-   "sourceType": "media",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
-   "title_en": "Signal is blocking Gemini and Siri AI from reading your screen",
-   "summary_en": "Signal is restricting the ability to take screenshots on Android and iOS devices in an effort to prevent AI agents from reading users' messages and other data. The agentic AI capabilities built into operating systems that analyze on-screen information to learn more about the user are \"undermining Signal's ability to independently guarantee privacy,\" Signal president […]",
-   "pending": false,
-   "title_ru": "Signal блокирует Gemini и Siri AI от чтения экрана",
-   "simple": "Signal ограничил возможность делать скриншоты на Android и iOS, чтобы AI‑агенты не могли считывать сообщения пользователей. Это сделано для усиления защиты приватности в мессенджере.",
-   "term": "агентный ИИ — система, которая автоматически анализирует информацию на экране устройства и реагирует на неё",
-   "use": [
-    "Проверьте настройки конфиденциальности в Signal и включите запрет скриншотов.",
-    "Если используете другие мессенджеры, обратите внимание на их политику по защите от AI‑чтения экрана."
-   ],
-   "money": null,
    "category": "Безопасность",
    "model": "openai/gpt-oss-120b"
   }
