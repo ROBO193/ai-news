@@ -1,7 +1,73 @@
 {
- "updated": "2026-12-13T16:11:28Z",
+ "updated": "2026-12-14T06:31:56Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "ae819e39d3f5f3",
+   "date": "2026-12-13T22:16:51Z",
+   "addedAt": "2026-12-14T06:31:30Z",
+   "source": "Simon Willison",
+   "sourceType": "expert",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "title_en": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "summary_en": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself. I ran it using the ChatGPT iOS app, in a fresh \"Work\" session using GPT-6.3 Astra Ultra. Here's the resulting abomination: Astra evidently has a masterful understanding of the slop aesthetic. From the reasoning trace: The kitten…",
+   "pending": false,
+   "title_ru": "GPT-6.3 Astra умеет создавать видео и 3D‑модели",
+   "simple": "Новая модель GPT-6.3 Astra от OpenAI быстро привлекла внимание благодаря способности генерировать 2D и 3D анимацию. Пользователи уже пробуют её для создания видеоконтента.",
+   "term": "3D‑моделирование — процесс создания цифровых трёхмерных объектов, которые можно вращать и анимировать.",
+   "use": [
+    "Попробуйте в приложении ChatGPT задать запрос на простую 3D‑модель, чтобы оценить качество результата.",
+    "Экспериментируйте с генерацией коротких анимаций для соцсетей, используя готовый шаблон запроса.",
+    "Сравните полученные изображения с традиционными инструментами, чтобы понять, где AI может сэкономить время."
+   ],
+   "money": null,
+   "category": "Модели",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "602f3ea3b04b68",
+   "date": "2026-12-13T19:33:17Z",
+   "addedAt": "2026-12-14T06:31:30Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "title_en": "Claude users’ biggest request is AI safety",
+   "summary_en": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+   "pending": false,
+   "title_ru": "Пользователи Claude требуют большей безопасности ИИ",
+   "simple": "Компания Anthropic опросила почти полмиллиона пользователей Claude о влиянии ИИ и их желаниях. Главный запрос — улучшить безопасность систем.",
+   "term": "AI safety — меры, направленные на предотвращение нежелательных последствий работы искусственного интеллекта.",
+   "use": [
+    "Обратите внимание на настройки конфиденциальности в используемых ИИ‑сервисах.",
+    "Участвуйте в обсуждениях и обратной связи, чтобы влиять на развитие безопасных функций.",
+    "При работе с ИИ проверяйте результаты на достоверность, особенно в критических задачах."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "392619e752cb56",
+   "date": "2026-12-13T16:00:00Z",
+   "addedAt": "2026-12-14T06:31:30Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "title_en": "There’s more to the AI viking slop that’s circulating the internet",
+   "summary_en": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+   "pending": false,
+   "title_ru": "Викинг‑слоп в интернете связан с правыми движениями",
+   "simple": "В сети распространяются видеоролики с викинг‑тематикой, которые часто используют правые группы. Это пример того, как AI‑генерированный контент может подкреплять идеологию.",
+   "term": "AI‑slop — низкокачественный контент, автоматически созданный ИИ без контроля качества.",
+   "use": [
+    "Будьте критичны к видеоконтенту, проверяйте источники перед тем как делиться им.",
+    "Если вы создаёте контент, используйте проверенные инструменты и контролируйте качество.",
+    "Следите за тем, как алгоритмы соцсетей могут продвигать спорный материал."
+   ],
+   "money": null,
+   "category": "Применение",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "4d64bf9561c2cf",
    "date": "2026-12-13T15:00:00Z",
@@ -12836,80 +12902,6 @@
    ],
    "money": null,
    "category": "Регулирование",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "01449c61c8b86a",
-   "date": "2026-11-20T18:15:15Z",
-   "addedAt": "2026-11-20T20:30:30Z",
-   "source": "MIT Technology Review",
-   "sourceType": "media",
-   "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-   "title_en": "The most misunderstood graph in AI just got a major update",
-   "summary_en": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at tasks that require judgment as they are at coding. The report is an update to the organization’s time horizon plot, which was widely…",
-   "pending": false,
-   "title_ru": "Обновлённый график развития ИИ показывает ускоренный рост возможностей",
-   "simple": "Новый отчёт nonprofit METR обновил известный график, показывающий, что некоторые способности ИИ продолжают расти экспоненциально. При этом модели всё ещё хуже справляются с задачами, требующими суждения, чем с программированием.",
-   "term": "Экспоненциальный рост — увеличение показателя в геометрической прогрессии, когда каждый шаг в несколько раз больше предыдущего.",
-   "use": [
-    "Следите за обновлениями METR, чтобы понимать, какие задачи ИИ уже решает хорошо, а какие ещё нет.",
-    "Если вы обучаете персонал, уделяйте больше времени развитию навыков критического мышления, а не только программирования."
-   ],
-   "money": null,
-   "category": "Исследования",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "079373956374b3",
-   "date": "2026-11-20T17:40:01Z",
-   "addedAt": "2026-11-20T20:30:30Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing/",
-   "title_en": "Chips can survive the space environment — can their financing?",
-   "summary_en": "Lenders don't want SpaceX shooting their collateral into orbit. What does that mean for space data centers writ large?",
-   "pending": false,
-   "title_ru": "Чипы могут работать в космосе, но их финансируют с опаской",
-   "simple": "Кредиторы не хотят, чтобы SpaceX отправлял их залог в орбиту, и это ставит под вопрос финансирование космических дата‑центров. Проблема в том, что инвесторы опасаются рисков, связанных с космической инфраструктурой.",
-   "term": "",
-   "use": [
-    "Если вы планируете проекты с космическими технологиями, заранее уточняйте условия финансирования у потенциальных инвесторов.",
-    "Оценивайте альтернативные источники финансирования, например гранты или государственные программы, которые менее чувствительны к рискам полётов."
-   ],
-   "money": null,
-   "category": "Железо",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "0abe4221510a96",
-   "date": "2026-11-20T17:30:00Z",
-   "addedAt": "2026-11-20T20:30:30Z",
-   "source": "BleepingComputer",
-   "sourceType": "media",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/",
-   "title_en": "Hackers use autonomous AI tool Cairn to find zero-day, take over server",
-   "summary_en": "Threat actors used the open-source AI penetration-testing framework Cairn to find a previously unknown vulnerability in a medical imaging application. [...]",
-   "pending": false,
-   "title_ru": "Хакеры использовали AI‑инструмент Cairn для поиска нулевого дня",
-   "simple": "Злоумышленники применили открытый фреймворк Cairn, основанный на ИИ, чтобы обнаружить неизвестную уязвимость в медицинском приложении и захватить сервер. Это показывает, что AI может ускорять поиск уязвимостей.",
-   "term": "Нулевой день — уязвимость в программном обеспечении, о которой ещё не знают разработчики и пока нет патча.",
-   "use": [
-    "Проверьте свои системы на наличие известных уязвимостей, используя автоматические сканеры безопасности.",
-    "Изучите возможности открытых AI‑инструментов для тестирования безопасности, но применяйте их только к своим ресурсам или с разрешения владельца."
-   ],
-   "money": {
-    "idea": "Предоставление услуг AI‑поддерживаемого тестирования безопасности",
-    "how": [
-     "Освойте работу с фреймворком Cairn или аналогичными инструментами",
-     "Создайте портфолио из тестов на собственных проектах",
-     "Найдите клиентов среди небольших компаний, которым нужны быстрые проверки",
-     "Предлагайте услуги по подписке или разовым аудитом"
-    ],
-    "who": "Специалисты по кибербезопасности, знакомые с Python и базовыми концепциями ИИ",
-    "effort": "средний",
-    "risk": "Неправильное использование инструмента может нарушить закон о несанкционированном доступе"
-   },
-   "category": "Безопасность",
    "model": "openai/gpt-oss-120b"
   }
  ]
