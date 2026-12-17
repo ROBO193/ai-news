@@ -1,7 +1,95 @@
 {
- "updated": "2026-12-16T21:50:18Z",
+ "updated": "2026-12-17T02:32:06Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "25817a02b56c09",
+   "date": "2026-12-17T01:34:34Z",
+   "addedAt": "2026-12-17T02:31:49Z",
+   "source": "BleepingComputer",
+   "sourceType": "media",
+   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "title_en": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "summary_en": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+   "pending": false,
+   "title_ru": "Министерство юстиции США расследует кибератаку с использованием ИИ",
+   "simple": "Хакеры взломали систему экстренной связи Минюста, используя уязвимость NemesIIS и возможности ИИ. Это показывает, как искусственный интеллект может усиливать киберугрозы.",
+   "term": "NemesIIS — уязвимость в программном обеспечении, позволяющая злоумышленникам получить доступ к системам через ИИ‑поддерживаемые эксплойты.",
+   "use": [
+    "Следите за обновлениями безопасности ваших корпоративных систем.",
+    "Проверьте, защищены ли ваши коммуникационные сервисы от подобных уязвимостей.",
+    "Обучите сотрудников основам кибергигиены, особенно в работе с ИИ‑инструментами."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "624cc6e8f08120",
+   "date": "2026-12-17T01:09:22Z",
+   "addedAt": "2026-12-17T02:31:48Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "title_en": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "summary_en": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+   "pending": false,
+   "title_ru": "Meta Muse теперь создает изображения и видео",
+   "simple": "Сервис Muse от Meta позволяет пользователям генерировать картинки и ролики с помощью ИИ и делиться ими в соцсетях. Это расширяет возможности контент‑создателей.",
+   "term": "",
+   "use": [
+    "Попробуйте создать визуальный контент для своих соцсетей, используя Muse, чтобы экономить время.",
+    "Экспериментируйте с различными запросами, чтобы понять, какие стили лучше воспринимаются аудиторией.",
+    "Учитывайте правила платформы по использованию сгенерированного контента, чтобы избежать блокировок."
+   ],
+   "money": null,
+   "category": "Агенты",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "5d5f694a882697",
+   "date": "2026-12-17T00:21:58Z",
+   "addedAt": "2026-12-17T02:31:48Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "title_en": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "summary_en": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+   "pending": false,
+   "title_ru": "Бывшие сотрудники OpenAI и Anthropic обвиняют компании в снижении стандартов безопасности",
+   "simple": "Бывшие исследователи заявили, что давление рынка и финансовые стимулы заставляют компании ослаблять меры безопасности ИИ. Это ставит под вопрос их способность контролировать риски.",
+   "term": "",
+   "use": [
+    "Следите за новостями о регуляции ИИ, чтобы понимать, какие стандарты применяются в вашей отрасли.",
+    "Оцените риски использования сторонних ИИ‑моделей в своих проектах.",
+    "Поддерживайте внутренние проверки безопасности при работе с новыми ИИ‑инструментами."
+   ],
+   "money": null,
+   "category": "Регулирование",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "d475ccd61a368a",
+   "date": "2026-12-16T22:01:11Z",
+   "addedAt": "2026-12-17T02:31:48Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "title_en": "Google launches Titanium, its first dedicated frontier cyber model",
+   "summary_en": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+   "pending": false,
+   "title_ru": "Google представил модель Titanium для поиска уязвимостей",
+   "simple": "Google запустила модель Titanium, первую специализированную ИИ‑модель для поиска новых уязвимостей в критических системах. Это помогает исследователям быстрее находить проблемы безопасности.",
+   "term": "",
+   "use": [
+    "Если вы занимаетесь кибербезопасностью, изучите возможности подобных моделей для автоматизации поиска уязвимостей.",
+    "Следите за публикациями Google о Titanium, чтобы понять, как её можно интегрировать в свои инструменты.",
+    "Подготовьте свои системы к возможным рекомендациям, которые могут появиться после анализа модели."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "c958c4d0f87efd",
    "date": "2026-12-16T20:48:54Z",
@@ -12813,91 +12901,6 @@
    ],
    "money": null,
    "category": "Применение",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "dc85126b0ac717",
-   "date": "2026-11-25T20:03:27Z",
-   "addedAt": "2026-11-26T02:54:25Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-   "title_en": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-   "summary_en": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-   "pending": false,
-   "title_ru": "OpenAI объединит ChatGPT и Work, вводя единый счётчик использования",
-   "simple": "OpenAI собирается объединить функции ChatGPT и Work, введя один общий измеритель использования. Пользователи, активно работающие с чат‑ботом, могут быстрее достигать лимитов.",
-   "term": "Лимит использования — ограничение количества запросов к сервису за определённый период.",
-   "use": [
-    "Следите за своим потреблением запросов, чтобы не превысить лимит в рабочие часы.",
-    "Если вам нужен больший объём запросов, рассмотрите переход на платный план с более высоким лимитом."
-   ],
-   "money": null,
-   "category": "Разработка",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "fb5a7d58c9a946",
-   "date": "2026-11-25T19:54:57Z",
-   "addedAt": "2026-11-26T22:25:11Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-   "title_en": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-   "summary_en": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-   "pending": false,
-   "title_ru": "Jensen Huang нарушил кодекс поведения Nvidia, и сотрудники это запомнят",
-   "simple": "В статье говорится, что глава Nvidia, Дженсен Хуанг, нарушил внутренний кодекс поведения, что может отразиться на корпоративной культуре компании. Это может стать сигналом для инвесторов и партнёров.",
-   "term": "Кодекс поведения — набор правил, определяющих ожидаемое поведение сотрудников в компании.",
-   "use": [
-    "Обратите внимание на корпоративные новости, если рассматриваете работу с Nvidia, чтобы понять атмосферу в компании.",
-    "Учитывайте репутационные риски при выборе партнёров, если важна стабильная корпоративная культура."
-   ],
-   "money": null,
-   "category": "Рынки и экономика",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "00d3c793baf99b",
-   "date": "2026-11-25T19:44:24Z",
-   "addedAt": "2026-11-26T02:54:25Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-   "title_en": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-   "summary_en": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
-   "pending": false,
-   "title_ru": "CEO Anthropic опровергает обвинения в передаче контроля ИИ людям",
-   "simple": "Глава Anthropic Дарио Амодей отверг обвинения конкурентов в том, что он поддерживает передачу человеческого контроля ИИ, хотя компании всё больше автоматизируют исследования и разработку моделей.",
-   "term": "Автоматизация исследований — использование ИИ для самостоятельного проведения экспериментов и разработки новых моделей без человеческого вмешательства.",
-   "use": [
-    "Следите за тем, как автоматизация меняет процесс разработки ИИ, и изучайте инструменты, позволяющие ускорить собственные исследования.",
-    "Если вы работаете в сфере ИИ, подумайте о том, как интегрировать автоматизированные пайплайны в ваш workflow."
-   ],
-   "money": null,
-   "category": "Исследования",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "63da0c2dc0919f",
-   "date": "2026-11-25T19:39:31Z",
-   "addedAt": "2026-11-26T02:54:25Z",
-   "source": "BleepingComputer",
-   "sourceType": "media",
-   "url": "https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/",
-   "title_en": "Italy and Switzerland warn of autonomous AI-driven cyberattacks",
-   "summary_en": "Swiss and Italian cybersecurity agencies are warning about automated cyberattacks powered by AI agents targeting organizations in the critical infrastructure sector. [...]",
-   "pending": false,
-   "title_ru": "Италия и Швейцария предупреждают об автоматических кибератаках с ИИ",
-   "simple": "В Италии и Швейцарии кибербезопасные службы сообщили о росте автоматических кибератак, управляемых ИИ‑агентами, на объекты критической инфраструктуры. Это важно, потому что такие атаки могут происходить без участия человека и быть очень быстрыми.",
-   "term": "AI‑агент — программный модуль, способный самостоятельно выполнять задачи, в том числе атаковать системы, используя искусственный интеллект.",
-   "use": [
-    "Следите за обновлениями рекомендаций по кибербезопасности от национальных агентств.",
-    "Укрепляйте защиту своих сетей, особенно если вы работаете в сфере энергетики, транспорта или коммуникаций.",
-    "Проводите регулярные тесты на проникновение, учитывая возможность автоматических атак."
-   ],
-   "money": null,
-   "category": "Безопасность",
    "model": "openai/gpt-oss-120b"
   }
  ]
