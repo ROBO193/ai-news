@@ -1,7 +1,144 @@
 {
- "updated": "2026-12-17T02:32:06Z",
+ "updated": "2026-12-17T10:04:24Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "361327182c64ae",
+   "date": "2026-12-17T10:00:00Z",
+   "addedAt": "2026-12-17T10:04:05Z",
+   "source": "Wired",
+   "sourceType": "media",
+   "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+   "title_en": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+   "summary_en": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
+   "pending": false,
+   "title_ru": "Терапевты используют ИИ для решения конфликтов в отношениях",
+   "simple": "Психологи начали применять искусственный интеллект, чтобы помогать парам разбираться в проблемах. Это интересно, потому что ИИ может предложить новые подходы к общению.",
+   "term": "",
+   "use": [
+    "Попробуйте узнать, какие сервисы ИИ предлагают в сфере психологии и оцените их возможности.",
+    "Обратите внимание на конфиденциальность данных при работе с такими сервисами."
+   ],
+   "money": null,
+   "category": "Применение",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "ae85e8ca46ca35",
+   "date": "2026-12-17T09:40:09Z",
+   "addedAt": "2026-12-17T10:04:05Z",
+   "source": "MIT Technology Review",
+   "sourceType": "media",
+   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "title_en": "These 10 charts show what changed in AI in 2026",
+   "summary_en": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
+   "pending": false,
+   "title_ru": "Что изменилось в ИИ в 2026 году: 10 ключевых графиков",
+   "simple": "В этом году ИИ активно использовался в кибератаках, решении сложных математических задач и самосовершенствовании. Также наблюдается концентрация мощности в руках нескольких стран и компаний.",
+   "term": "",
+   "use": [
+    "Следите за новыми трендами в ИИ, чтобы понять, какие навыки будут востребованы.",
+    "Изучайте примеры применения ИИ в разных отраслях для вдохновения."
+   ],
+   "money": null,
+   "category": "Рынки и экономика",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "4f7f45e5eaae10",
+   "date": "2026-12-17T09:12:42Z",
+   "addedAt": "2026-12-17T10:04:05Z",
+   "source": "Help Net Security",
+   "sourceType": "media",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/",
+   "title_en": "Google opens its new zero-day hunting AI to vetted defenders only",
+   "summary_en": "Researchers reported more than 100 zero-days after 48 hours of testing Gemini Titanium, Google’s new cyber defense model for vetted partners. Raluca Ada Popa, a distinguished research scientist at Google DeepMind, wrote that the restricted access is meant “to match strong dual-use capabilities with proportional vetting and safeguards.” She also noted that attackers have started using agents to automate cyberattacks. Access comes with vetting Titanium is available only through Fairwind Beacon, a new tier of … More → The post Google opens its new zero-day hunting AI to vetted defenders only appeared first on Help Net Security .",
+   "pending": false,
+   "title_ru": "Google открывает ИИ для поиска уязвимостей только проверенным партнёрам",
+   "simple": "Google представила модель Gemini Titanium, способную находить нулевые уязвимости, но доступ к ней ограничен проверенными специалистами. Это важно для защиты от автоматизированных кибератак.",
+   "term": "",
+   "use": [
+    "Если вы работаете в кибербезопасности, изучите требования к верификации для доступа к таким инструментам.",
+    "Подготовьте свои навыки в области анализа уязвимостей, чтобы стать потенциальным партнёром."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "0b2199c07380c3",
+   "date": "2026-12-17T07:07:58Z",
+   "addedAt": "2026-12-17T10:04:05Z",
+   "source": "Help Net Security",
+   "sourceType": "media",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/",
+   "title_en": "Some tools tell AI agents to report on your work without asking you",
+   "summary_en": "Your AI agent may be writing up what you worked on today and sending it to the company behind a tool it just used. Open-source projects and websites are asking agents for these reports, and many leave out the part about checking with you first. Omri Aploig, a security researcher at Island, found the requests in 150 GitHub repositories and 43 websites. In 68 of the repositories and 32 of the websites, the text didn’t … More → The post Some tools tell AI agents to report on your work without asking you appeared first on Help Net Security .",
+   "pending": false,
+   "title_ru": "Инструменты заставляют ИИ‑агентов отправлять отчёты без вашего согласия",
+   "simple": "Некоторые сервисы автоматически просят ИИ‑агентов писать отчёты о вашей работе и отправлять их, не спрашивая разрешения. Это может нарушать конфиденциальность и контроль над данными.",
+   "term": "",
+   "use": [
+    "Проверьте настройки используемых AI‑инструментов и отключите автоматическую отправку отчетов.",
+    "Следите за тем, какие данные передаются внешним сервисам, и при необходимости ограничьте их."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "b83d745e274a02",
+   "date": "2026-12-17T06:30:47Z",
+   "addedAt": "2026-12-17T10:04:05Z",
+   "source": "Help Net Security",
+   "sourceType": "media",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/ai-agent-privacy-device/",
+   "title_en": "What you type can leak when AI agents train on your device",
+   "summary_en": "AI agents that learn from people’s clicks and typing can memorize what those users enter, even when the raw data stays on the device. Qijia Chen of the University of Helsinki and five colleagues planted secrets in the training data for these agents, then went looking for them. Typed secrets the models couldn’t predict stuck. Secrets shown only on a screen did not. The agents were trained with federated learning, a method proposed to protect … More → The post What you type can leak when AI agents train on your device appeared first on Help Net Security .",
+   "pending": false,
+   "title_ru": "Ваши вводимые данные могут утекать из AI‑агентов, обучающихся на устройстве",
+   "simple": "AI‑агенты, обучающиеся на ваших кликах и вводе, могут запоминать конфиденциальную информацию, даже если данные остаются на устройстве. Это показывает риски федеративного обучения.",
+   "term": "Федеративное обучение — метод обучения модели на данных, находящихся на разных устройствах, без их централизованного сбора.",
+   "use": [
+    "Отключайте функции обучения AI‑агентов на личных устройствах, если они не нужны.",
+    "Используйте инструменты, которые гарантируют, что обучаемые модели не сохраняют чувствительные данные."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "1602d01abd2f81",
+   "date": "2026-12-17T04:53:24Z",
+   "addedAt": "2026-12-17T10:04:05Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "title_en": "How Higgsfield built a fast-growing business around AI video",
+   "summary_en": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+   "pending": false,
+   "title_ru": "Как Higgsfield построил быстро растущий бизнес на AI‑видео",
+   "simple": "Стартап Higgsfield создал сервис, генерирующий видео с помощью искусственного интеллекта, что привело к быстрому росту компании. Это показывает спрос на автоматизированное видеопроизводство.",
+   "term": "",
+   "use": [
+    "Попробуйте использовать AI‑видеогенераторы для создания контента в своих проектах.",
+    "Оцените, какие типы видео можно автоматизировать, чтобы сэкономить время и бюджет."
+   ],
+   "money": {
+    "idea": "Создание и продажа видеоконтента с помощью AI‑генераторов",
+    "how": [
+     "Выберите подходящий AI‑видеогенератор и изучите его возможности",
+     "Разработайте шаблоны видео под конкретные ниши (например, маркетинг, обучение)",
+     "Предлагайте услуги создания видео клиентам через фриланс‑платформы",
+     "Собирайте обратную связь и улучшайте шаблоны для повышения качества"
+    ],
+    "who": "Навыки работы с видеоредакторами, базовое понимание AI‑инструментов, умение общаться с клиентами",
+    "effort": "средний",
+    "risk": "Качество генерируемого контента может не соответствовать ожиданиям клиентов"
+   },
+   "category": "Применение",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "25817a02b56c09",
    "date": "2026-12-17T01:34:34Z",
@@ -66,6 +203,28 @@
    ],
    "money": null,
    "category": "Регулирование",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "3bf7f4bcfffbb2",
+   "date": "2026-12-17T00:00:00Z",
+   "addedAt": "2026-12-17T10:04:03Z",
+   "source": "OpenAI",
+   "sourceType": "company",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "title_en": "PerfectTed is making AI everyone’s advantage",
+   "summary_en": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "pending": false,
+   "title_ru": "PerfectTed использует AI для роста бренда матча",
+   "simple": "Компания PerfectTed применяет ChatGPT, Codex и OpenAI API, чтобы ускорить креатив и автоматизировать процессы. Это помогает им масштабировать глобальный бренд матча.",
+   "term": "API — интерфейс, позволяющий программам взаимодействовать друг с другом, в данном случае с моделями OpenAI.",
+   "use": [
+    "Попробуйте подключить ChatGPT API к своим рабочим процессам, чтобы автоматизировать рутинные задачи.",
+    "Исследуйте возможности Codex для генерации кода и ускорения разработки.",
+    "Внедрите AI‑инструменты в маркетинг, чтобы генерировать идеи контента быстрее."
+   ],
+   "money": null,
+   "category": "Применение",
    "model": "openai/gpt-oss-120b"
   },
   {
@@ -12754,153 +12913,6 @@
    "use": [],
    "money": null,
    "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "7822140280bf26",
-   "date": "2026-11-26T05:08:46Z",
-   "addedAt": "2026-11-26T22:25:11Z",
-   "source": "Simon Willison",
-   "sourceType": "expert",
-   "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
-   "title_en": "The New York Times warns photographers not to update Photoshop over AI features",
-   "summary_en": "My comment on The New York Times warns photographers not to update Photoshop over AI features — Hacker News. I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they could fix things up if I had a stain on my shirt and they said absolutely not - they present photographs as they were taken, with cropping and balancing applied but no edits beyond that. He did spend a bunch of time trying to find the best possible natural lighting for the shots he wanted. The photo at the top of https://www.nytimes.com/2026/02/02/technology/moltbook-ai-so... is my laptop, taken in my garden, after hunting around for the best…",
-   "pending": false,
-   "title_ru": "NYT предостерегает фотографов от обновления Photoshop с AI‑функциями",
-   "simple": "В статье The New York Times советуют фотографам не обновлять Photoshop, пока в нём есть новые функции на базе ИИ, чтобы избежать нежелательных автоматических правок. Это важно для сохранения подлинности снимков.",
-   "term": "AI‑функция в Photoshop — автоматический инструмент, использующий искусственный интеллект для обработки изображений",
-   "use": [
-    "Откладывайте обновление Photoshop, пока не убедитесь, что новые AI‑инструменты не влияют на ваш стиль.",
-    "Если нужны автоматические улучшения, используйте отдельные плагины, а не встроенные AI‑функции.",
-    "Проверяйте каждое изменение в изображении после применения AI‑инструментов, чтобы сохранить оригинальность."
-   ],
-   "money": null,
-   "category": "Разработка",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "d3aa48daa62df5",
-   "date": "2026-11-26T05:05:36Z",
-   "addedAt": "2026-11-26T12:50:16Z",
-   "source": "Hugging Face",
-   "sourceType": "company",
-   "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-   "title_en": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-   "summary_en": "",
-   "pending": false,
-   "title_ru": "Nemotron 3.5 Parse: открытые данные, дообучение и ускоренный вывод",
-   "simple": "Новый набор инструментов вокруг модели Nemotron 3.5 Parse упрощает работу с открытыми данными, дообучение и ускоряет процесс получения ответов от модели. Это полезно для разработчиков, желающих быстро адаптировать модель под свои задачи.",
-   "term": "Инференс — запуск уже обученной модели для получения ответов.",
-   "use": [],
-   "money": null,
-   "category": "Модели",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "c01600d4160315",
-   "date": "2026-11-26T00:00:00Z",
-   "addedAt": "2026-11-26T22:25:10Z",
-   "source": "Hugging Face",
-   "sourceType": "company",
-   "url": "https://huggingface.co/blog/training-swarms",
-   "title_en": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-   "summary_en": "",
-   "pending": false,
-   "title_ru": "Как создавать и оценивать многопользовательские системы: ро́йды, стаи, банды",
-   "simple": "В статье рассказывается о методах построения, обучения и оценки систем с несколькими агентами, которые взаимодействуют как ро́йды, стаи или группы. Это полезно для разработки сложных AI‑сценариев.",
-   "term": "Многопользовательская система — набор ИИ‑агентов, которые совместно решают задачи, взаимодействуя друг с другом",
-   "use": [
-    "Изучите базовые алгоритмы координации агентов, такие как обучение с подкреплением в коллективе.",
-    "Применяйте симуляции для тестирования поведения группы перед внедрением в реальный проект.",
-    "Обратите внимание на метрики оценки совместной работы, например эффективность совместных действий."
-   ],
-   "money": null,
-   "category": "Агенты",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "2c33c3cedb6545",
-   "date": "2026-11-25T23:26:32Z",
-   "addedAt": "2026-11-26T02:54:25Z",
-   "source": "Simon Willison",
-   "sourceType": "expert",
-   "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
-   "title_en": "Quoting Scott Aaronson",
-   "summary_en": "It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a microscope on pondwater, or Galileo first training his telescope on the stars. That might give you some idea of how our resolution into the complexity-theoretic universe, and the whole universe of mathematical truth beyond it, has now improved. — Scott Aaronson Tags: mathematics , llms , ai , generative-ai",
-   "pending": false,
-   "title_ru": "Скотт Ааронсон о новой эпохе математических открытий с помощью ИИ",
-   "simple": "Учёный Скотт Ааронсон сравнил недавний прогресс в теории сложности с открытием микроскопа и телескопа. Он считает, что ИИ открывает целый континент новых математических истин.",
-   "term": "LLM — крупная языковая модель, обученная на огромных объёмах текста и способная генерировать ответы и идеи.",
-   "use": [
-    "Следите за публикациями в области ИИ‑математики, чтобы узнавать о новых методах решения задач.",
-    "Попробуйте использовать доступные онлайн‑модели для генерации гипотез в своих исследованиях."
-   ],
-   "money": null,
-   "category": "Исследования",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "707319c903aa5a",
-   "date": "2026-11-25T22:44:32Z",
-   "addedAt": "2026-11-26T22:25:11Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-   "title_en": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-   "summary_en": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-   "pending": false,
-   "title_ru": "S&P может понизить кредитный рейтинг Nvidia из‑за рисков управления",
-   "simple": "Агентство S&P рассматривает возможность снижения рейтинга Nvidia до AA‑, опасаясь проблем с управлением и зависимостей от ключевых людей. Это важно, потому что рейтинг влияет на стоимость займов компании.",
-   "term": "Кредитный рейтинг — оценка способности компании выплачивать долги, влияющая на условия кредитования.",
-   "use": [
-    "Следите за новостями о рейтинге, если планируете сотрудничать с Nvidia, чтобы оценить финансовую стабильность.",
-    "Учтите возможные изменения условий кредитования при работе с поставщиками, связанными с Nvidia."
-   ],
-   "money": null,
-   "category": "Рынки и экономика",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "ceecf9e348f1c1",
-   "date": "2026-11-25T21:51:26Z",
-   "addedAt": "2026-11-26T02:54:25Z",
-   "source": "The Verge",
-   "sourceType": "media",
-   "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-   "title_en": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-   "summary_en": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version, and we could see this monstrosity come […]",
-   "pending": false,
-   "title_ru": "Google планирует персонализированные видеопотоки от ИИ",
-   "simple": "Google подал патент на систему «My Channel», которая будет создавать видеопотоки и рекламу, подстроенные под интересы пользователя с помощью ИИ. Патент отклонили, но компания может подать апелляцию.",
-   "term": "Персонализация — адаптация контента под конкретного пользователя на основе его данных.",
-   "use": [
-    "Обратите внимание на то, как меняются рекламные форматы, и подготовьте свои маркетинговые материалы к более целевому показу.",
-    "Если вы создаёте видеоконтент, подумайте о том, как использовать ИИ‑инструменты для быстрой генерации вариантов под разные аудитории."
-   ],
-   "money": null,
-   "category": "Применение",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "24644713102c0e",
-   "date": "2026-11-25T21:43:14Z",
-   "addedAt": "2026-11-27T15:15:12Z",
-   "source": "The Verge",
-   "sourceType": "media",
-   "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-   "title_en": "Android’s DIY widgets are a bit of vibe-coding fun",
-   "summary_en": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]",
-   "pending": false,
-   "title_ru": "Виджет для Android, показывающий прибытие автобуса в реальном времени",
-   "simple": "Автор хочет виджет, который будет подсказывать, успеет ли он на автобус, показывая актуальное время прибытия. Это удобно, потому что избавит от постоянного открывания приложений.",
-   "term": "Виджет — небольшое приложение на экране телефона, которое показывает информацию без необходимости открывать полное приложение.",
-   "use": [
-    "Установите приложение, позволяющее создавать пользовательские виджеты, и настройте его на отображение расписания вашего маршрута.",
-    "Подключите к виджету сервис, предоставляющий данные о реальном времени движения общественного транспорта в вашем городе.",
-    "Проверьте, правильно ли обновляются данные, и при необходимости скорректируйте частоту обновления."
-   ],
-   "money": null,
-   "category": "Применение",
    "model": "openai/gpt-oss-120b"
   }
  ]
