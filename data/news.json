@@ -1,7 +1,73 @@
 {
- "updated": "2026-12-19T18:33:44Z",
+ "updated": "2026-12-19T22:17:51Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "bbc5bb7a87e2b8",
+   "date": "2026-12-19T21:53:24Z",
+   "addedAt": "2026-12-19T22:17:42Z",
+   "source": "Simon Willison",
+   "sourceType": "expert",
+   "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+   "title_en": "Quoting Maciej Cegłowski",
+   "summary_en": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. — Maciej Cegłowski , Notes From Atop the AI Summit Tags: maciej-ceglowski , coding-agents , generative-ai , ai , llms",
+   "pending": false,
+   "title_ru": "Разделение мнений о помощниках ИИ для программирования",
+   "simple": "Участники, использующие ИИ для написания кода, считают его революционным, а гуманитарии считают его переоценённым. Разница в опыте приводит к трудностям в обсуждении.",
+   "term": "AI coding assistants — инструменты, помогающие писать код с помощью искусственного интеллекта",
+   "use": [
+    "Обратите внимание, как ИИ‑ассистенты могут ускорять рутинные задачи в программировании.",
+    "Если вы работаете с данными, попробуйте интегрировать ИИ‑подсказки для автоматизации обработки.",
+    "Для обучения новых сотрудников учитывайте, что восприятие ИИ может различаться в зависимости от их профиля."
+   ],
+   "money": null,
+   "category": "Разработка",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "ec58ed4a7e9cc2",
+   "date": "2026-12-19T20:43:28Z",
+   "addedAt": "2026-12-19T22:17:42Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "title_en": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "summary_en": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+   "pending": false,
+   "title_ru": "Контролёры FAA жалуются на путаницу из‑за нового ИИ‑инструмента",
+   "simple": "Контролёры в США говорят, что быстрый ввод системы SMART привёл к их замешательству и раздражению. Это показывает, что внедрение ИИ без подготовки может вызвать проблемы.",
+   "term": "SMART system — система искусственного интеллекта, предназначенная для помощи диспетчерам воздушного движения",
+   "use": [
+    "Следите за тем, как новые ИИ‑инструменты внедряются в вашей организации, требуйте обучение персонала.",
+    "При работе с критически важными системами проверяйте, насколько понятен интерфейс и логика работы ИИ.",
+    "Если вы отвечаете за внедрение ИИ, планируйте поэтапный запуск и собирайте обратную связь от пользователей."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "a064e7997338f1",
+   "date": "2026-12-19T20:05:57Z",
+   "addedAt": "2026-12-19T22:17:42Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "title_en": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "summary_en": "Anthropic said, \"We expect this approach to be unpopular.\"",
+   "pending": false,
+   "title_ru": "Anthropic ограничивает исследования ИИ: безопасность или конкуренция?",
+   "simple": "Компания Anthropic заявила, что её новые ограничения могут быть непопулярны. Это вызывает вопросы, направлены ли меры на безопасность или на подавление конкурентов.",
+   "term": "AI safety restrictions — ограничения, вводимые для снижения рисков использования искусственного интеллекта",
+   "use": [
+    "Следите за изменениями в политике компаний, работающих с ИИ, чтобы адаптировать свои проекты.",
+    "Если вы разрабатываете ИИ‑продукты, учитывайте возможные ограничения и готовьте альтернативные подходы.",
+    "Для исследователей важно изучать публичные заявления компаний о безопасности ИИ и их влияние на рынок."
+   ],
+   "money": null,
+   "category": "Исследования",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "f595eb2636fcbb",
    "date": "2026-12-19T15:26:32Z",
@@ -12852,72 +12918,6 @@
    ],
    "money": null,
    "category": "Разработка",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "29001f8b8f4941",
-   "date": "2026-12-01T10:47:28Z",
-   "addedAt": "2026-12-02T04:39:43Z",
-   "source": "BleepingComputer",
-   "sourceType": "media",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
-   "title_en": "CISA warns of hackers using AI tools to target federal agencies",
-   "summary_en": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
-   "pending": false,
-   "title_ru": "Хакеры используют ИИ для атак на федеральные сети",
-   "simple": "CISA предупредила, что злоумышленники применяют инструменты искусственного интеллекта, чтобы взламывать правительственные системы. Это повышает риск утечки данных и требует новых мер защиты.",
-   "term": "Генеративный ИИ — модель, способная создавать новые тексты, коды или изображения, обучаясь на больших объёмах данных.",
-   "use": [
-    "Усилить мониторинг входящего трафика с помощью аналитических систем.",
-    "Обучить сотрудников распознавать фишинговые сообщения, сгенерированные ИИ.",
-    "Внедрить многофакторную аутентификацию для доступа к критическим ресурсам."
-   ],
-   "money": null,
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "bd0ad0ab08848b",
-   "date": "2026-12-01T10:25:16Z",
-   "addedAt": "2026-12-02T04:39:43Z",
-   "source": "MIT Technology Review",
-   "sourceType": "media",
-   "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-   "title_en": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-   "summary_en": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…",
-   "pending": false,
-   "title_ru": "Anthropic объявила прорыв в квантовой криптографии",
-   "simple": "Компания представила новые методы шифрования, которые могут противостоять атакам квантовых компьютеров. Это важно для защиты данных в будущем, когда такие компьютеры станут реальностью.",
-   "term": "Квантовая криптография — способы защиты информации, устойчивые к взлому с помощью квантовых вычислений.",
-   "use": [
-    "Следить за развитием стандартов шифрования в своей отрасли.",
-    "Начать изучать основы постквантовой криптографии, если работаете с конфиденциальными данными.",
-    "Оценить, насколько текущие системы защиты соответствуют новым требованиям."
-   ],
-   "money": null,
-   "category": "Исследования",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "0c87a819f54389",
-   "date": "2026-12-01T10:00:52Z",
-   "addedAt": "2026-12-02T04:39:42Z",
-   "source": "NVIDIA",
-   "sourceType": "company",
-   "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-   "title_en": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-   "summary_en": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets […]",
-   "pending": false,
-   "title_ru": "NVIDIA использует сигналы 5G для физического ИИ",
-   "simple": "NVIDIA представила открытый набор инструментов Aerial Sense, который извлекает информацию из 5G‑сигналов, позволяя определять объекты без радаров. Это расширяет возможности ИИ в реальном мире.",
-   "term": "Физический ИИ — системы, которые используют данные из окружающей среды (например, радиосигналы) для восприятия и принятия решений.",
-   "use": [
-    "Изучить открытый набор Aerial Sense, если разрабатываете приложения для умных городов.",
-    "Подумать о интеграции 5G‑данных в существующие системы мониторинга.",
-    "Тестировать возможности определения объектов в своих проектах без дополнительного оборудования."
-   ],
-   "money": null,
-   "category": "Open source",
    "model": "openai/gpt-oss-120b"
   }
  ]
