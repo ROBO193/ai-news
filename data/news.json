@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-19T13:22:56Z",
+ "updated": "2026-12-19T18:33:44Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "f595eb2636fcbb",
+   "date": "2026-12-19T15:26:32Z",
+   "addedAt": "2026-12-19T18:33:36Z",
+   "source": "BleepingComputer",
+   "sourceType": "media",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "title_en": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "summary_en": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+   "pending": false,
+   "title_ru": "Фейковые исправления в репозиториях OpenAI и Anthropic приводят к установке malware",
+   "simple": "Злоумышленники отвечают на баг-репорты в GitHub поддельными исправлениями, заставляя пользователей запускать PowerShell‑команду, которая устанавливает вредоносное ПО. Это происходит в проектах, связанных с ИИ, таких как OpenAI Codex и Claude Code.",
+   "term": "PowerShell — скриптовый язык и оболочка командной строки в Windows, часто используемый для автоматизации задач, но также может запускать вредоносный код.",
+   "use": [
+    "Проверяйте любые команды, предлагаемые в комментариях к баг‑репортам, прежде чем их выполнять.",
+    "Сравнивайте предложенные исправления с официальной документацией проекта.",
+    "Если сомневаетесь, откладывайте выполнение команды и уточняйте у разработчиков."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "72f6cb9016f941",
    "date": "2026-12-19T11:00:00Z",
@@ -22,6 +44,28 @@
    ],
    "money": null,
    "category": "Регулирование",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "62ac0a4ffafce5",
+   "date": "2026-12-19T05:56:32Z",
+   "addedAt": "2026-12-19T18:33:35Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "title_en": "The year AI got better, and the backlash got worse",
+   "summary_en": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+   "pending": false,
+   "title_ru": "2023 год: ИИ стал лучше, а реакция общества – сильнее",
+   "simple": "В этом обзоре The Verge рассказывает, как за год ИИ‑модели стали гораздо способнее, превратившись из чат‑ботов в полноцен‑агенты, и как это вызвало рост общественной критики.",
+   "term": "",
+   "use": [
+    "Следите за новыми возможностями ИИ‑агентов, чтобы понять, какие задачи они могут автоматизировать в вашей работе.",
+    "Изучайте базовые принципы работы современных моделей, чтобы лучше оценивать их ограничения.",
+    "Обратите внимание на обсуждения этики ИИ, чтобы быть готовым к изменениям в регуляции и общественном мнении."
+   ],
+   "money": null,
+   "category": "Модели",
    "model": "openai/gpt-oss-120b"
   },
   {
@@ -12874,50 +12918,6 @@
    ],
    "money": null,
    "category": "Open source",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "ff35a7aa8d8a45",
-   "date": "2026-12-01T10:00:26Z",
-   "addedAt": "2026-12-02T04:39:42Z",
-   "source": "NVIDIA",
-   "sourceType": "company",
-   "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-   "title_en": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-   "summary_en": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]",
-   "pending": false,
-   "title_ru": "NVIDIA и медики ускоряют исследования с помощью ИИ",
-   "simple": "Партнёрство NVIDIA с лидерами биотехнологий использует ИИ для анализа биологических данных и разработки новых методов лечения, в том числе в области реабилитации после инсульта.",
-   "term": "Биологические данные — информация о генах, белках и других молекулярных компонентах организма, используемая в исследованиях.",
-   "use": [
-    "Следить за новыми ИИ‑инструментами в биомедицине, если работаете в фармацевтике.",
-    "Изучить возможности облачных сервисов NVIDIA для обработки больших наборов данных.",
-    "Рассмотреть сотрудничество с ИИ‑компаниями для ускорения собственных исследований."
-   ],
-   "money": null,
-   "category": "Применение",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "1dbc30a1f35646",
-   "date": "2026-12-01T10:00:08Z",
-   "addedAt": "2026-12-02T04:39:42Z",
-   "source": "NVIDIA",
-   "sourceType": "company",
-   "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
-   "title_en": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-   "summary_en": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]",
-   "pending": false,
-   "title_ru": "Роботы с физическим ИИ от NVIDIA берут тяжёлую работу",
-   "simple": "NVIDIA представила платформу Halos, позволяющую создавать безопасные роботы, которые используют ИИ для выполнения тяжёлых и опасных задач в промышленности и сельском хозяйстве.",
-   "term": "Физический ИИ в роботах — использование сенсоров и моделей ИИ для восприятия и взаимодействия с реальной средой.",
-   "use": [
-    "Изучить SDK Halos, если планируете разрабатывать промышленные роботы.",
-    "Оценить, какие задачи в вашем бизнесе могут быть автоматизированы безопасными роботами.",
-    "Внедрить протоколы безопасности, предлагаемые NVIDIA, при работе с новыми роботами."
-   ],
-   "money": null,
-   "category": "Применение",
    "model": "openai/gpt-oss-120b"
   }
  ]
