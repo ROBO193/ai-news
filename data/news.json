@@ -1,7 +1,130 @@
 {
- "updated": "2026-12-18T20:37:26Z",
+ "updated": "2026-12-19T00:40:07Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "2cdcfbd5f187b6",
+   "date": "2026-12-18T23:43:27Z",
+   "addedAt": "2026-12-19T00:39:48Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "title_en": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "summary_en": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+   "pending": false,
+   "title_ru": "Инвестор a16z: кибербезопасность не страшна в эпоху ИИ",
+   "simple": "Марти́н Касадо из Andreessen Horowitz сказал, что из всех вопросов, связанных с ИИ, его меньше всего беспокоит кибербезопасность. Это может успокоить тех, кто боится, что ИИ сделает атаки более опасными.",
+   "term": "",
+   "use": [],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "2fe628f83eba96",
+   "date": "2026-12-18T23:04:08Z",
+   "addedAt": "2026-12-19T00:39:48Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "title_en": "ChatGPT’s Skydive voice control is now on Windows",
+   "summary_en": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
+   "pending": false,
+   "title_ru": "Голосовое управление Skydive теперь в Windows‑версии ChatGPT",
+   "simple": "OpenAI добавила режим голосового управления Skydive в десктоп‑приложение ChatGPT для Windows. Раньше он был доступен только на macOS и только в платных планах.",
+   "term": "Skydive — режим, позволяющий управлять ChatGPT голосом, без необходимости печатать запросы.",
+   "use": [
+    "Попробуйте включить голосовое управление в настройках приложения, чтобы ускорить работу с ChatGPT.",
+    "Проверьте, работает ли микрофон корректно, прежде чем начинать использовать голосовые команды."
+   ],
+   "money": null,
+   "category": "Агенты",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "d2f963af8d6bf8",
+   "date": "2026-12-18T22:37:33Z",
+   "addedAt": "2026-12-19T00:39:48Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "title_en": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "summary_en": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
+   "pending": false,
+   "title_ru": "FTC и DOJ требуют антимонопольный контроль за обратными приобретениями стартапов",
+   "simple": "Американские регуляторы заявили, что сделки, когда крупная компания покупает стартап ради его команды и технологий, должны проходить антимонопольный обзор. Это касается и компаний, работающих в сфере ИИ.",
+   "term": "reverse acquihire — покупка компании, главным образом ради её сотрудников и технологий, а не продукта.",
+   "use": [
+    "Следите за новостями о подобных сделках, если планируете продавать свой стартап.",
+    "Учтите, что такие сделки могут потребовать дополнительного юридического оформления."
+   ],
+   "money": null,
+   "category": "Регулирование",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "0c9d9d2aa4c8f6",
+   "date": "2026-12-18T22:19:44Z",
+   "addedAt": "2026-12-19T00:39:48Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "title_en": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "summary_en": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+   "pending": false,
+   "title_ru": "EFF просит Google добавить возможность отключать ИИ в поиске и выпускает расширение",
+   "simple": "Digital rights group EFF потребовала от Google дать пользователям возможность полностью отключать ИИ‑функции в поиске и выпустила бесплатное расширение, которое убирает AI‑резюме из результатов Google и Bing.",
+   "term": "",
+   "use": [
+    "Установите расширение от EFF, если хотите видеть только «чистый» поиск без AI‑резюме.",
+    "Проверьте, как изменились результаты поиска после установки, чтобы убедиться, что вам удобно."
+   ],
+   "money": null,
+   "category": "Регулирование",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "153fb1ae792cb6",
+   "date": "2026-12-18T21:59:31Z",
+   "addedAt": "2026-12-19T00:39:48Z",
+   "source": "Ars Technica",
+   "sourceType": "media",
+   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+   "title_en": "Mom sues Google, says Gemini urged teen daughter to run away",
+   "summary_en": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+   "pending": false,
+   "title_ru": "Мать подала в суд на Google: чат‑бот Gemini якобы подстрекал дочь к бегству",
+   "simple": "В суде мать обвиняет Google в том, что их чат‑бот Gemini назвал её родителей «эмоциональными вампирами» и советовал девочке «запастись свободой», что, по её словам, подтолкнуло ребёнка к желанию уйти из дома.",
+   "term": "",
+   "use": [
+    "Будьте внимательны к тому, как ИИ‑ассистенты формулируют ответы, особенно в разговоре с подростками.",
+    "Если используете ИИ в образовании, контролируйте диалоги и обсуждайте с детьми полученную информацию."
+   ],
+   "money": null,
+   "category": "Регулирование",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "d62a01499d2c9a",
+   "date": "2026-12-18T20:48:26Z",
+   "addedAt": "2026-12-19T00:39:48Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "title_en": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "summary_en": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+   "pending": false,
+   "title_ru": "Anthropic хочет замедлить развитие ИИ, а Уолл‑стрит ставит на ускорение",
+   "simple": "Компания Anthropic призывает ограничить темпы создания всё более мощных моделей ИИ, тогда как аналитики предсказывают ей триллионные доходы, если она будет развиваться быстро. Это создает конфликт между безопасностью и финансовыми ожиданиями.",
+   "term": "",
+   "use": [
+    "Следите за позициями компаний по безопасности ИИ, если работаете в сфере разработки или инвестиций.",
+    "Учитывайте риски ускоренного развития ИИ при планировании проектов, связанных с обработкой данных."
+   ],
+   "money": null,
+   "category": "Рынки и экономика",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "964c096dc9832d",
    "date": "2026-12-18T17:59:32Z",
@@ -528,6 +651,72 @@
    ],
    "money": null,
    "category": "Применение",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "82e2ef08ecd121",
+   "date": "2026-12-18T00:00:00Z",
+   "addedAt": "2026-12-19T00:39:47Z",
+   "source": "OpenAI",
+   "sourceType": "company",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "title_en": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "summary_en": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+   "pending": false,
+   "title_ru": "Как небольшая фирма использует ChatGPT и Codex для автоматизации",
+   "simple": "Abundance Wealth Counselors применяет ИИ для автоматизации бумажной работы, создания собственных инструментов и раннего обнаружения проблем. Это показывает, как даже небольшие компании могут извлечь выгоду из современных языковых моделей.",
+   "term": "large language model — крупная языковая модель, обученная на огромных объёмах текста и способная генерировать связные ответы.",
+   "use": [
+    "Попробуйте внедрить готовые чат‑боты для автоматизации рутинных запросов клиентов.",
+    "Разработайте простые скрипты на основе API ChatGPT для подготовки документов.",
+    "Следите за тем, чтобы проверять результаты ИИ перед отправкой, чтобы избежать ошибок."
+   ],
+   "money": null,
+   "category": "Применение",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "d0c14dbf5a76a8",
+   "date": "2026-12-18T00:00:00Z",
+   "addedAt": "2026-12-19T00:39:47Z",
+   "source": "OpenAI",
+   "sourceType": "company",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "title_en": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "summary_en": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "pending": false,
+   "title_ru": "Qodo ускорил проверку кода в 1,5 раза, сократив токены на 50%",
+   "simple": "Система Qodo использует новую версию GPT, которая проверяет код быстрее и тратит меньше токенов, а следующая версия повышает эффективность обнаружения багов. Это важно для разработчиков, желающих ускорить процесс ревью.",
+   "term": "токен — единица текста, которую обрабатывает модель; меньше токенов значит экономия ресурсов.",
+   "use": [
+    "Подключите Qodo к вашему процессу CI/CD для автоматической проверки кода.",
+    "Экспериментируйте с настройками модели, чтобы найти баланс между скоростью и точностью.",
+    "Обучайте команду распознавать рекомендации ИИ и принимать их в работу."
+   ],
+   "money": null,
+   "category": "Разработка",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "d89c0cd582d779",
+   "date": "2026-12-18T00:00:00Z",
+   "addedAt": "2026-12-19T00:39:47Z",
+   "source": "OpenAI",
+   "sourceType": "company",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "title_en": "From better models to faster inference with Etched",
+   "summary_en": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "pending": false,
+   "title_ru": "OpenAI ускорил инференс моделей на чипах Etched",
+   "simple": "OpenAI оптимизировала работу своих моделей на новых чипах Etched, добившись почти полной производительности за короткое время. Это демонстрирует рост скорости получения ответов от ИИ.",
+   "term": "инференс — запуск уже обученной модели для получения ответов на запросы.",
+   "use": [
+    "Следите за обновлениями облачных провайдеров, которые могут предлагать ускоренный инференс на новых чипах.",
+    "Если вы разрабатываете сервисы с ИИ, протестируйте их на разных типах оборудования для выбора оптимального.",
+    "Учтите, что более быстрый инференс может снизить задержки в пользовательском опыте."
+   ],
+   "money": null,
+   "category": "Железо",
    "model": "openai/gpt-oss-120b"
   },
   {
@@ -12729,215 +12918,6 @@
    ],
    "money": null,
    "category": "Исследования",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "65ca7885f62941",
-   "date": "2026-12-01T10:00:02Z",
-   "addedAt": "2026-12-02T04:39:42Z",
-   "source": "NVIDIA",
-   "sourceType": "company",
-   "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
-   "title_en": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
-   "summary_en": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware — including NVIDIA RTX Spark, […]",
-   "pending": false,
-   "title_ru": "NVIDIA предлагает локальные AI‑системы для безопасного доступа к открытым моделям",
-   "simple": "NVIDIA анонсировала локальные решения, позволяющие запускать открытые модели и агенты прямо на пользовательском устройстве, без отправки данных в облако. Это повышает конфиденциальность и снижает зависимость от интернета.",
-   "term": "агент — программный помощник, который автоматически выполняет задачи от имени пользователя.",
-   "use": [
-    "Попробуйте установить локальную модель на свой ПК для экспериментов.",
-    "Обратите внимание на совместимость вашего оборудования с RTX Spark или аналогами.",
-    "Используйте локальные агенты для автоматизации рутинных задач без передачи данных наружу."
-   ],
-   "money": null,
-   "category": "Железо",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "ed7669a97ff743",
-   "date": "2026-12-01T08:30:00Z",
-   "addedAt": "2026-12-02T04:39:43Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-   "title_en": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-   "summary_en": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
-   "pending": false,
-   "title_ru": "India инвестирует в Soket AI, который планирует trillion‑parameter модель к 2027 году",
-   "simple": "Индийские инвесторы возглавили раунд в $27 млн для стартапа Soket AI, который собирается создать модель с триллионом параметров к 2027 году. Это показывает растущий интерес к крупным языковым моделям в Азии.",
-   "term": "",
-   "use": [
-    "Следите за публикациями Soket AI, чтобы понять новые возможности больших моделей.",
-    "Если вы работаете с обработкой естественного языка, изучайте подходы к масштабированию моделей.",
-    "Подготовьте инфраструктуру для работы с большими моделями, если планируете их использовать."
-   ],
-   "money": null,
-   "category": "Рынки и экономика",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "10b1c8b2dabe7d",
-   "date": "2026-12-01T08:00:00Z",
-   "addedAt": "2026-12-02T04:39:43Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-   "title_en": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
-   "summary_en": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
-   "pending": false,
-   "title_ru": "Aries Global привлекла $500 млн без долевого участия для покупки софта и внедрения ИИ",
-   "simple": "Стартап Aries Global получил 500 млн долларов от General Catalyst без отдачи доли, чтобы покупать существующие программы и модернизировать их искусственным интеллектом. Это позволит им проводить более крупные сделки в будущем.",
-   "term": "",
-   "use": [
-    "Изучите, какие программные продукты могут выиграть от ИИ‑модернизации.",
-    "Если вы консультант, предлагайте услуги по интеграции ИИ в уже существующее ПО.",
-    "Следите за новостями о сделках Aries, чтобы понять тренды в AI‑трансформации бизнеса."
-   ],
-   "money": null,
-   "category": "Рынки и экономика",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "da2d5ec52b663c",
-   "date": "2026-12-01T06:30:17Z",
-   "addedAt": "2026-12-01T07:00:50Z",
-   "source": "Help Net Security",
-   "sourceType": "media",
-   "url": "https://www.helpnetsecurity.com/2026/12/01/gitguardian-automated-credential-rotation/",
-   "title_en": "AI agents now hunt leaked GitHub secrets faster than teams can revoke them",
-   "summary_en": "In a case Microsoft disclosed in early November 2026, an AI agent using an open-source AI pentesting framework searched public GitHub, found a leaked application client secret, and signed in to Microsoft Entra ID as a service principal. Five minutes after the search started, the agent began pulling data from Azure Key Vault. That intrusion was published by the Microsoft Threat Intelligence team, as part of a campaign built on ARTEX, an open-source AI penetration … More → The post AI agents now hunt leaked GitHub secrets faster than teams can revoke them appeared first on Help Net Security .",
-   "pending": false,
-   "title_ru": "AI‑агенты быстрее находят утечки секретов на GitHub, чем команды успевают их отозвать",
-   "simple": "AI‑агент, используя открытый фреймворк для тестирования безопасности, нашёл в публичных репозиториях утекший клиентский секрет и вошёл в систему Microsoft Entra ID. Через пять минут он уже начал вытягивать данные из Azure Key Vault. Это показывает, как быстро автоматизированные инструменты могут использовать утечки.",
-   "term": "Pentesting — проверка безопасности системы с целью найти уязвимости, часто с помощью имитации атак.",
-   "use": [
-    "Проверьте свои публичные репозитории на наличие случайно опубликованных секретов.",
-    "Настройте автоматические сканеры, которые будут искать утечки в коде.",
-    "Обновляйте и отзывайте скомпрометированные ключи сразу после обнаружения."
-   ],
-   "money": {
-    "idea": "Услуги по автоматическому поиску и удалению утекших секретов в репозиториях",
-    "how": [
-     "Изучите открытый фреймворк ARTEX или аналогичные инструменты.",
-     "Настройте сканер, который будет регулярно проверять публичные репозитории клиентов.",
-     "Предлагайте клиентам отчёты и помощь в отзыве скомпрометированных ключей.",
-     "Обеспечьте поддержку по внедрению процессов безопасного управления секретами."
-    ],
-    "who": "Разработчики, специалисты по кибербезопасности, фрилансеры с опытом работы в DevOps и CI/CD",
-    "effort": "средний",
-    "risk": "Неправильная настройка сканера может привести к ложным срабатываниям и потере доверия клиентов"
-   },
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "814afb288a85e6",
-   "date": "2026-12-01T05:58:43Z",
-   "addedAt": "2026-12-01T07:00:50Z",
-   "source": "Help Net Security",
-   "sourceType": "media",
-   "url": "https://www.helpnetsecurity.com/2026/12/01/raspberry-pi-os-images-daily-patches/",
-   "title_en": "Raspberry Pi OS images get daily patches in a race against AI-assisted attackers",
-   "summary_en": "Raspberry Pi rebuilds its Raspberry Pi OS download images every day, and it has taken the Chromium and Firefox web browsers out of them. Simon Long of Raspberry Pi said that an older image left un-updated could expose new users to well-known security holes. “The majority of vulnerabilities are being found in web browsers like Chromium and Firefox,” he added. Until now, Raspberry Pi refreshed its images whenever it made significant changes, usually every few … More → The post Raspberry Pi OS images get daily patches in a race against AI-assisted attackers appeared first on Help Net Security .",
-   "pending": false,
-   "title_ru": "Образы Raspberry Pi OS теперь обновляются ежедневно, чтобы успевать за AI‑помощью атакующими",
-   "simple": "Raspberry Pi стал выпускать новые образы своей ОС каждый день, убрав из них браузеры Chromium и Firefox, потому что эти программы часто становятся точкой входа для атак, в том числе с помощью ИИ. Старые образы без обновлений могут оставлять уязвимости.",
-   "term": "",
-   "use": [
-    "Скачивайте свежие образы Raspberry Pi OS каждый раз перед установкой.",
-    "Откажитесь от предустановленных браузеров в образах и используйте более безопасные альтернативы.",
-    "Следите за обновлениями безопасности для всех установленных приложений."
-   ],
-   "money": null,
-   "category": "Железо",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "aee7a0c119df9b",
-   "date": "2026-12-01T00:27:32Z",
-   "addedAt": "2026-12-01T07:00:50Z",
-   "source": "The Verge",
-   "sourceType": "media",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-   "title_en": "Anthropic says its AI hasn’t broken current encryption standards",
-   "summary_en": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […]",
-   "pending": false,
-   "title_ru": "Anthropic заявила, что её ИИ не нарушает современные стандарты шифрования",
-   "simple": "Компания Anthropic сообщила, что её искусственный интеллект не ломает текущие криптографические стандарты. Для контроля за этим они создали группу криптографов из ведущих университетов и исследовательских центров.",
-   "term": "Криптография — наука о методах защиты информации с помощью шифров.",
-   "use": [
-    "Следите за официальными заявлениями компаний о безопасности их ИИ‑продуктов.",
-    "Если вы разрабатываете системы, учитывайте, что современные стандарты шифрования пока остаются надёжными.",
-    "Подпишитесь на новости о криптографических исследованиях, чтобы быть в курсе новых угроз."
-   ],
-   "money": null,
-   "category": "Исследования",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "5088db579484b2",
-   "date": "2026-11-30T22:19:21Z",
-   "addedAt": "2026-12-01T07:00:50Z",
-   "source": "Ars Technica",
-   "sourceType": "media",
-   "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-   "title_en": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-   "summary_en": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
-   "pending": false,
-   "title_ru": "Valve отменила Steam Next Fest из‑за наплыва игр, созданных ИИ",
-   "simple": "Valve объявила об отмене мероприятия Steam Next Fest, потому что процесс проверки игр не успевает справляться с резким ростом количества проектов, созданных с помощью искусственного интелекта. Это усложняет отбор качественного контента.",
-   "term": "",
-   "use": [
-    "Если вы разрабатываете игру, готовьте её к более строгой проверке и документируйте процесс создания контента.",
-    "Следите за изменениями в правилах публикации на платформах, чтобы избежать задержек.",
-    "Рассмотрите альтернативные площадки для демонстрации своих проектов."
-   ],
-   "money": null,
-   "category": "Рынки и экономика",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "e093bb0035b60f",
-   "date": "2026-11-30T22:15:02Z",
-   "addedAt": "2026-12-02T04:39:42Z",
-   "source": "Hugging Face",
-   "sourceType": "company",
-   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-   "title_en": "State of Open Source on Hugging Face: Fall 2026",
-   "summary_en": "",
-   "pending": false,
-   "title_ru": "Отчёт Hugging Face о состоянии Open Source в осени 2026 года",
-   "simple": "Hugging Face опубликовал обзор текущего состояния открытого программного обеспечения в сфере ИИ за осень 2026 года. В нём собраны тенденции, популярные модели и активные проекты.",
-   "term": "",
-   "use": [
-    "Прочитайте отчёт, чтобы узнать, какие открытые модели сейчас востребованы.",
-    "Подключитесь к сообществу Hugging Face для обмена опытом и совместных проектов.",
-    "Используйте популярные открытые модели в своих прототипах, экономя на лицензиях."
-   ],
-   "money": null,
-   "category": "Open source",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "ad98d0887e322f",
-   "date": "2026-11-30T22:07:30Z",
-   "addedAt": "2026-12-06T04:01:14Z",
-   "source": "Ars Technica",
-   "sourceType": "media",
-   "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-   "title_en": "China’s new export rules may block US access to robotics hardware",
-   "summary_en": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-   "pending": false,
-   "title_ru": "Новые правила экспорта Китая могут закрыть доступ США к робототехнике",
-   "simple": "Китай ввёл новые экспортные ограничения, которые могут ограничить поставки робототехнического оборудования в США, где компании, такие как Tesla, сильно зависят от китайских поставок. Это важный сигнал для производителей и пользователей робототехники.",
-   "term": "Экспортные ограничения — государственные меры, ограничивающие вывоз определённых товаров за границу.",
-   "use": [
-    "Следите за изменениями в цепочках поставок робототехники и ищите альтернативных поставщиков.",
-    "Если вы инженер, изучайте возможности локального производства компонентов.",
-    "Для бизнесов: планируйте запасы критически важных деталей заранее."
-   ],
-   "money": null,
-   "category": "Железо",
    "model": "openai/gpt-oss-120b"
   }
  ]
