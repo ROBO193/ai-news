@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-19T06:27:00Z",
+ "updated": "2026-12-19T13:22:56Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "72f6cb9016f941",
+   "date": "2026-12-19T11:00:00Z",
+   "addedAt": "2026-12-19T13:22:48Z",
+   "source": "Wired",
+   "sourceType": "media",
+   "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+   "title_en": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+   "summary_en": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+   "pending": false,
+   "title_ru": "Во вселенной «Дюна» запрещены мыслящие машины – предупреждение для нас",
+   "simple": "В романах Фрэнка Герберта «Дюна» запрещено использование «мыслящих машин», то есть ИИ. Автор предлагает задуматься, стоит ли нам в реальном мире ограничивать такие технологии.",
+   "term": "Мыслящие машины — термин из «Дюны», обозначающий искусственный интеллект, запрещённый в этом вымышленном мире.",
+   "use": [
+    "Обдумайте, какие задачи в вашей работе могут быть автоматизированы, но требуют контроля.",
+    "Следите за законодательными инициативами, связанными с ограничением ИИ.",
+    "Оцените риски использования автономных систем в вашем бизнесе."
+   ],
+   "money": null,
+   "category": "Регулирование",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "2cdcfbd5f187b6",
    "date": "2026-12-18T23:43:27Z",
@@ -123,6 +145,28 @@
    ],
    "money": null,
    "category": "Рынки и экономика",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "628588c4c4ef88",
+   "date": "2026-12-18T19:59:49Z",
+   "addedAt": "2026-12-19T13:22:48Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "title_en": "Our favorite Installer things of 2026",
+   "summary_en": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
+   "pending": false,
+   "title_ru": "Лучшие новости о ИИ и технологиях 2026 от Installer",
+   "simple": "В выпуске Installer №156 рассказывают о новых разработках в области ИИ‑компьютеров и других технологических новинках. Это полезно тем, кто следит за трендами в сфере искусственного интеллекта.",
+   "term": "AI‑компьютер — специализированный компьютер, оптимизированный для работы с моделями искусственного интеллекта.",
+   "use": [
+    "Подпишитесь на рассылку Installer, чтобы получать свежие обзоры технологий.",
+    "Изучите упомянутые AI‑компьютеры, если планируете запускать модели ИИ в своей компании.",
+    "Протестируйте новые инструменты, упомянутые в выпуске, в небольших проектах."
+   ],
+   "money": null,
+   "category": "Исследования",
    "model": "openai/gpt-oss-120b"
   },
   {
@@ -12874,50 +12918,6 @@
    ],
    "money": null,
    "category": "Применение",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "5bb4e6ec6303a1",
-   "date": "2026-12-01T10:00:04Z",
-   "addedAt": "2026-12-02T04:39:42Z",
-   "source": "NVIDIA",
-   "sourceType": "company",
-   "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
-   "title_en": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-   "summary_en": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared […]",
-   "pending": false,
-   "title_ru": "NVIDIA представила Model Risk Bench для оценки рисков ИИ‑моделей",
-   "simple": "NVIDIA запустила набор инструментов Model Risk Bench, который помогает разработчикам и компаниям проверять модели на потенциальные опасности и искать способы их снижения. Это важно, потому что безопасность ИИ становится всё более критичной.",
-   "term": "модельный риск — вероятность того, что ИИ‑модель даст нежелательный или опасный результат.",
-   "use": [
-    "Оцените используемые модели с помощью новых инструментов от NVIDIA.",
-    "Внедрите рекомендации по снижению рисков в процесс разработки.",
-    "Следите за обновлениями от Open Secure AI Alliance для получения новых методик."
-   ],
-   "money": null,
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "8a04cca33c23ff",
-   "date": "2026-12-01T10:00:02Z",
-   "addedAt": "2026-12-02T04:39:42Z",
-   "source": "NVIDIA",
-   "sourceType": "company",
-   "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
-   "title_en": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
-   "summary_en": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercomputers. Originally designed for inference, the LPX has delivered a breakthrough in decoding for quantum computing, NVIDIA research has […]",
-   "pending": false,
-   "title_ru": "NVIDIA улучшила квантовую коррекцию ошибок с помощью Groq 3 LPX",
-   "simple": "Исследователи NVIDIA показали, что их система Groq 3 LPX ускоряет и повышает точность алгоритмов коррекции ошибок в квантовых компьютерах. Это ускоряет путь к практичным квантовым суперкомпьютерам.",
-   "term": "коррекция ошибок квантовых вычислений — процесс исправления ошибок, возникающих из‑за хрупкости квантовых битов, чтобы вычисления оставались верными.",
-   "use": [
-    "Изучите, как алгоритмы коррекции ошибок работают в вашей области.",
-    "Следите за новыми версиями Groq 3 LPX для возможного применения в проектах.",
-    "Подготовьте инфраструктуру для интеграции квантовых решений, когда они станут доступнее."
-   ],
-   "money": null,
-   "category": "Исследования",
    "model": "openai/gpt-oss-120b"
   }
  ]
