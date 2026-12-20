@@ -1,7 +1,51 @@
 {
- "updated": "2026-12-20T08:22:12Z",
+ "updated": "2026-12-20T15:18:27Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "c42d35410246ba",
+   "date": "2026-12-20T11:59:15Z",
+   "addedAt": "2026-12-20T15:18:18Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "title_en": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "summary_en": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+   "pending": false,
+   "title_ru": "OpenAI заявила о решении задачи Миллениум Приз",
+   "simple": "OpenAI сообщает, что её система нашла решение одной из самых сложных математических задач, которая оставалась открытой десятилетиями. Если результат подтвердят, это покажет, насколько мощными могут быть современные ИИ в научных исследованиях.",
+   "term": "Миллениум Приз — набор из семи задач в математике, за решение каждой из которых предлагается миллион долларов.",
+   "use": [
+    "Следите за официальными подтверждениями решения, чтобы понять, насколько оно применимо к вашей сфере.",
+    "Если вы студент или исследователь, изучайте, как ИИ может помогать в поиске решений сложных задач.",
+    "Обратите внимание на новые инструменты ИИ, которые могут ускорять математические расчёты."
+   ],
+   "money": null,
+   "category": "Исследования",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "77f0aee425cbb5",
+   "date": "2026-12-20T10:30:00Z",
+   "addedAt": "2026-12-20T15:18:18Z",
+   "source": "Wired",
+   "sourceType": "media",
+   "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+   "title_en": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+   "summary_en": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+   "pending": false,
+   "title_ru": "OpenAI Skydive на iPhone: агент быстро отвечает и экономит деньги",
+   "simple": "Автор тестирует нового агента от OpenAI, который умеет играть в игры, отвечать на сообщения в TikTok и даже договариваться о скидках. Агент работает очень быстро, и в примере помог сэкономить 20 долларов.",
+   "term": "Агент — программный помощник, который может выполнять разные задачи по запросу пользователя, используя ИИ.",
+   "use": [
+    "Попробуйте использовать подобного агента для автоматизации рутинных онлайн‑задач, например, ответы на сообщения.",
+    "Настройте его на поиск скидок и акций, чтобы экономить при покупках.",
+    "Оцените, насколько быстро агент справляется с задачами, и решайте, стоит ли интегрировать его в ваш рабочий процесс."
+   ],
+   "money": null,
+   "category": "Агенты",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "bbc5bb7a87e2b8",
    "date": "2026-12-19T21:53:24Z",
@@ -12873,50 +12917,6 @@
    ],
    "money": null,
    "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "9a96ec1d453584",
-   "date": "2026-12-01T12:00:00Z",
-   "addedAt": "2026-12-02T04:39:43Z",
-   "source": "MIT Technology Review",
-   "sourceType": "media",
-   "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-   "title_en": "Raising the stakes for enterprise networks with AI modernization",
-   "summary_en": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As…",
-   "pending": false,
-   "title_ru": "AI усиливает нагрузку на корпоративные сети",
-   "simple": "Внедрение ИИ в компании резко увеличивает трафик: задачи, выполненные ИИ‑агентами, генерируют в 4,5 раза больше сетевого трафика, чем те же задачи людей. Это создаёт новые требования к инфраструктуре.",
-   "term": "AI‑агент — программный модуль, автоматически выполняющий задачи без участия человека.",
-   "use": [
-    "Оцените текущую пропускную способность сети перед масштабированием ИИ‑сервисов.",
-    "Планируйте обновление сетевого оборудования с учётом роста трафика от ИИ.",
-    "Настройте приоритеты трафика, чтобы критические бизнес‑процессы оставались стабильными."
-   ],
-   "money": null,
-   "category": "Применение",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "d195376c865b20",
-   "date": "2026-12-01T11:15:00Z",
-   "addedAt": "2026-12-02T04:39:43Z",
-   "source": "Help Net Security",
-   "sourceType": "media",
-   "url": "https://www.helpnetsecurity.com/2026/12/01/boomi-autopilot/",
-   "title_en": "Boomi Autopilot gives AI agents a live map of enterprise data flows",
-   "summary_en": "Boomi has announced Boomi Autopilot, which uses AI agents to build, test, deploy, monitor, and secure integrations and automations. The agents work with the expanded Boomi Data Control Plane, which governs what data automated actions can use and supports human oversight. Boomi Autopilot automatically discovers vulnerabilities such as stale credentials and forgotten connections before they become incidents, freeing teams to accelerate modernization and AI growth. It also clears project backlogs and optimizes integration estates, while … More → The post Boomi Autopilot gives AI agents a live map of enterprise data flows appeared first on Help Net Security .",
-   "pending": false,
-   "title_ru": "Boomi Autopilot: карта данных для AI‑агентов",
-   "simple": "Boomi представила Autopilot, где AI‑агенты автоматически находят, тестируют и защищают интеграции, выявляя уязвимости вроде устаревших учётных данных. Это ускоряет модернизацию и рост AI в компании.",
-   "term": "Интеграция данных — соединение разных систем и приложений для совместного использования информации.",
-   "use": [
-    "Внедрите Boomi Autopilot для автоматического обнаружения уязвимостей в ваших интеграциях.",
-    "Настройте правила контроля доступа, чтобы AI‑агенты использовали только нужные данные.",
-    "Регулярно проверяйте отчёты Autopilot и устраняйте найденные проблемы."
-   ],
-   "money": null,
-   "category": "Применение",
    "model": "openai/gpt-oss-120b"
   }
  ]
