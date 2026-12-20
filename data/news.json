@@ -1,7 +1,50 @@
 {
- "updated": "2026-12-20T20:09:59Z",
+ "updated": "2026-12-20T23:41:01Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "c0ca01d514d010",
+   "date": "2026-12-20T23:12:25Z",
+   "addedAt": "2026-12-20T23:40:52Z",
+   "source": "Help Net Security",
+   "sourceType": "media",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/",
+   "title_en": "Anthropic releases Rattle, a Rust-like language, for when AI writes most code",
+   "summary_en": "Anthropic has released Rattle, a Rust-like programming language designed so that a program’s correctness can be proved all the way down to the bytes of its compiled x86 executable. The company published the language, its proof assistant and a formal model of x86 processors on GitHub as a research preview, and warns that Rattle “should not be used for deployment or verification of untrusted or malicious code.” That warning points at the limits of the … More → The post Anthropic releases Rattle, a Rust-like language, for when AI writes most code appeared first on Help Net Security .",
+   "pending": false,
+   "title_ru": "Anthropic представила язык Rattle, похожий на Rust, для кода, написанного ИИ",
+   "simple": "Компания Anthropic выпустила новый язык программирования Rattle, который позволяет доказать правильность программы до уровня байтов исполняемого файла. Язык предназначен для кода, генерируемого искусственным интеллектом, но пока не рекомендуется использовать в продакшене.",
+   "term": "proof assistant — инструмент, помогающий формально проверять корректность кода и доказательства о нём",
+   "use": [
+    "Изучите основы Rattle, если интересуетесь безопасным кодом, генерируемым ИИ.",
+    "Посмотрите репозиторий на GitHub, чтобы понять, как работает формальная модель процессоров x86.",
+    "Не применяйте Rattle в продуктивных проектах, пока язык не будет полностью проверен."
+   ],
+   "money": null,
+   "category": "Разработка",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "a7de0e012d46f7",
+   "date": "2026-12-20T21:48:42Z",
+   "addedAt": "2026-12-20T23:40:52Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "title_en": "‘Dune’ director says ‘there’s no AI in the film’",
+   "summary_en": "\"If it replaces human creativity, then there's a problem.\"",
+   "pending": false,
+   "title_ru": "Режиссёр «Дюны» утверждает, что в фильме нет ИИ",
+   "simple": "Режиссёр фильма «Дюна» заявил, что в картине не использовались технологии искусственного интеллекта, подчеркивая важность человеческой креативности. Он считает, что замена творческого процесса ИИ — проблема.",
+   "term": "",
+   "use": [
+    "Обратите внимание на то, как создаются визуальные эффекты без ИИ, если интересуетесь традиционными методами производства.",
+    "Изучайте примеры творческих решений, сделанных без машинного обучения, для развития собственного креативного мышления."
+   ],
+   "money": null,
+   "category": "Исследования",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "a0b59f8d6d20dd",
    "date": "2026-12-20T17:26:34Z",
@@ -12875,50 +12918,6 @@
    ],
    "money": null,
    "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "4a54a59f33d9b7",
-   "date": "2026-12-01T13:43:57Z",
-   "addedAt": "2026-12-02T04:39:43Z",
-   "source": "Help Net Security",
-   "sourceType": "media",
-   "url": "https://www.helpnetsecurity.com/2026/12/01/traefik-distributed-intelligent-inference/",
-   "title_en": "Traefik Labs adds policy-aware failover and audit trails to AI inference grids",
-   "summary_en": "Traefik Labs introduced Distributed Intelligent Inference (DII), a reference architecture that governs the AI grid: the growing fleet of inference sites that agencies and enterprises build wherever they can secure power. DII gives every person and AI agent one endpoint and applies one policy to every request at every site. Traefik Labs developed it with Spectro Cloud, and it uses NVIDIA NeMo Switchyard to recommend the model for each prompt. Power availability decides where AI … More → The post Traefik Labs adds policy-aware failover and audit trails to AI inference grids appeared first on Help Net Security .",
-   "pending": false,
-   "title_ru": "Traefik Labs добавил политику и аудит в AI‑инференс‑сети",
-   "simple": "Traefik Labs представила архитектуру Distributed Intelligent Inference, которая управляет распределёнными узлами ИИ‑моделей, применяя единые политики и записывая действия для аудита. Это упрощает масштабирование ИИ‑сервисов в разных дата‑центрах.",
-   "term": "Инференс — запуск уже обученной модели для получения ответов на запросы.",
-   "use": [
-    "Если вы разворачиваете ИИ‑модели в нескольких локациях, используйте DII для единых правил доступа.",
-    "Настройте аудит запросов, чтобы отслеживать использование моделей и предотвращать злоупотребления.",
-    "Проверьте, где у вас стабильное электропитание, чтобы разместить узлы инференса эффективно."
-   ],
-   "money": null,
-   "category": "Разработка",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "cab1d3f41c1ab0",
-   "date": "2026-12-01T13:36:50Z",
-   "addedAt": "2026-12-02T04:39:43Z",
-   "source": "Help Net Security",
-   "sourceType": "media",
-   "url": "https://www.helpnetsecurity.com/2026/12/01/salesforce-missionforce-foundry/",
-   "title_en": "Salesforce lets agencies train AI models within their own security boundaries",
-   "summary_en": "Salesforce has launched Missionforce Foundry, a new sovereign platform from Missionforce that enables government, national security, and regulated organizations to build mission-ready applications and autonomous agents and to train and customize their own specialized models, including secure open weight models, using their own data and under their own control. Missionforce’s approach to sovereignty means agencies and organizations in regulated industries retain ownership of the operational and learning loop of their models, data, agents, and applications, … More → The post Salesforce lets agencies train AI models within their own security boundaries appeared first on Help Net Security .",
-   "pending": false,
-   "title_ru": "Salesforce запустил Missionforce Foundry для обучения ИИ в закрытых границах",
-   "simple": "Salesforce представила платформу Missionforce Foundry, позволяющую правительствам и регулируемым организациям обучать свои собственные модели ИИ, используя собственные данные и сохраняя полный контроль над ними. Это решает вопросы безопасности и суверенитета данных.",
-   "term": "Суверенный ИИ — ИИ‑система, полностью управляемая и контролируемая владельцем данных, без передачи их сторонним провайдерам.",
-   "use": [
-    "Оцените, какие задачи в вашей организации могут быть автоматизированы ИИ, используя внутренние данные.",
-    "Подготовьте набор данных и настройте обучение модели в Missionforce Foundry, если требуется высокий уровень конфиденциальности.",
-    "Обеспечьте соответствие требованиям регуляторов, проверяя, где хранятся модели и данные."
-   ],
-   "money": null,
-   "category": "Регулирование",
    "model": "openai/gpt-oss-120b"
   }
  ]
