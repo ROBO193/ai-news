@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:17:51Z",
+ "updated": "2026-12-20T01:59:28Z",
  "failedSources": [],
  "items": [
   {
@@ -132,6 +132,27 @@
    ],
    "money": null,
    "category": "Модели",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "e6d959b1ae835d",
+   "date": "2026-12-19T00:45:16Z",
+   "addedAt": "2026-12-20T01:59:19Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "title_en": "Of course AI can’t make GTA VI",
+   "summary_en": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+   "pending": false,
+   "title_ru": "AI пока не способен создать GTA VI",
+   "simple": "В обзоре отмечают, что даже самые продвинутые модели искусственного интеллекта не могут полностью разработать игру Grand Theft Auto VI. Это подчёркивает, насколько важен человеческий творческий вклад в крупные проекты.",
+   "term": "Генеративный ИИ — система, способная создавать новые тексты, изображения или другие данные, имитируя человеческое творчество.",
+   "use": [
+    "Обратите внимание, что при работе над крупными проектами ИИ может помочь только в отдельных задачах, а не заменить команду полностью.",
+    "Экспериментируйте с генеративными моделями для создания вспомогательного контента, но проверяйте результаты вручную."
+   ],
+   "money": null,
+   "category": "Применение",
    "model": "openai/gpt-oss-120b"
   },
   {
@@ -12896,28 +12917,6 @@
    ],
    "money": null,
    "category": "Применение",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "3946ea018d3357",
-   "date": "2026-12-01T11:03:12Z",
-   "addedAt": "2026-12-02T04:39:43Z",
-   "source": "Help Net Security",
-   "sourceType": "media",
-   "url": "https://www.helpnetsecurity.com/2026/12/01/github-ai-code-review-agents/",
-   "title_en": "GitHub Copilot brings multiple AI reviewers to the same code change",
-   "summary_en": "GitHub Copilot now gives the same code change to several AI reviewers, then combines their findings into one review. Each reviewer works independently, so one might catch a bug another misses. The company has updated its Lite and Balanced code review tiers and added a more thorough tier called Max. Separate runs of the same model can spot different bugs, and models from different providers can pick up issues their peers miss. GitHub tested GPT-6.1 … More → The post GitHub Copilot brings multiple AI reviewers to the same code change appeared first on Help Net Security .",
-   "pending": false,
-   "title_ru": "GitHub Copilot теперь использует несколько AI‑рецензентов",
-   "simple": "GitHub Copilot стал отправлять один и тот же код нескольким AI‑моделям, а затем объединять их замечания. Разные модели могут находить разные баги, повышая качество проверки кода.",
-   "term": "AI‑рецензент — модель, автоматически анализирующая код и предлагающая исправления.",
-   "use": [
-    "Подключите режим Max в Copilot для более глубокой проверки кода.",
-    "Сравнивайте результаты разных AI‑моделей, чтобы выявить скрытые ошибки.",
-    "Обучайте команду интерпретировать рекомендации AI и применять их в практике."
-   ],
-   "money": null,
-   "category": "Разработка",
    "model": "openai/gpt-oss-120b"
   }
  ]
