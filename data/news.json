@@ -1,7 +1,70 @@
 {
- "updated": "2026-12-21T23:06:27Z",
+ "updated": "2026-12-22T03:58:23Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "c051e19295ca25",
+   "date": "2026-12-21T23:59:32Z",
+   "addedAt": "2026-12-22T03:58:07Z",
+   "source": "Simon Willison",
+   "sourceType": "expert",
+   "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+   "title_en": "Quoting Artificial Analysis",
+   "summary_en": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). — Artificial Analysis Tags: anthropic , claude , artificial-analysis , llm-pricing , generative-ai , ai , llms",
+   "pending": false,
+   "title_ru": "Claude Opus 5.6 лидирует в рейтинге AI по эффективности",
+   "simple": "Anthropic выпустила модели Claude Opus 5.6 и Claude Sonnet 5.6. Opus 5.6 занял первое место в индексе Artificial Analysis, показывая лучшую производительность при почти половинных затратах.",
+   "term": "LLM — крупная языковая модель, обученная на огромных объёмах текста для генерации ответов.",
+   "use": [
+    "Сравните новые модели с текущими в своих проектах, чтобы понять, экономят ли они ресурсы.",
+    "Если используете Anthropic, проверьте новые тарифы и ограничения перед переходом на Opus 5.6."
+   ],
+   "money": null,
+   "category": "Модели",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "8afd950883a73f",
+   "date": "2026-12-21T23:47:39Z",
+   "addedAt": "2026-12-22T03:58:07Z",
+   "source": "Simon Willison",
+   "sourceType": "expert",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "title_en": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "summary_en": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we’ll block research on LLM pretraining. [...] In particular, models are getting increasingly capable at discovering compute…",
+   "pending": false,
+   "title_ru": "Claude 5.6: новые модели от Anthropic с двойным лимитом использования",
+   "simple": "Anthropic представила Claude Sonnet 5.6 и Claude Opus 5.6, сохранив цены, но улучшив возможности. Пользователи получили двойной лимит запросов и бесплатный сброс в праздничный период.",
+   "term": "лимит запросов — ограничение количества обращений к модели за определённый период.",
+   "use": [
+    "Воспользуйтесь удвоенным лимитом, чтобы протестировать модели в своих задачах без дополнительных расходов.",
+    "Запланируйте работу с моделями на время бесплатного сброса, чтобы получить максимум пользы от подписки."
+   ],
+   "money": null,
+   "category": "Модели",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "73718ec6f83773",
+   "date": "2026-12-21T23:05:26Z",
+   "addedAt": "2026-12-22T03:58:06Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "title_en": "Nvidia scandal propels Congress to crack down on chip exports",
+   "summary_en": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+   "pending": false,
+   "title_ru": "Конгресс США готовит новые ограничения экспорта чипов после скандала Nvidia",
+   "simple": "После скандала с Nvidia в Конгрессе подготовили три законопроекта по контролю экспорта микросхем, включая AI OVERWATCH Act. Законопроекты направлены на усиление безопасности технологий.",
+   "term": "экспортный контроль — правовые меры, ограничивающие продажу технологий за границу из соображений безопасности.",
+   "use": [
+    "Следите за изменениями законодательства, если ваша компания работает с экспортом чипов.",
+    "Оцените, как новые ограничения могут повлиять на поставки оборудования для ваших проектов."
+   ],
+   "money": null,
+   "category": "Регулирование",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "70e02b673f88e7",
    "date": "2026-12-21T21:55:48Z",
@@ -45,6 +108,27 @@
    "model": "openai/gpt-oss-120b"
   },
   {
+   "id": "937f66906ced8e",
+   "date": "2026-12-21T21:44:38Z",
+   "addedAt": "2026-12-22T03:58:06Z",
+   "source": "Ars Technica",
+   "sourceType": "media",
+   "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+   "title_en": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+   "summary_en": "Developers are turning free data export into shareable cards.",
+   "pending": false,
+   "title_ru": "Разработчики обходят платный доступ к Strava, создавая бесплатные карточки данных",
+   "simple": "Программисты используют возможность бесплатного экспорта данных из Strava, чтобы генерировать визуальные карточки вместо платного сервиса \"Year in Sport\".",
+   "term": "API — программный интерфейс, позволяющий приложениям взаимодействовать друг с другом.",
+   "use": [
+    "Попробуйте написать скрипт, который выгружает ваши данные из Strava и формирует собственные отчёты.",
+    "Используйте полученные карточки для личного анализа тренировок или делитесь ими в соцсетях."
+   ],
+   "money": null,
+   "category": "Разработка",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
    "id": "3dba3987313eb9",
    "date": "2026-12-21T21:35:40Z",
    "addedAt": "2026-12-21T23:05:50Z",
@@ -74,6 +158,27 @@
     "risk": "Необходимость соответствия требованиям конфиденциальности данных"
    },
    "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "9dc6c01753d556",
+   "date": "2026-12-21T21:08:03Z",
+   "addedAt": "2026-12-22T03:58:06Z",
+   "source": "Ars Technica",
+   "sourceType": "media",
+   "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+   "title_en": "When AI can outthink us, what still makes humans special?",
+   "summary_en": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+   "pending": false,
+   "title_ru": "Католический философ о том, что делает людей особенными в эпоху ИИ",
+   "simple": "Философ из католической традиции предлагает альтернативный взгляд на мораль, отличающийся от технологических подходов Силиконовой долины, когда ИИ начинает превзойти людей.",
+   "term": "моральный редукционизм — идея, что этика может быть сведена к простым правилам, часто используемая в технологических дискуссиях.",
+   "use": [
+    "Прочитайте статью, чтобы расширить представление о этических вопросах ИИ.",
+    "Обсудите в учебных группах, как разные философские традиции могут влиять на разработку ИИ."
+   ],
+   "money": null,
+   "category": "Исследования",
    "model": "openai/gpt-oss-120b"
   },
   {
@@ -861,6 +966,27 @@
    ],
    "money": null,
    "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "1c9692f3159207",
+   "date": "2026-12-21T00:00:00Z",
+   "addedAt": "2026-12-22T03:58:04Z",
+   "source": "OpenAI",
+   "sourceType": "company",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "title_en": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "summary_en": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "pending": false,
+   "title_ru": "Hebbia ускорила поиск ответов с помощью GPT-6.3 Astra",
+   "simple": "Hebbia использует модель GPT-6.3 Astra, позволяя командам быстрее находить нужные цифры и сосредотачиваться на их интерпретации.",
+   "term": "инференс — процесс получения ответа от обученной модели в реальном времени.",
+   "use": [
+    "Если вы работаете с большими объёмами данных, попробуйте интегрировать GPT-6.3 для ускорения поиска информации.",
+    "Обучите свою команду пользоваться новым инструментом, чтобы сократить время на подготовку аналитики."
+   ],
+   "money": null,
+   "category": "Применение",
    "model": "openai/gpt-oss-120b"
   },
   {
@@ -12804,135 +12930,6 @@
    ],
    "money": null,
    "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "bf6d309d265ab6",
-   "date": "2026-12-02T01:19:00Z",
-   "addedAt": "2026-12-02T04:39:42Z",
-   "source": "NVIDIA",
-   "sourceType": "company",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
-   "title_en": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-   "summary_en": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
-   "pending": false,
-   "title_ru": "NVIDIA: новые модели роботов и чипы для безопасного взаимодействия человека и машины",
-   "simple": "На конференции GTC в Вашингтоне NVIDIA представила открытые модели для гуманоидных роботов и навигации, а также чип, сертифицированный по безопасности. Это шаг к более тесному сотрудничеству людей и машин в реальном мире.",
-   "term": "физический ИИ — искусственный интеллект, который управляет реальными физическими объектами, например роботами, а не только цифровыми данными",
-   "use": [
-    "Изучите открытые модели роботов от NVIDIA, если работаете в робототехнике.",
-    "Следите за новыми чипами с сертификатом безопасности, если планируете интегрировать роботов в производственные процессы.",
-    "Подумайте о тестировании навигационных моделей в своих проектах по автоматизации."
-   ],
-   "money": null,
-   "category": "Железо",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "a7ba952ed867e5",
-   "date": "2026-12-02T01:05:00Z",
-   "addedAt": "2026-12-03T05:13:29Z",
-   "source": "OpenAI",
-   "sourceType": "company",
-   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-   "title_en": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-   "summary_en": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-   "pending": false,
-   "title_ru": "OpenAI и Salesforce расширяют интеграцию ChatGPT с бизнес‑процессами",
-   "simple": "Партнёры добавили новые возможности, позволяющие использовать ChatGPT и плагины для автоматизации продаж, маркетинга и управления доходами. Это упрощает работу с клиентами и аналитикой.",
-   "term": "плагин — дополнение, которое расширяет функции основной программы, в данном случае ChatGPT, позволяя ей взаимодействовать с другими сервисами.",
-   "use": [
-    "Подключите плагин ChatGPT к вашему CRM, чтобы автоматизировать ответы клиентам.",
-    "Настройте сценарии автоматизации маркетинга с помощью новых функций ChatGPT."
-   ],
-   "money": null,
-   "category": "Разработка",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "257bab04e1f6a9",
-   "date": "2026-12-02T00:00:00Z",
-   "addedAt": "2026-12-03T05:13:29Z",
-   "source": "OpenAI",
-   "sourceType": "company",
-   "url": "https://openai.com/business/customer-stories/godaddy",
-   "title_en": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-   "summary_en": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-   "pending": false,
-   "title_ru": "GoDaddy использует OpenAI Daybreak для улучшения безопасности кода",
-   "simple": "Компания применяет модель Daybreak от OpenAI, чтобы ускорить проверку кода, находить уязвимости и интегрировать тестирование в процесс разработки. Это повышает надёжность продуктов.",
-   "term": "Daybreak — модель OpenAI, предназначенная для анализа кода и выявления потенциальных проблем безопасности.",
-   "use": [
-    "Внедрите инструменты анализа кода на основе ИИ в ваш процесс разработки.",
-    "Регулярно запускайте автоматическую проверку кода перед релизом, чтобы снизить риски уязвимостей."
-   ],
-   "money": null,
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "f9f78bf750281d",
-   "date": "2026-12-02T00:00:00Z",
-   "addedAt": "2026-12-03T05:13:29Z",
-   "source": "OpenAI",
-   "sourceType": "company",
-   "url": "https://openai.com/business/customer-stories/momentic",
-   "title_en": "Momentic builds software tests that adapt as products change",
-   "summary_en": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-   "pending": false,
-   "title_ru": "Momentic создает адаптивные тесты с помощью GPT‑6",
-   "simple": "С помощью новых моделей GPT‑6.2 Sol и GPT‑6 Luna компания Momentic разработала агенты, которые автоматически тестируют функции, ищут баги и диагностируют сбои, освобождая инженеров от рутинных задач.",
-   "term": "агент — программный компонент, который автономно выполняет задачи, в данном случае тестирование и диагностику.",
-   "use": [
-    "Попробуйте использовать ИИ‑агентов для автоматизации регрессионного тестирования в ваших проектах.",
-    "Обучите команду работать с генеративными моделями для создания тестовых сценариев."
-   ],
-   "money": null,
-   "category": "Разработка",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "472e764eb88a46",
-   "date": "2026-12-02T00:00:00Z",
-   "addedAt": "2026-12-03T05:13:29Z",
-   "source": "OpenAI",
-   "sourceType": "company",
-   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-   "title_en": "Bringing dots to more people in ChatGPT",
-   "summary_en": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-   "pending": false,
-   "title_ru": "Доступны Dots в ChatGPT Plus по всему миру",
-   "simple": "OpenAI запустила функцию Dots для всех подписчиков ChatGPT Plus. Это проактивный помощник, который может выполнять ежедневные задачи и работать с вашими приложениями.",
-   "term": "",
-   "use": [
-    "Попробуйте включить Dots в настройках ChatGPT Plus, чтобы автоматизировать рутинные задачи.",
-    "Используйте Dots для интеграции с часто используемыми приложениями, например, календарём или почтой.",
-    "Настройте Dots под свои нужды, задав типы задач, которые он будет выполнять автоматически."
-   ],
-   "money": null,
-   "category": "Агенты",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "d477ee79a8a9d9",
-   "date": "2026-12-02T00:00:00Z",
-   "addedAt": "2026-12-03T05:13:33Z",
-   "source": "Hugging Face",
-   "sourceType": "company",
-   "url": "https://huggingface.co/blog/voice-code-bench",
-   "title_en": "Voice Code Bench joins the Open ASR Leaderboard",
-   "summary_en": "",
-   "pending": false,
-   "title_ru": "Voice Code Bench попал в рейтинг Open ASR Leaderboard",
-   "simple": "Платформа Voice Code Bench теперь участвует в открытом рейтинге систем автоматического распознавания речи (ASR). Это показывает её конкурентоспособность в области распознавания голоса.",
-   "term": "ASR — автоматическое распознавание речи, технология, преобразующая звук в текст.",
-   "use": [
-    "Посмотрите результаты рейтинга, чтобы понять, насколько точно ваш голосовой ввод преобразуется в текст.",
-    "Если вы разрабатываете голосовые интерфейсы, протестируйте Voice Code Bench для оценки качества распознавания.",
-    "Учтите поддержку нужных языков и акцентов при выборе инструмента ASR."
-   ],
-   "money": null,
-   "category": "Open source",
    "model": "openai/gpt-oss-120b"
   }
  ]
