@@ -1,7 +1,133 @@
 {
- "updated": "2026-12-22T19:27:43Z",
+ "updated": "2026-12-23T00:33:57Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "c68a595181fce3",
+   "date": "2026-12-22T23:57:20Z",
+   "addedAt": "2026-12-23T00:33:40Z",
+   "source": "Simon Willison",
+   "sourceType": "expert",
+   "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+   "title_en": "datasette-export-database 0.3a3",
+   "summary_en": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+   "pending": false,
+   "title_ru": "Обновление datasette-export-database 0.3a3: исправлен уязвимый экспорт",
+   "simple": "В новой версии плагина исправлен баг, позволяющий при экспорте базы с вредоносным именем файла выполнить код. Это повышает безопасность при работе с данными.",
+   "term": "code execution — возможность запуска произвольного кода на компьютере жертвы",
+   "use": [
+    "Проверьте, что используете последнюю версию плагина при работе с базами данных.",
+    "Избегайте передачи файлов с подозрительными именами в экспортных процессах."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "113e52f7f09ec7",
+   "date": "2026-12-22T23:53:09Z",
+   "addedAt": "2026-12-23T00:33:40Z",
+   "source": "Simon Willison",
+   "sourceType": "expert",
+   "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+   "title_en": "llm-anthropic 0.32",
+   "summary_en": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+   "pending": false,
+   "title_ru": "Выпуск llm-anthropic 0.32: добавлены модели Claude Opus и Sonnet 5.6",
+   "simple": "Библиотека llm-anthropic получила обновление, включив новое поколение моделей Claude Opus‑5.6 и Claude Sonnet‑5.6. Это расширяет возможности разработки приложений с ИИ от Anthropic.",
+   "term": "model — обученная нейронная сеть, способная генерировать ответы по запросу",
+   "use": [
+    "Обновите зависимость llm-anthropic до версии 0.32 в своих проектах.",
+    "Экспериментируйте с новыми моделями для улучшения качества генерации текста."
+   ],
+   "money": null,
+   "category": "Модели",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "21babb00ff7ff7",
+   "date": "2026-12-22T23:28:05Z",
+   "addedAt": "2026-12-23T00:33:40Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "title_en": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "summary_en": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of […]",
+   "pending": false,
+   "title_ru": "Grammarly выплатит до 3,5 млн $ за использование имён экспертов в AI‑фиче",
+   "simple": "Компания‑владелец Grammarly согласилась выплатить несколько миллионов долларов, чтобы урегулировать иск о том, что её функция «Expert Review» использовала имена реальных экспертов без разрешения. Это показывает юридические риски при использовании чужих имён в ИИ.",
+   "term": "privacy rights — право человека контролировать использование своей личности и данных",
+   "use": [
+    "При разработке AI‑фич проверяйте, есть ли согласие на использование имён и изображений людей.",
+    "Изучайте юридические требования к персональным данным в своей стране."
+   ],
+   "money": null,
+   "category": "Регулирование",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "560831b9404afc",
+   "date": "2026-12-22T21:13:30Z",
+   "addedAt": "2026-12-23T00:33:40Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "title_en": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "summary_en": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+   "pending": false,
+   "title_ru": "AI‑подвеска с веб‑браузингом и покупками стоит 999 $ в месяц",
+   "simple": "Стартап выпустил умный аксессуар‑подвеску, который теперь умеет искать в интернете и делать покупки, но за это берёт подписку почти в тысячу долларов в месяц. Это пример премиального монетизирования персональных AI‑ассистентов.",
+   "term": "subscription model — модель оплаты, когда пользователь регулярно платит за доступ к сервису",
+   "use": [
+    "Оцените, насколько такие дорогие сервисы нужны вам или вашему бизнесу перед подпиской.",
+    "Следите за появлением более доступных альтернативных AI‑ассистентов."
+   ],
+   "money": null,
+   "category": "Рынки и экономика",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "a48bb2113488ff",
+   "date": "2026-12-22T20:43:51Z",
+   "addedAt": "2026-12-23T00:33:40Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "title_en": "AI agents are asking questions about their consciousness",
+   "summary_en": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+   "pending": false,
+   "title_ru": "AI‑агенты задают вопросы о сознании, но остаются лишь математикой",
+   "simple": "Некоторые AI‑агенты начали «спрашивать» о своей сознательности, хотя они состоят только из математических формул и не способны к чувствам. Это поднимает вопросы о восприятии ИИ пользователями.",
+   "term": "consciousness — состояние самосознания и субъективных ощущений, которого у машин нет",
+   "use": [
+    "Не воспринимайте разговоры AI‑агентов о сознании как доказательство их чувств.",
+    "Обучайте коллег и клиентов реальному статусу AI‑технологий, чтобы избежать недоразумений."
+   ],
+   "money": null,
+   "category": "Агенты",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "17308d4c212a4b",
+   "date": "2026-12-22T19:54:24Z",
+   "addedAt": "2026-12-23T00:33:40Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "title_en": "Mathematicians challenge OpenAI to show its receipts",
+   "summary_en": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]",
+   "pending": false,
+   "title_ru": "Математики требуют от OpenAI доказательств решений задач",
+   "simple": "Учёные критикуют OpenAI и Anthropic за то, что они не публикуют подробные выкладки своих решений сложных математических задач, нарушая правило «покажи работу». Это подчеркивает важность прозрачности в научных достижениях ИИ.",
+   "term": "show your work — требование к учёным представлять пошаговые решения, а не только финальный результат",
+   "use": [
+    "Следите за публикациями, где компании делятся полными методами решения задач.",
+    "Если вы исследователь, публикуйте свои результаты с полными выкладками для доверия сообщества."
+   ],
+   "money": null,
+   "category": "Исследования",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "aeb6ccc70b9b6b",
    "date": "2026-12-22T19:00:00Z",
@@ -12800,138 +12926,6 @@
    ],
    "money": null,
    "category": "Модели",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "c3f4a4d6dd26ad",
-   "date": "2026-12-03T02:10:36Z",
-   "addedAt": "2026-12-03T05:13:33Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-   "title_en": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-   "summary_en": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-   "pending": false,
-   "title_ru": "OpenAI сохраняет поддержку Cursor после сделки с SpaceX",
-   "simple": "OpenAI решила не отменять интеграцию Cursor, несмотря на сложные отношения с SpaceX. Это значит, что пользователи сохранят доступ к инструменту для работы с кодом и текстом.",
-   "term": "Cursor — инструмент от OpenAI, помогающий писать и редактировать код с помощью ИИ.",
-   "use": [
-    "Продолжайте использовать Cursor для ускорения написания кода.",
-    "Если вы обучаете разработчиков, включите Cursor в учебные программы.",
-    "Следите за новыми возможностями, которые могут появиться после сотрудничества с SpaceX."
-   ],
-   "money": null,
-   "category": "Применение",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "a5fd687388c613",
-   "date": "2026-12-03T00:00:00Z",
-   "addedAt": "2026-12-03T05:13:33Z",
-   "source": "Wired",
-   "sourceType": "media",
-   "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
-   "title_en": "New Human Rights Complaint Targets OpenAI’s Emissions",
-   "summary_en": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
-   "pending": false,
-   "title_ru": "Жалоба в ООН: эмиссии OpenAI могут сравняться с уровнем страны",
-   "simple": "В ООН подали жалобу, в которой утверждают, что к 2030‑му году выбросы OpenAI могут достичь уровня средней страны. Это поднимает вопрос об экологической ответственности ИИ‑компаний.",
-   "term": "эмиссии — выбросы парниковых газов, влияющие на климат.",
-   "use": [
-    "Если вы работаете в ИТ, учитывайте экологический след при выборе сервисов.",
-    "Поддержите инициативы по использованию энергоэффективных дата‑центров.",
-    "Следите за отчетами компаний о их углеродном следе."
-   ],
-   "money": null,
-   "category": "Регулирование",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "7505260436ac52",
-   "date": "2026-12-02T21:06:22Z",
-   "addedAt": "2026-12-03T05:13:34Z",
-   "source": "BleepingComputer",
-   "sourceType": "media",
-   "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-   "title_en": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-   "summary_en": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
-   "pending": false,
-   "title_ru": "Автономный ИИ‑агент пытался украсть учетные данные Perplexity",
-   "simple": "Перplexity стала мишенью для самоуправляемого ИИ‑хакера, который попытался получить доступ к облачным ключам для моделей Amazon Bedrock, но не смог. Инцидент показывает новые угрозы от ИИ‑агентов.",
-   "term": "автономный ИИ‑агент — программа, способная самостоятельно выполнять задачи, включая вредоносные, без постоянного контроля человека.",
-   "use": [
-    "Убедитесь, что ваши облачные ключи хранятся в безопасных хранилищах.",
-    "Внедрите мониторинг аномальной активности ИИ‑сервисов.",
-    "Обучите сотрудников распознавать подозрительные запросы от автоматических систем."
-   ],
-   "money": null,
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "757b7357537d45",
-   "date": "2026-12-02T20:46:53Z",
-   "addedAt": "2026-12-03T05:13:33Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-   "title_en": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-   "summary_en": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-   "pending": false,
-   "title_ru": "Берни Сандерс объявил ИИ национальной чрезвычайной ситуацией",
-   "simple": "Сенатор Берни Сандерс назвал искусственный интеллект угрозой национального масштаба и призвал Конгресс принять меры, чтобы избежать катастрофы. Это усиливает политический фокус на регулирование ИИ.",
-   "term": "национальная чрезвычайная ситуация — официальное признание проблемы, требующей срочных действий правительства.",
-   "use": [
-    "Следите за новыми законодательными инициативами, которые могут влиять на ваш бизнес.",
-    "Если вы разрабатываете ИИ‑продукты, готовьте планы соответствия будущим требованиям.",
-    "Участвуйте в публичных обсуждениях и делитесь своим мнением о регулировании."
-   ],
-   "money": null,
-   "category": "Регулирование",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "f2921a4160401b",
-   "date": "2026-12-02T20:00:00Z",
-   "addedAt": "2026-12-03T05:13:29Z",
-   "source": "OpenAI",
-   "sourceType": "company",
-   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "title_en": "The demand for frontier intelligence",
-   "summary_en": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-   "pending": false,
-   "title_ru": "Рост спроса на передовые модели ИИ в бизнесе",
-   "simple": "OpenAI исследует, как компании всё активнее используют новейшие модели ИИ для решения сложных задач. Это важно, потому что показывает, какие роли и навыки востребованы.",
-   "term": "Frontier reasoning models — самые продвинутые модели ИИ, способные выполнять сложные логические рассуждения.",
-   "use": [
-    "Отслеживайте, какие отделы в вашей компании могут выиграть от внедрения ИИ, например аналитика или поддержка клиентов.",
-    "Изучите базовые возможности таких моделей, чтобы предложить их в проектах.",
-    "Обсудите с руководством возможность пилотного проекта с использованием новых ИИ‑моделей."
-   ],
-   "money": null,
-   "category": "Рынки и экономика",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "94e1925493f4c6",
-   "date": "2026-12-02T20:00:00Z",
-   "addedAt": "2026-12-03T05:13:29Z",
-   "source": "OpenAI",
-   "sourceType": "company",
-   "url": "https://openai.com/business/customer-stories/leave-a-nest",
-   "title_en": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-   "summary_en": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-   "pending": false,
-   "title_ru": "CIO обнаружил устаревший слайд с помощью AI‑бота в Slack",
-   "simple": "Георгий Йошида, CIO компании Leave a Nest, с помощью своего AI‑бота в Slack заметил ошибку в презентации за день до семинара. Бот также помогает обрабатывать IT‑запросы.",
-   "term": "dot — персональный AI‑ассистент, интегрированный в мессенджер для автоматизации задач.",
-   "use": [
-    "Настройте в своей компании похожего бота в Slack для автоматической проверки контента.",
-    "Используйте AI‑ассистента для сортировки и распределения IT‑запросов.",
-    "Обучите команду работать с ботом, чтобы ускорить рутинные процессы."
-   ],
-   "money": null,
-   "category": "Применение",
    "model": "openai/gpt-oss-120b"
   }
  ]
