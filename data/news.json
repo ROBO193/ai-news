@@ -1,7 +1,69 @@
 {
- "updated": "2026-12-24T02:44:30Z",
+ "updated": "2026-12-24T10:39:42Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "28332c26199ef9",
+   "date": "2026-12-24T10:00:00Z",
+   "addedAt": "2026-12-24T10:39:25Z",
+   "source": "MIT Technology Review",
+   "sourceType": "media",
+   "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+   "title_en": "AI is giving people an extreme case of future shock",
+   "summary_en": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+   "pending": false,
+   "title_ru": "AI помогает организовать крупную конференцию, пока профессор отдыхает на пляже",
+   "simple": "Профессор истории провел день на пляже, а ИИ Claude от Anthropic подготовил более 1600‑человековую конференцию по искусственному интеллекту. Это показывает, как автоматизация может брать на себя масштабные организационные задачи.",
+   "term": "Claude — ИИ‑ассистент от компании Anthropic, способный выполнять сложные задачи планирования и организации.",
+   "use": [],
+   "money": null,
+   "category": "Применение",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "e4429cae45306d",
+   "date": "2026-12-24T06:00:09Z",
+   "addedAt": "2026-12-24T10:39:25Z",
+   "source": "Help Net Security",
+   "sourceType": "media",
+   "url": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
+   "title_en": "Cybercriminals find new ways to weaponize AI in Android malware",
+   "summary_en": "Cybercriminals are integrating AI into Android malware, extending its use beyond code generation to malware distribution and control of infected devices, according to Zscaler’s ThreatLabz 2026 Mobile Report. Nearly 22 million Android malware transactions were blocked through the company’s cloud infrastructure between September 2025 and August 2026. From fixed instructions to AI-driven actions PromptSpy, an Android malware family previously documented by ESET researchers, uses generative AI to determine how to interact with an infected device. … More → The post Cybercriminals find new ways to weaponize AI in Android malware appeared first on Help Net Security .",
+   "pending": false,
+   "title_ru": "Киберпреступники используют ИИ в Android‑мальваре",
+   "simple": "В Android‑мальваре начали применять генеративный ИИ, который сам решает, как взаимодействовать с заражённым устройством. Это делает вредоносные программы более гибкими и труднее обнаруживаемыми.",
+   "term": "генеративный ИИ — тип искусственного интеллекта, создающий новые данные, например, коды или тексты, на основе обученных моделей.",
+   "use": [
+    "Следите за обновлениями антивирусных программ, которые включают защиту от ИИ‑мальваре.",
+    "Ограничьте установку приложений только из проверенных источников.",
+    "Регулярно проверяйте разрешения приложений и удаляйте подозрительные."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "efe381eb72338b",
+   "date": "2026-12-24T05:30:29Z",
+   "addedAt": "2026-12-24T10:39:25Z",
+   "source": "Help Net Security",
+   "sourceType": "media",
+   "url": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
+   "title_en": "Healthcare has the worst record on identity recovery testing",
+   "summary_en": "Non-human identities are the most difficult part of identity infrastructure to monitor or secure for 65% of organizations, up from 51% a year ago, according to Quest’s The State of ITDR 2027 report. Service accounts complicate identity management Service accounts, application identities, API keys and AI agents fall under the category of non-human identities. These accounts and credentials allow applications and automated processes to access services, exchange information and perform tasks across corporate networks. Around … More → The post Healthcare has the worst record on identity recovery testing appeared first on Help Net Security .",
+   "pending": false,
+   "title_ru": "Здравоохранение отстаёт в защите не‑человеческих идентификаторов",
+   "simple": "Отчёт показывает, что в сфере здравоохранения самые большие проблемы с управлением сервис‑аккаунтов, API‑ключей и ИИ‑агентов, которые трудно мониторить. Это повышает риск утечек и атак.",
+   "term": "не‑человеческие идентификаторы — учетные записи и ключи, используемые программами и сервисами вместо людей.",
+   "use": [
+    "Проведите аудит всех сервис‑аккаунтов и удалите неиспользуемые.",
+    "Внедрите многофакторную аутентификацию для автоматических учетных записей.",
+    "Настройте мониторинг аномальной активности для API‑ключей."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "61a9eafa0d2785",
    "date": "2026-12-23T23:55:15Z",
@@ -86,6 +148,28 @@
    ],
    "money": null,
    "category": "Разработка",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "f5c85fb931b065",
+   "date": "2026-12-23T18:12:10Z",
+   "addedAt": "2026-12-24T10:39:25Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "title_en": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "summary_en": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+   "pending": false,
+   "title_ru": "Palo Alto Networks покупает Terra Security для борьбы с AI‑угрозами",
+   "simple": "Palo Alto Networks объявила о покупке Terra Security, чтобы быстрее находить уязвимости, которые могут использовать ИИ‑злоумышленники. Это поможет компаниям укрепить защиту до того, как атаки начнутся.",
+   "term": "AI‑угрозы — кибератаки, использующие искусственный интеллект для автоматизации и повышения эффективности.",
+   "use": [
+    "Оцените, какие ИИ‑угрозы могут затронуть ваш бизнес, и обновите политику безопасности.",
+    "Внедрите решения, способные автоматически патчить уязвимости.",
+    "Обучите сотрудников распознавать признаки ИИ‑поддерживаемых атак."
+   ],
+   "money": null,
+   "category": "Безопасность",
    "model": "openai/gpt-oss-120b"
   },
   {
@@ -12830,90 +12914,6 @@
    ],
    "money": null,
    "category": "Железо",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "cc1f9018dde7f1",
-   "date": "2026-12-03T18:00:00Z",
-   "addedAt": "2026-12-04T06:05:40Z",
-   "source": "Google AI",
-   "sourceType": "company",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-   "title_en": "Introducing mid-conversation instructions in the Gemini API",
-   "summary_en": "Mid-conversation instruction and tool changes preview",
-   "pending": false,
-   "title_ru": "Google добавил возможность менять инструкции в середине диалога API Gemini",
-   "simple": "Google объявил, что в их API Gemini теперь можно менять инструкции и инструменты во время разговора. Это упрощает адаптацию модели к новым запросам без перезапуска.",
-   "term": "mid-conversation instructions — возможность менять параметры и задачи модели в процессе общения, а не только в начале.",
-   "use": [
-    "Попробуйте интегрировать Gemini в свои чат‑боты и менять цели диалога по ходу общения.",
-    "Следите за обновлениями документации, чтобы использовать новые возможности без ошибок."
-   ],
-   "money": null,
-   "category": "Разработка",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "016489a39aedcc",
-   "date": "2026-12-03T17:50:09Z",
-   "addedAt": "2026-12-04T06:05:43Z",
-   "source": "The Verge",
-   "sourceType": "media",
-   "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-   "title_en": "My AI shopping agent failed me on Black Friday",
-   "summary_en": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves […]",
-   "pending": false,
-   "title_ru": "AI‑агент для покупок не справился с Черной пятницей",
-   "simple": "Боты, обещающие самостоятельно искать товары и оформлять покупки, не смогли выполнить задачу в период распродаж. Пользователи столкнулись с ошибками и задержками.",
-   "term": "consumer‑facing bots — программы, которые взаимодействуют напрямую с клиентом, например, через чат, и могут выполнять действия от его имени.",
-   "use": [
-    "Оцените надежность подобных сервисов перед важными покупками и проверяйте подтверждения заказов вручную.",
-    "Если нужен автоматический помощник, выбирайте решения с хорошими отзывами и поддержкой."
-   ],
-   "money": null,
-   "category": "Применение",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "1c806ea541cdf0",
-   "date": "2026-12-03T17:36:34Z",
-   "addedAt": "2026-12-04T06:05:43Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-   "title_en": "‘The board did not ask me to leave,’ Jensen Huang says",
-   "summary_en": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-   "pending": false,
-   "title_ru": "Генеральный директор Nvidia Дженсен Хуанг объяснил причины своего ухода",
-   "simple": "Jensen Huang заявил, что ушёл из Nvidia из‑за нарушения корпоративного кодекса из‑за личных отношений с сотрудником. Это подтверждает важность этических правил в технологических компаниях.",
-   "term": "code of conduct — набор правил поведения, обязательных для сотрудников компании.",
-   "use": [
-    "Учитывайте корпоративные нормы при работе в любой компании, особенно в сфере ИИ.",
-    "Если вы руководите командой, регулярно напоминайте о правилах поведения."
-   ],
-   "money": null,
-   "category": "Регулирование",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "09a2823483dfb1",
-   "date": "2026-12-03T17:30:05Z",
-   "addedAt": "2026-12-04T06:05:43Z",
-   "source": "The Verge",
-   "sourceType": "media",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-   "title_en": "LinkedIn still has a ton of AI posts",
-   "summary_en": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop posts, comments, and responses on […]",
-   "pending": false,
-   "title_ru": "На LinkedIn растёт количество постов, написанных ИИ",
-   "simple": "Сервис GPTZero обнаружил, что доля полностью сгенерированных ИИ постов на LinkedIn выросла с 30 % до 42 % за несколько месяцев, несмотря на политику платформы по ограничению их видимости.",
-   "term": "AI content detection — технология, определяющая, написан ли текст искусственным интеллектом.",
-   "use": [
-    "Будьте осторожны с использованием ИИ для публичных постов, чтобы не попасть под ограничения платформы.",
-    "Если вы проверяете контент, используйте инструменты детекции, чтобы оценить степень автоматизации текста."
-   ],
-   "money": null,
-   "category": "Безопасность",
    "model": "openai/gpt-oss-120b"
   }
  ]
