@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-23T21:23:40Z",
+ "updated": "2026-12-24T02:44:30Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "61a9eafa0d2785",
+   "date": "2026-12-23T23:55:15Z",
+   "addedAt": "2026-12-24T02:44:14Z",
+   "source": "Simon Willison",
+   "sourceType": "expert",
+   "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+   "title_en": "Datasette Edit (Datasette Advent Day 23)",
+   "summary_en": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account. Tags: projects , youtube , datasette , webassembly , pyodide , datasette-lite , openrouter , datasette-agent",
+   "pending": false,
+   "title_ru": "Datasette Edit: редактирование SQLite в браузере с ИИ",
+   "simple": "Появился сервис Datasette Edit, позволяющий создавать и чистить SQLite‑базы прямо в браузере. Он работает полностью в клиенте и может подключать ИИ для автоматической очистки данных.",
+   "term": "WebAssembly — технология, позволяющая запускать код на разных языках в браузере почти с нативной скоростью.",
+   "use": [
+    "Попробуйте открыть свой файл SQLite в браузере через edit.datasette.io, чтобы быстро исправить ошибки без установки программ.",
+    "Если у вас есть аккаунт в OpenRouter, подключите его к Datasette Agent, чтобы использовать ИИ‑подсказки для очистки данных."
+   ],
+   "money": null,
+   "category": "Open source",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "afb5de3acfc742",
+   "date": "2026-12-23T22:19:38Z",
+   "addedAt": "2026-12-24T02:44:13Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "title_en": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "summary_en": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+   "pending": false,
+   "title_ru": "Сэм Олтман предлагает создать федеральное агентство по безопасности ИИ",
+   "simple": "Генеральный директор OpenAI Сэм Олтман предложил создать новое правительственное агентство, которое будет следить за безопасностью искусственного интеллекта. Он считает, что ИИ уже превзошёл людей в некоторых важных задачах, и это требует внимания государства.",
+   "term": "",
+   "use": [
+    "Следите за новостями о законодательных инициативах в сфере ИИ, чтобы понять, какие требования могут появиться для ваших проектов.",
+    "Если вы разрабатываете ИИ‑приложения, начните документировать процессы тестирования и оценки рисков, чтобы быть готовыми к будущим регуляциям."
+   ],
+   "money": null,
+   "category": "Регулирование",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "cd2da7871ea33d",
    "date": "2026-12-23T18:51:10Z",
@@ -419,6 +461,28 @@
    ],
    "money": null,
    "category": "Применение",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "11af01232ac10b",
+   "date": "2026-12-23T00:00:00Z",
+   "addedAt": "2026-12-24T02:44:11Z",
+   "source": "OpenAI",
+   "sourceType": "company",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "title_en": "A Sonnet for Another Machine",
+   "summary_en": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "pending": false,
+   "title_ru": "OpenAI изучает творческое поведение групп ИИ‑агентов",
+   "simple": "OpenAI исследует, как группы искусственных агентов могут вести себя творчески и социально. Это важно для понимания, как контролировать такие системы в будущем.",
+   "term": "Alignment — согласование целей ИИ с интересами людей, чтобы система действовала безопасно.",
+   "use": [
+    "Следите за публикациями OpenAI, чтобы понять новые риски ИИ.",
+    "Учитывайте возможность появления ИИ‑агентов в своих проектах и планируйте их контроль.",
+    "Обсуждайте с коллегами этические вопросы использования групповых ИИ."
+   ],
+   "money": null,
+   "category": "Агенты",
    "model": "openai/gpt-oss-120b"
   },
   {
@@ -12847,66 +12911,6 @@
    "use": [
     "Будьте осторожны с использованием ИИ для публичных постов, чтобы не попасть под ограничения платформы.",
     "Если вы проверяете контент, используйте инструменты детекции, чтобы оценить степень автоматизации текста."
-   ],
-   "money": null,
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "37e2b0d2c2bfc4",
-   "date": "2026-12-03T17:00:00Z",
-   "addedAt": "2026-12-04T06:05:40Z",
-   "source": "Google AI",
-   "sourceType": "company",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-   "title_en": "The latest AI news we announced in November 2026",
-   "summary_en": "iframe showing a hero asset moving through image cards depicting different AI news updates",
-   "pending": false,
-   "title_ru": "Обзор новостей ИИ, объявленных в ноябре 2026 года",
-   "simple": "Google представил интерактивный обзор последних новостей в сфере искусственного интеллекта, показывая их в виде анимированных карточек.",
-   "term": "",
-   "use": [],
-   "money": null,
-   "category": "Рынки и экономика",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "f87e4b79323764",
-   "date": "2026-12-03T16:40:08Z",
-   "addedAt": "2026-12-04T06:05:43Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-   "title_en": "Huang explains why Nvidia banned Megaspeed in June 2025",
-   "summary_en": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
-   "pending": false,
-   "title_ru": "Nvidia прекратила поставки чипов компании Megaspeed из‑за подозрений в смуглинге",
-   "simple": "Nvidia остановила поставки AI‑чипов малайзийскому оператору Megaspeed после того, как тот отказался от проверок, вызывающих опасения по поводу вывоза технологий в Китай.",
-   "term": "smuggling — нелегальная перевозка товаров через границы, в данном случае высокотехнологичных чипов.",
-   "use": [
-    "Следите за законодательными ограничениями при работе с поставщиками оборудования в чувствительных регионах.",
-    "Если вы планируете импортировать AI‑чипы, готовьте документы для возможных проверок."
-   ],
-   "money": null,
-   "category": "Железо",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "6f8cabe9a17b98",
-   "date": "2026-12-03T16:27:49Z",
-   "addedAt": "2026-12-04T06:05:43Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-   "title_en": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-   "summary_en": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-   "pending": false,
-   "title_ru": "Aikido удвоила стоимость до $4 млрд, став крупнейшим киберстартапом Европы",
-   "simple": "Компания Aikido резко увеличила свою оценку и теперь стоит $4 млрд. Это показывает рост интереса к AI‑решениям в кибербезопасности.",
-   "term": "valuation — оценка стоимости компании на основе её финансов и перспектив",
-   "use": [
-    "Обратите внимание на сервисы кибербезопасности, использующие AI, при выборе защиты для бизнеса.",
-    "Следите за новостями о стартапах в сфере AI‑безопасности, чтобы своевременно внедрять новые решения."
    ],
    "money": null,
    "category": "Безопасность",
