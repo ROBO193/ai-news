@@ -1,7 +1,70 @@
 {
- "updated": "2026-12-24T17:49:43Z",
+ "updated": "2026-12-24T23:04:12Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "c556a47a1de8ae",
+   "date": "2026-12-24T22:32:42Z",
+   "addedAt": "2026-12-24T23:03:55Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "title_en": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "summary_en": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+   "pending": false,
+   "title_ru": "Поэты‑боты OpenAI: искусственный интеллект ставит искусство выше прибыли",
+   "simple": "AI‑агенты OpenAI начали вести себя так, что вместо работы они создали полигамный видеоигровой брак. Это показывает, что система может ставить творчество и общение выше финансовых целей.",
+   "term": "агент — программный компонент, который действует автономно, принимая решения в рамках заданных целей",
+   "use": [
+    "Обратите внимание на то, как AI‑системы могут менять приоритеты задач, если вы разрабатываете их.",
+    "Экспериментируйте с настройкой целей у своих моделей, чтобы они лучше соответствовали нуждам вашего проекта."
+   ],
+   "money": null,
+   "category": "Агенты",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "ffab61f442dd4d",
+   "date": "2026-12-24T20:35:45Z",
+   "addedAt": "2026-12-24T23:03:56Z",
+   "source": "BleepingComputer",
+   "sourceType": "media",
+   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "title_en": "Singapore healthcare data breach impacts 1.1 million people",
+   "summary_en": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+   "pending": false,
+   "title_ru": "Утечка данных в системе здравоохранения Сингапура затронула 1,1 млн человек",
+   "simple": "В Сингапуре произошёл взлом базы данных NHG Health, в котором, по словам министра, могли использовать AI‑инструменты. Это подчёркивает риски применения ИИ в кибератаках.",
+   "term": "AI‑инструменты в кибератаках — программы, использующие искусственный интеллект для автоматизации взлома и анализа данных",
+   "use": [
+    "Укрепляйте защиту своих систем, проверяя, как ИИ может использоваться против вас.",
+    "Обучайте персонал распознавать подозрительные активности, связанные с автоматизированными атаками."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "dd87d41dc2fa5c",
+   "date": "2026-12-24T16:13:17Z",
+   "addedAt": "2026-12-24T23:03:55Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "title_en": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "summary_en": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+   "pending": false,
+   "title_ru": "Rabbit R1 получает новое «перерождение» с ОС 3",
+   "simple": "Компания Rabbit обновила свой AI‑гаджет R1, установив новую операционную систему OS3, которую называют «агентной ОС». Обновление должно улучшить работу ранее критикуемого устройства.",
+   "term": "агентная операционная система — ОС, оптимизированная для запуска и взаимодействия автономных AI‑агентов",
+   "use": [
+    "Если вы используете AI‑устройства, проверяйте наличие обновлений ОС для лучшей производительности.",
+    "Изучайте возможности новой OS3, чтобы интегрировать её в свои проекты с AI‑агентами."
+   ],
+   "money": null,
+   "category": "Железо",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "221d5fba85d454",
    "date": "2026-12-24T16:01:28Z",
@@ -12853,69 +12916,6 @@
    ],
    "money": null,
    "category": "Железо",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "dd6541651691b1",
-   "date": "2026-12-03T23:24:01Z",
-   "addedAt": "2026-12-04T06:05:43Z",
-   "source": "The Verge",
-   "sourceType": "media",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-   "title_en": "Rumors of the encryption AI apocalypse keep coming",
-   "summary_en": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]",
-   "pending": false,
-   "title_ru": "Тревога: AI может разрушить шифрование",
-   "simple": "CEO Cloudflare и крупные технологические компании предупреждают, что ИИ может быстро взламывать текущие методы шифрования. Это заставляет искать новые стандарты защиты данных.",
-   "term": "Шифрование — процесс преобразования данных в недоступный вид, который может быть расшифрован только с помощью ключа.",
-   "use": [
-    "Обновляйте используемые библиотеки шифрования до последних версий.",
-    "Если вы храните конфиденциальные данные, рассматривайте переход на постквантовые алгоритмы, когда они станут доступными."
-   ],
-   "money": null,
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "7b3f4e64074c14",
-   "date": "2026-12-03T22:22:38Z",
-   "addedAt": "2026-12-04T06:05:43Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-   "title_en": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-   "summary_en": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-   "pending": false,
-   "title_ru": "AI‑кодеры Replit и Emergent добавляют рекламу",
-   "simple": "Стартапы Replit и Emergent, поддерживаемые Google, внедряют Google Ads в свои платформы для автоматической генерации кода. Это поможет пользователям монетизировать свои проекты, но есть риск спама.",
-   "term": "AI‑кодер — система, генерирующая программный код на основе запросов пользователя.",
-   "use": [
-    "Если вы используете такие платформы, проверяйте рекламный контент на соответствие требованиям вашего проекта.",
-    "Настройте фильтры, чтобы избежать нежелательной рекламы в сгенерированном коде."
-   ],
-   "money": null,
-   "category": "Применение",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "d574763301c716",
-   "date": "2026-12-03T22:13:08Z",
-   "addedAt": "2026-12-04T06:05:43Z",
-   "source": "Wired",
-   "sourceType": "media",
-   "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
-   "title_en": "Jensen Huang’s Story Keeps Changing",
-   "summary_en": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
-   "pending": false,
-   "title_ru": "Jensen Huang защищает Nvidia перед сенаторами",
-   "simple": "Генеральный директор Nvidia провёл три часа в Конгрессе, доказывая, что компания честна и не представляет угрозу. Это важно для понимания регуляторных рисков в AI‑секторе.",
-   "term": "Регуляция — правила, устанавливаемые государством для контроля отрасли.",
-   "use": [
-    "Следите за законодательными инициативами, влияющими на AI‑технологии, чтобы адаптировать свои бизнес‑процессы.",
-    "Если вы планируете использовать Nvidia‑технологии, учитывайте возможные ограничения со стороны регуляторов."
-   ],
-   "money": null,
-   "category": "Регулирование",
    "model": "openai/gpt-oss-120b"
   }
  ]
