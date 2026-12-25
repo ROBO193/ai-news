@@ -1,7 +1,51 @@
 {
- "updated": "2026-12-25T10:47:43Z",
+ "updated": "2026-12-25T17:50:55Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "d383c390fcb423",
+   "date": "2026-12-25T15:45:33Z",
+   "addedAt": "2026-12-25T17:50:39Z",
+   "source": "Simon Willison",
+   "sourceType": "expert",
+   "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+   "title_en": "Pelican brass band Christmas carols",
+   "summary_en": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+   "pending": false,
+   "title_ru": "Анимация с новогодним оркестром пеликанов от Claude",
+   "simple": "Claude создал анимированную сцену, где пеликан играет рождественские песни для тюленей. Это пример того, как ИИ может генерировать визуальный контент для развлечений.",
+   "term": "Claude — модель искусственного интеллекта, генерирующая текст и изображения по запросу",
+   "use": [
+    "Посмотрите готовую анимацию, чтобы оценить возможности ИИ в творчестве.",
+    "Попробуйте задать своей ИИ‑модели похожее задание, меняя тему или персонажей.",
+    "Используйте такие генерации в соцсетях или презентациях для привлечения внимания."
+   ],
+   "money": null,
+   "category": "Применение",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "c8c84f9757f21c",
+   "date": "2026-12-25T11:31:54Z",
+   "addedAt": "2026-12-25T17:50:39Z",
+   "source": "Simon Willison",
+   "sourceType": "expert",
+   "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+   "title_en": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "summary_en": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette",
+   "pending": false,
+   "title_ru": "Как создать и выпустить плагин для Datasette с помощью Claude Code",
+   "simple": "Автор показал процесс разработки плагина для Datasette, используя шаблон cookiecutter, GitHub Actions и помощь Claude Code. Плагин превращает массивы чисел в мини‑графики.",
+   "term": "Claude Code — инструмент ИИ, помогающий писать код по описанию задачи",
+   "use": [
+    "Скачайте шаблон cookiecutter и попробуйте создать свой плагин для Datasette.",
+    "Настройте GitHub Actions для автоматической сборки и публикации плагина.",
+    "Используйте готовый плагин в своих проектах для визуализации данных."
+   ],
+   "money": null,
+   "category": "Разработка",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "c556a47a1de8ae",
    "date": "2026-12-24T22:32:42Z",
@@ -12873,49 +12917,6 @@
    ],
    "money": null,
    "category": "Модели",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "6c7d117aaa8ba0",
-   "date": "2026-12-04T00:00:00Z",
-   "addedAt": "2026-12-05T04:28:05Z",
-   "source": "OpenAI",
-   "sourceType": "company",
-   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-   "title_en": "Sierra completes 3 months of work in 2 days with Codex",
-   "summary_en": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-   "pending": false,
-   "title_ru": "Sierra ускорила работу с Codex за 2 дня вместо 3 месяцев",
-   "simple": "Компания Sierra использовала Codex от OpenAI, чтобы за два дня создать внутреннюю AI‑платформу, помогающую сотрудникам искать ответы, готовиться к встречам и писать код. Это демонстрирует, как генеративный ИИ может ускорять бизнес‑процессы.",
-   "term": "Codex — модель от OpenAI, умеющая генерировать программный код и выполнять задачи, похожие на работу разработчика.",
-   "use": [
-    "Попробуйте внедрить готовый API Codex в свои внутренние инструменты для автоматизации рутинных задач.",
-    "Обучите сотрудников пользоваться AI‑помощником для быстрого поиска информации и подготовки к встречам.",
-    "Используйте Codex для ускорения написания и тестирования кода в небольших проектах."
-   ],
-   "money": null,
-   "category": "Разработка",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "a9a9d5e638d839",
-   "date": "2026-12-03T23:34:16Z",
-   "addedAt": "2026-12-04T06:05:43Z",
-   "source": "The Verge",
-   "sourceType": "media",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-   "title_en": "Silicon Valley, is this your king?",
-   "summary_en": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
-   "pending": false,
-   "title_ru": "Jensen Huang: ключевая фигура AI-индустрии?",
-   "simple": "Jensen Huang из Nvidia защищал компанию перед сенаторами, утверждая, что без него AI‑индустрия не выживет. Это важно, потому что показывает, насколько сильно зависят технологии от отдельных лидеров.",
-   "term": "GPU — графический процессор, используемый для ускорения вычислений в искусственном интеллекте.",
-   "use": [
-    "Следите за новостями о поставках GPU, чтобы планировать свои проекты с учётом возможных задержек.",
-    "Если вы разрабатываете AI‑приложения, учитывайте, что цены на оборудование могут изменяться из‑за политических факторов."
-   ],
-   "money": null,
-   "category": "Железо",
    "model": "openai/gpt-oss-120b"
   }
  ]
