@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-26T10:16:53Z",
- "failedSources": [],
+ "updated": "2026-12-26T16:30:49Z",
+ "failedSources": [
+  "Help Net Security"
+ ],
  "items": [
+  {
+   "id": "c2ac9fa1e6e709",
+   "date": "2026-12-26T10:30:00Z",
+   "addedAt": "2026-12-26T16:30:41Z",
+   "source": "Wired",
+   "sourceType": "media",
+   "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+   "title_en": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+   "summary_en": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+   "pending": false,
+   "title_ru": "Google Gemini открывает бесплатные навыки AI Gems для всех",
+   "simple": "Google запустила набор готовых функций — AI Gems, которые работают в Gemini и теперь доступны бесплатно. Это упрощает взаимодействие с ИИ даже без платного плана.",
+   "term": "AI Gems — готовые модули, которые добавляют в чат‑боты новые возможности без необходимости программировать их самостоятельно.",
+   "use": [
+    "Попробуйте подключить один из бесплатных AI Gems к своему аккаунту Gemini, чтобы расширить функции чат‑бота.",
+    "Исследуйте, какие задачи можно автоматизировать с помощью этих навыков, например, планирование или поиск информации.",
+    "Если вы создаёте контент, используйте AI Gems для генерации идей или быстрых черновиков."
+   ],
+   "money": null,
+   "category": "Агенты",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "cca13ec8318141",
    "date": "2026-12-26T10:00:00Z",
@@ -534,6 +558,28 @@
    "model": "openai/gpt-oss-120b"
   },
   {
+   "id": "c400439ee7c423",
+   "date": "2026-12-23T17:00:00Z",
+   "addedAt": "2026-12-26T16:30:40Z",
+   "source": "MIT Technology Review",
+   "sourceType": "media",
+   "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+   "title_en": "See the data behind our investigation of deaths at the border",
+   "summary_en": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…",
+   "pending": true
+  },
+  {
+   "id": "394918179be144",
+   "date": "2026-12-23T17:00:00Z",
+   "addedAt": "2026-12-26T16:30:40Z",
+   "source": "MIT Technology Review",
+   "sourceType": "media",
+   "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+   "title_en": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+   "summary_en": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
+   "pending": true
+  },
+  {
    "id": "c5dd11cfe3088a",
    "date": "2026-12-23T16:43:29Z",
    "addedAt": "2026-12-23T21:23:22Z",
@@ -842,6 +888,17 @@
    "money": null,
    "category": "Безопасность",
    "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "bcee4e2ddf561d",
+   "date": "2026-12-23T07:00:00Z",
+   "addedAt": "2026-12-26T16:30:41Z",
+   "source": "Wired",
+   "sourceType": "media",
+   "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+   "title_en": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+   "summary_en": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
+   "pending": true
   },
   {
    "id": "27a15028cc56d0",
@@ -1160,6 +1217,17 @@
    "money": null,
    "category": "Рынки и экономика",
    "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "e910a601dff810",
+   "date": "2026-12-22T17:20:26Z",
+   "addedAt": "2026-12-26T16:30:40Z",
+   "source": "Ars Technica",
+   "sourceType": "media",
+   "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+   "title_en": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+   "summary_en": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+   "pending": true
   },
   {
    "id": "8100670d07e30f",
@@ -12796,123 +12864,6 @@
    ],
    "money": null,
    "category": "Исследования",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "4e086d369e4038",
-   "date": "2026-12-04T10:24:12Z",
-   "addedAt": "2026-12-04T15:01:53Z",
-   "source": "Help Net Security",
-   "sourceType": "media",
-   "url": "https://www.helpnetsecurity.com/2026/12/04/method-140-million-funding/",
-   "title_en": "Method Security raises $140 million to deploy AI cyber defense in restricted environments",
-   "summary_en": "Method has announced a $140 million Series B financing led by Thrive Capital and Elad Gil, with participation from existing investors Andreessen Horowitz and General Catalyst, and Pax Ventures, as well as new investors 137 Ventures, Glynn Capital, Positive Sum, and Cognition Ventures. The funding will expand Method’s engineering and deployment teams, bringing its platform to more organizations responsible for America’s economic and national security. AI agents are fundamentally changing the balance of cyber power, … More → The post Method Security raises $140 million to deploy AI cyber defense in restricted environments appeared first on Help Net Security .",
-   "pending": false,
-   "title_ru": "Method Security привлекла $140 млн для AI‑защиты киберсети",
-   "simple": "Компания Method Security собрала крупный раунд инвестиций, чтобы развивать платформу AI‑защиты киберпространства, особенно в ограниченных средах. Это поможет организациям, отвечающим за национальную безопасность, использовать ИИ против киберугроз.",
-   "term": "AI‑cyber defense — система, использующая искусственный интеллект для обнаружения и нейтрализации кибератак",
-   "use": [
-    "Оцените, насколько ваш бизнес нуждается в автоматизированной киберзащите и рассмотрите внедрение подобных решений.",
-    "Следите за новыми продуктами Method Security, если работаете в сфере ИТ‑безопасности.",
-    "Подготовьте персонал к работе с AI‑инструментами для реагирования на инциденты."
-   ],
-   "money": null,
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "2e80ec5e578236",
-   "date": "2026-12-04T09:35:54Z",
-   "addedAt": "2026-12-04T15:01:53Z",
-   "source": "Help Net Security",
-   "sourceType": "media",
-   "url": "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/",
-   "title_en": "DoorDash breached by attackers using AI, user data accessed",
-   "summary_en": "Attackers using automated AI tools broke into DoorDash systems and accessed users’ information, the company disclosed. DoorDash is the largest food delivery service in the United States, with an app that connects customers with local restaurants and stores and uses independent couriers, which it calls Dashers, to bring them their orders. The company also owns Wolt and Deliveroo and operates in more than 40 countries. “In November, we discovered that unauthorized actors used AI tools … More → The post DoorDash breached by attackers using AI, user data accessed appeared first on Help Net Security .",
-   "pending": false,
-   "title_ru": "Хакеры использовали AI для взлома DoorDash",
-   "simple": "Злоумышленники применили автоматизированные AI‑инструменты, чтобы проникнуть в системы DoorDash и получить доступ к пользовательским данным. Это показывает, как ИИ может облегчать кибератаки.",
-   "term": "Automated AI tools — программы, использующие искусственный интеллект для автоматизации задач, в том числе взлома систем",
-   "use": [
-    "Убедитесь, что ваши пароли и ключи защищены многофакторной аутентификацией.",
-    "Проведите аудит безопасности, учитывая возможность использования AI‑инструментов злоумышленниками.",
-    "Обучите сотрудников распознавать подозрительные активности, связанные с автоматизированными сканерами."
-   ],
-   "money": null,
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "ee11d870be5761",
-   "date": "2026-12-04T09:17:04Z",
-   "addedAt": "2026-12-04T15:01:53Z",
-   "source": "Help Net Security",
-   "sourceType": "media",
-   "url": "https://www.helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection/",
-   "title_en": "Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust",
-   "summary_en": "Anthropic tested four methods that use LLMs to find logic bugs in software. Agentic code review found the most bugs when the model received only the source code. In a separate round of testing, researchers found previously undisclosed bugs in Caliptra, macOS, the Linux eBPF verifier and the Rust compiler. Logic bugs occur when software violates a rule it is expected to follow. These rules, known as invariants, are often implicit in the code and … More → The post Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust appeared first on Help Net Security .",
-   "pending": false,
-   "title_ru": "AI‑тесты Anthropic нашли новые баги в macOS, Linux и Rust",
-   "simple": "Anthropic использовала большие языковые модели для поиска логических ошибок в программном обеспечении и обнаружила неизвестные баги в популярных системах, включая macOS и Linux.",
-   "term": "Logic bug — ошибка, когда программа нарушает внутренние правила или предположения, часто скрытая и трудно обнаружимая",
-   "use": [
-    "Если вы разработчик, применяйте LLM‑ассистентов для автоматической проверки кода на логические ошибки.",
-    "Следите за обновлениями безопасности ваших систем, особенно после публикации новых багов.",
-    "Внедрите процесс ревью кода с поддержкой ИИ, чтобы ускорить поиск скрытых проблем."
-   ],
-   "money": null,
-   "category": "Разработка",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "d344f882119e59",
-   "date": "2026-12-04T08:26:16Z",
-   "addedAt": "2026-12-04T15:01:52Z",
-   "source": "The Verge",
-   "sourceType": "media",
-   "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-   "title_en": "Reframing reality",
-   "summary_en": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
-   "pending": false,
-   "title_ru": "AI‑созданные видео с реальными людьми и фальшивыми ракурсами",
-   "simple": "Новые инструменты позволяют взять реальную съёмку и добавить к ней искусственно сгенерированные кадры с другими углами. Это делает видеоконтент более убедительным, но и сложнее отличить правду от подделки.",
-   "term": "Генеративные модели — системы ИИ, которые создают новые данные (изображения, видео, текст) на основе обучающих примеров.",
-   "use": [],
-   "money": null,
-   "category": "Применение",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "ab14d9714c7179",
-   "date": "2026-12-04T06:00:15Z",
-   "addedAt": "2026-12-04T06:05:43Z",
-   "source": "Help Net Security",
-   "sourceType": "media",
-   "url": "https://www.helpnetsecurity.com/2026/12/04/product-showcase-avo-phone-security/",
-   "title_en": "Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam",
-   "summary_en": "AVO Security, developed by Aifinity Solutions, combines a mobile security checkup with web filtering, link and QR code checks, AI-assisted scam analysis, and email breach monitoring. I tested the iPhone app, starting with the first-run checkup and then trying Web Shield, the AI Scam Checker, the Link Checker, and the Email Breach Check. AVO is available for iPhone, iPad , and Android phones and tablets. The Apple mobile app requires iOS or iPadOS 17 or … More → The post Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam appeared first on Help Net Security .",
-   "pending": false,
-   "title_ru": "AVO Phone Security проверяет настройки iPhone и ищет признаки мошенничества",
-   "simple": "Приложение AVO Security сканирует ваш телефон, проверяя настройки, ссылки, QR‑коды и электронную почту на наличие угроз. Оно использует искусственный интеллект для анализа потенциальных мошеннических действий, что полезно для защиты личных данных.",
-   "term": "AI Scam Checker — инструмент, использующий искусственный интеллект для распознавания признаков мошенничества в сообщениях и ссылках.",
-   "use": [
-    "Установите приложение AVO Security на ваш смартфон и запустите первое сканирование.",
-    "Регулярно проверяйте ссылки и QR‑коды через встроенный Link Checker перед открытием.",
-    "Подключите Email Breach Check, чтобы получать уведомления о возможных утечках ваших почтовых данных."
-   ],
-   "money": {
-    "idea": "Предложить услуги проверки мобильных устройств на безопасность для небольших компаний и частных клиентов",
-    "how": [
-     "Изучите функционал AVO Phone Security и пройдите базовый курс по мобильной кибербезопасности.",
-     "Создайте простую рекламную страницу с описанием услуги сканирования iPhone и Android.",
-     "Предлагайте клиентам одноразовую проверку настроек и ссылок за фиксированную плату.",
-     "Ведите отчёт о найденных уязвимостях и рекомендациях по их устранению."
-    ],
-    "who": "Техподдержка, специалисты по кибербезопасности начального уровня",
-    "effort": "низкий",
-    "risk": "Ограничение: требуется согласие клиентов на установку приложения и доступ к их устройствам"
-   },
-   "category": "Безопасность",
    "model": "openai/gpt-oss-120b"
   }
  ]
