@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-26T03:07:36Z",
+ "updated": "2026-12-26T10:16:53Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "cca13ec8318141",
+   "date": "2026-12-26T10:00:00Z",
+   "addedAt": "2026-12-26T10:16:45Z",
+   "source": "Wired",
+   "sourceType": "media",
+   "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+   "title_en": "You’ll Need to Update Your Phone More Often Now",
+   "summary_en": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+   "pending": false,
+   "title_ru": "Обновления телефонов станут частыми из‑за ИИ",
+   "simple": "AI‑инструменты помогают быстрее находить уязвимости в программном обеспечении, поэтому Apple, Google и другие компании будут выпускать обновления чаще. Это может раздражать пользователей, но повышает безопасность.",
+   "term": "AI‑инструменты — программы, использующие искусственный интеллект для автоматического поиска ошибок в коде.",
+   "use": [
+    "Следите за появлением новых обновлений и устанавливайте их сразу, чтобы защитить устройство.",
+    "Настройте автоматическое обновление в настройках телефона, чтобы не пропустить важные патчи."
+   ],
+   "money": null,
+   "category": "Разработка",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "12f54352f7717f",
+   "date": "2026-12-26T05:10:47Z",
+   "addedAt": "2026-12-26T10:16:45Z",
+   "source": "Simon Willison",
+   "sourceType": "expert",
+   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "title_en": "Quoting Sholto Douglas, Anthropic",
+   "summary_en": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. — Sholto Douglas, Anthropic , in response to Fang Wu's complaint that Opus 5.6 had \"silently removed full protein sequences from our mutation SFT data\" Tags: ai-ethics , anthropic , claude , generative-ai , ai , llms",
+   "pending": false,
+   "title_ru": "Модель Anthropic 5.6 слишком осторожна, её нужно «чистить»",
+   "simple": "Самая умная модель Anthropic 5.6 часто переусердствует с соблюдением правил, из‑за чего замедляется работа. Чтобы получить от неё максимум, нужно регулярно удалять лишние ограничения, которые она сама создала.",
+   "term": "guardrails — встроенные ограничения модели, предотвращающие нежелательные ответы.",
+   "use": [
+    "Периодически проверяйте и удаляйте избыточные правила, которые вы задали модели.",
+    "Тестируйте модель после очистки, чтобы убедиться, что она работает быстрее и гибче."
+   ],
+   "money": null,
+   "category": "Модели",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "c1091c55604d60",
    "date": "2026-12-26T02:00:37Z",
@@ -12870,50 +12912,6 @@
     "effort": "низкий",
     "risk": "Ограничение: требуется согласие клиентов на установку приложения и доступ к их устройствам"
    },
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "5623203eba91d6",
-   "date": "2026-12-04T05:30:57Z",
-   "addedAt": "2026-12-04T06:05:43Z",
-   "source": "Help Net Security",
-   "sourceType": "media",
-   "url": "https://www.helpnetsecurity.com/2026/12/04/sans-ot-security-ai-threats-report/",
-   "title_en": "AI has ended the assumption that an obscure OT device is a safe one",
-   "summary_en": "Devices reachable from the internet became the fastest-growing way into industrial networks this year, named as an initial attack vector by 44% compared with 33% in 2025, according to the SANS Institute’s 2026 survey on AI threats to OT and IC security. The survey also found that 39% had seen automated scanning and exploitation of internet-exposed OT devices. Plant operators have long treated obscure assets as low-risk because nobody was likely to stumble across them, … More → The post AI has ended the assumption that an obscure OT device is a safe one appeared first on Help Net Security .",
-   "pending": false,
-   "title_ru": "AI разрушил представление о безопасности малоизвестных OT‑устройств",
-   "simple": "Исследование SANS Institute показало, что благодаря ИИ злоумышленники всё чаще сканируют и эксплуатируют малоизвестные промышленные устройства, доступные из интернета. Это меняет прежнее мнение, что такие устройства безопасны из‑за своей «скрытности».",
-   "term": "OT (Operational Technology) — технологические системы, управляющие промышленным оборудованием и процессами.",
-   "use": [
-    "Проверьте, какие устройства в вашей инфраструктуре открыты для доступа из интернета.",
-    "Внедрите автоматические сканеры уязвимостей, способные обнаруживать новые эксплойты, использующие ИИ.",
-    "Обновляйте прошивки и патчи всех OT‑устройств регулярно."
-   ],
-   "money": null,
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "c7c62d4ce62d09",
-   "date": "2026-12-04T01:08:48Z",
-   "addedAt": "2026-12-04T06:05:43Z",
-   "source": "BleepingComputer",
-   "sourceType": "media",
-   "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-   "title_en": "DoorDash discloses data breach caused by AI-powered cyberattack",
-   "summary_en": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
-   "pending": false,
-   "title_ru": "DoorDash раскрыла утечку данных после кибератаки с использованием ИИ",
-   "simple": "Компания DoorDash сообщила о взломе, при котором злоумышленники применили автоматизированные инструменты на базе искусственного интеллекта для доступа к системе и кражи пользовательской информации. Это подчёркивает рост угроз, использующих ИИ.",
-   "term": "AI‑powered cyberattack — кибератака, в которой автоматизированные инструменты с ИИ ищут уязвимости и эксплуатируют их быстрее людей.",
-   "use": [
-    "Следите за новостями о подобных инцидентах, чтобы понимать новые методы атак.",
-    "Убедитесь, что ваши пароли и двухфакторная аутентификация защищены, так как ИИ может быстро подбирать слабые комбинации.",
-    "Если вы пользователь DoorDash, проверьте свою учётную запись на подозрительные действия и измените пароль."
-   ],
-   "money": null,
    "category": "Безопасность",
    "model": "openai/gpt-oss-120b"
   }
