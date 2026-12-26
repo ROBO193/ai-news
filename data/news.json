@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-25T23:02:52Z",
+ "updated": "2026-12-26T03:07:36Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "c1091c55604d60",
+   "date": "2026-12-26T02:00:37Z",
+   "addedAt": "2026-12-26T03:07:18Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "title_en": "Jensen Huang and the dark side of the founder myth",
+   "summary_en": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+   "pending": false,
+   "title_ru": "Джессен Хуанг вернулся к руководству Nvidia: почему это спорно",
+   "simple": "Совет директоров Nvidia вновь назначил Джессена Хуанга CEO, несмотря на критику. Хуанг сам захотел вернуться, заявив о сожалении об уходе. Это важно, потому что решение может влиять на развитие AI‑технологий компании.",
+   "term": "",
+   "use": [],
+   "money": null,
+   "category": "Железо",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "a8120882957d17",
+   "date": "2026-12-25T23:25:29Z",
+   "addedAt": "2026-12-26T03:07:18Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "title_en": "2026 was the year AI pace-quitting became a thing",
+   "summary_en": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+   "pending": false,
+   "title_ru": "Исследователи AI «покидают темп» из‑за опасений за безопасность",
+   "simple": "Учёные в области искусственного интеллекта начали «pace‑quitting» — уходить из проектов, когда считают, что развитие опережает безопасность. Это усиливает давление на регулирование и может изменить конкуренцию в сфере суперинтеллекта.",
+   "term": "pace‑quitting — уход из работы над проектом из‑за опасений, что его развитие слишком быстро и небезопасно",
+   "use": [
+    "Следите за новостями о новых регулятивных инициативах в сфере AI.",
+    "Оцените, насколько ваши текущие AI‑проекты соответствуют требованиям безопасности.",
+    "При необходимости адаптируйте планы разработки, учитывая возможные ограничения регуляторов."
+   ],
+   "money": null,
+   "category": "Регулирование",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "d383c390fcb423",
    "date": "2026-12-25T15:45:33Z",
@@ -427,6 +467,28 @@
    ],
    "money": null,
    "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "1ba3804944262f",
+   "date": "2026-12-23T17:22:03Z",
+   "addedAt": "2026-12-26T03:07:18Z",
+   "source": "Ars Technica",
+   "sourceType": "media",
+   "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+   "title_en": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+   "summary_en": "Feared China crackdown on rare earths could slow chip production globally.",
+   "pending": false,
+   "title_ru": "Ожидается рост дефицита микрочипов в 2027 году из‑за торговой войны",
+   "simple": "Эксперты предупреждают, что ограничения на редкоземельные материалы могут ещё сильнее замедлить производство микрочипов. Это важно для компаний, использующих AI‑оборудование, так как может привести к росту цен и задержкам поставок.",
+   "term": "",
+   "use": [
+    "Планируйте запасы критически важных компонентов заранее.",
+    "Ищите альтернативные поставщики редкоземельных материалов.",
+    "Разрабатывайте продукты, менее зависимые от дефицитных чипов."
+   ],
+   "money": null,
+   "category": "Железо",
    "model": "openai/gpt-oss-120b"
   },
   {
@@ -12853,70 +12915,6 @@
    ],
    "money": null,
    "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "8b6fa013cae634",
-   "date": "2026-12-04T00:35:52Z",
-   "addedAt": "2026-12-04T22:35:55Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-   "title_en": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-   "summary_en": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-   "pending": false,
-   "title_ru": "Сенаторы ставят под вопрос достоверность Дженсена Хуана",
-   "simple": "Во время слушаний в Сенате депутаты задавали Жэнсену Хуану вопросы о поставках чипов в Китай, его связях с Трампом и личных отношениях, ставя под сомнение его репутацию. Это важно, потому что Nvidia играет ключевую роль в развитии ИИ‑технологий.",
-   "term": "Чипы для ИИ — специализированные процессоры, ускоряющие вычисления нейронных сетей.",
-   "use": [
-    "Следите за новостями о регуляции ИИ‑технологий, они могут влиять на рынок оборудования.",
-    "Если вы работаете с ИИ‑моделями, учитывайте возможные ограничения на поставки чипов."
-   ],
-   "money": null,
-   "category": "Регулирование",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "65c68bfa98c850",
-   "date": "2026-12-04T00:14:12Z",
-   "addedAt": "2026-12-06T04:01:14Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-   "title_en": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-   "summary_en": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-   "pending": false,
-   "title_ru": "Воррен требует расследования лжи Хуана перед Конгрессом",
-   "simple": "Демократ Сена Уоррен заявила, что Дженсен Хуанг ввёл в заблуждение Конгресс и предложила передать дело в Министерство юстиции. Это может привести к юридическим последствиям для Nvidia.",
-   "term": "",
-   "use": [
-    "Отслеживайте развитие судебных разбирательств, которые могут влиять на рынок технологий.",
-    "Если вы консультант, готовьте рекомендации по управлению репутационными рисками для технологических компаний."
-   ],
-   "money": null,
-   "category": "Регулирование",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "dbb2285f26a416",
-   "date": "2026-12-04T00:00:00Z",
-   "addedAt": "2026-12-04T06:05:43Z",
-   "source": "Hugging Face",
-   "sourceType": "company",
-   "url": "https://huggingface.co/blog/qwen4",
-   "title_en": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-   "summary_en": "",
-   "pending": false,
-   "title_ru": "Qwen 4: новый мощный ИИ‑модель, работающая на устройстве",
-   "simple": "Компания Hugging Face представила Qwen 4 — модель искусственного интеллекта, способную выполнять сложные задачи непосредственно на пользовательском устройстве без обращения к облаку. Это повышает скорость и конфиденциальность обработки данных.",
-   "term": "On‑device inference — запуск модели ИИ непосредственно на устройстве пользователя, без передачи данных в облако.",
-   "use": [
-    "Скачайте модель Qwen 4 через официальные каналы Hugging Face и протестируйте её на локальном ноутбуке.",
-    "Используйте её для задач, где важна конфиденциальность, например обработка персональных документов.",
-    "Следите за обновлениями, чтобы получать оптимизации и новые возможности модели."
-   ],
-   "money": null,
-   "category": "Модели",
    "model": "openai/gpt-oss-120b"
   }
  ]
