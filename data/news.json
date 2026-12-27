@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-26T20:58:16Z",
+ "updated": "2026-12-27T00:56:01Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "1088c21ad7967c",
+   "date": "2026-12-26T21:30:32Z",
+   "addedAt": "2026-12-27T00:55:51Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "title_en": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "summary_en": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "pending": false,
+   "title_ru": "Хакеры из Северной Кореи используют ИИ и социальную инженерию для краж криптовалют",
+   "simple": "Хакеры из Северной Кореи применяли искусственный интеллект и методы социальной инженерии, чтобы взломать компьютеры сотрудников криптобиржи. Это показывает, как ИИ может усиливать кибератаки.",
+   "term": "социальная инженерия — манипуляция людьми для получения доступа к их устройствам или данным",
+   "use": [
+    "Повышайте бдительность сотрудников: обучайте их распознавать подозрительные запросы.",
+    "Используйте многофакторную аутентификацию для доступа к рабочим системам.",
+    "Регулярно проверяйте и обновляйте безопасность рабочих станций."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "a2c63a5590a1aa",
    "date": "2026-12-26T18:25:12Z",
