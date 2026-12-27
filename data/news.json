@@ -1,7 +1,91 @@
 {
- "updated": "2026-12-27T07:23:08Z",
+ "updated": "2026-12-27T15:27:07Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "7ae5d5093d752f",
+   "date": "2026-12-27T14:50:31Z",
+   "addedAt": "2026-12-27T15:26:50Z",
+   "source": "Google DeepMind",
+   "sourceType": "company",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "title_en": "Dedicated cryptanalysis safeguards for Gemini",
+   "summary_en": "",
+   "pending": false,
+   "title_ru": "Защита Gemini с помощью криптоанализа",
+   "simple": "Google DeepMind разработал специальные меры криптоанализа для проекта Gemini, чтобы повысить его безопасность.",
+   "term": "Криптоанализ — изучение методов взлома шифров и защиты данных.",
+   "use": [
+    "Обратите внимание на обновления безопасности в используемых сервисах AI.",
+    "Если вы разрабатываете AI‑приложения, включите проверку уязвимостей в процесс разработки."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "c131aa7ec72dd6",
+   "date": "2026-12-27T11:54:04Z",
+   "addedAt": "2026-12-27T15:26:51Z",
+   "source": "Simon Willison",
+   "sourceType": "expert",
+   "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+   "title_en": "Endings and Beginnings",
+   "summary_en": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if…",
+   "pending": false,
+   "title_ru": "Итоги и планы в агентном инженерии от Армина Роначера",
+   "simple": "Армин Роначер подводит итоги текущего состояния агентной инженерии и обсуждает, что нужно сделать дальше, подчёркивая важность мнений тех, кто пока не участвует в этом направлении.",
+   "term": "Агентная инженерия — создание систем, способных самостоятельно принимать решения и действовать в сложных средах.",
+   "use": [
+    "Следите за дискуссиями в сообществе, чтобы понять, какие навыки будут востребованы.",
+    "Если вы работаете с автономными системами, изучите новые подходы, предложенные в обзоре."
+   ],
+   "money": null,
+   "category": "Агенты",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "aa71f5ce938de2",
+   "date": "2026-12-27T11:00:00Z",
+   "addedAt": "2026-12-27T15:26:51Z",
+   "source": "Wired",
+   "sourceType": "media",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+   "title_en": "Vibe Printing Is the Future of Manufacturing",
+   "summary_en": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+   "pending": false,
+   "title_ru": "Vibe Printing: AI и 3D‑печать меняют домашнее производство",
+   "simple": "С помощью чат‑ботов и 3D‑принтеров люди начали создавать игрушки, реквизит и предметы быта у себя дома, заменяя импорт из Китая.",
+   "term": "Чат‑бот — программа, имитирующая разговор с человеком, часто использующая ИИ для генерации ответов.",
+   "use": [
+    "Попробуйте использовать бесплатные онлайн‑чат‑боты для генерации идей дизайна перед печатью.",
+    "Изучите базовые навыки 3D‑моделирования, чтобы быстро воплощать идеи в реальность."
+   ],
+   "money": null,
+   "category": "Применение",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "a099ac1c82b7ec",
+   "date": "2026-12-27T10:30:00Z",
+   "addedAt": "2026-12-27T15:26:51Z",
+   "source": "Wired",
+   "sourceType": "media",
+   "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+   "title_en": "It’s Official. I’m a Widget Guy Now",
+   "summary_en": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+   "pending": false,
+   "title_ru": "Я стал «виджет‑гуру» с помощью Claude от Anthropic",
+   "simple": "Автор использовал ИИ‑модель Claude от Anthropic для создания персонализированных виджетов, превратив смартфон в более удобное личное пространство.",
+   "term": "Виджет — небольшое приложение или элемент интерфейса, предоставляющий быстрый доступ к функциям.",
+   "use": [
+    "Экспериментируйте с генерацией виджетов через Claude, чтобы автоматизировать рутинные задачи.",
+    "Настройте полученные виджеты под свои нужды, чтобы ускорить работу с телефоном."
+   ],
+   "money": null,
+   "category": "Разработка",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "1088c21ad7967c",
    "date": "2026-12-26T21:30:32Z",
@@ -12816,72 +12900,6 @@
    ],
    "money": null,
    "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "dfd920e066291a",
-   "date": "2026-12-04T13:00:00Z",
-   "addedAt": "2026-12-04T15:01:52Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-   "title_en": "The biggest obstacle to runaway AI is paying for compute",
-   "summary_en": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-   "pending": false,
-   "title_ru": "Оплата за вычислительные ресурсы тормозит развитие ИИ",
-   "simple": "Исследователи считают, что главная преграда для быстрого роста ИИ‑агентов — найти и оплатить нужные вычисления. Без достаточного бюджета модели не смогут масштабироваться.",
-   "term": "Compute — вычислительные мощности, необходимые для обучения и работы ИИ‑моделей",
-   "use": [
-    "Следите за стоимостью облачных сервисов, если планируете запускать ИИ‑проекты.",
-    "Рассмотрите варианты совместного использования ресурсов с другими компаниями.",
-    "Оптимизируйте модели, чтобы требовать меньше вычислительной мощности."
-   ],
-   "money": null,
-   "category": "Рынки и экономика",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "aa025cafc9a44e",
-   "date": "2026-12-04T11:00:00Z",
-   "addedAt": "2026-12-04T15:01:52Z",
-   "source": "Wired",
-   "sourceType": "media",
-   "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-   "title_en": "AI Kids Toys Are Close to Extinction This Christmas",
-   "summary_en": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
-   "pending": false,
-   "title_ru": "AI‑игрушки для детей почти исчезнут к Рождеству",
-   "simple": "Производители умных игрушек теряют доступ к площадкам вроде Amazon и сталкиваются с запретами в Нью-Йорке и Калифорнии. Они переключаются на рынок товаров для пожилых людей.",
-   "term": "AI‑toy — интерактивная игрушка, использующая искусственный интеллект для общения с пользователем",
-   "use": [
-    "Изучите спрос на умные устройства для пожилых, если работаете в сфере товаров для старшего поколения.",
-    "Если вы разработчик, адаптируйте существующие AI‑модули под новые возрастные группы.",
-    "Следите за изменениями регуляций, чтобы своевременно корректировать продуктовую линейку."
-   ],
-   "money": null,
-   "category": "Регулирование",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "7901b19618404e",
-   "date": "2026-12-04T10:30:00Z",
-   "addedAt": "2026-12-04T15:01:52Z",
-   "source": "Wired",
-   "sourceType": "media",
-   "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
-   "title_en": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-   "summary_en": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
-   "pending": false,
-   "title_ru": "HumanLean проверяет решения ИИ‑математики",
-   "simple": "Учёные создали систему HumanLean, которая проверяет ответы ИИ на математические задачи и делает их понятными людям. Это помогает устранять ошибки в автоматических расчётах.",
-   "term": "Fact‑checking — проверка фактов, в данном случае проверка корректности математических решений ИИ",
-   "use": [
-    "При работе с ИИ‑генераторами проверяйте результаты через HumanLean или аналогичные инструменты.",
-    "Если вы преподаватель, используйте такие системы для контроля домашней работы, генерируемой ИИ.",
-    "Развивайте навыки критического анализа ИИ‑выводов, чтобы не принимать ошибочные результаты за правду."
-   ],
-   "money": null,
-   "category": "Исследования",
    "model": "openai/gpt-oss-120b"
   }
  ]
