@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-27T15:27:07Z",
+ "updated": "2026-12-27T20:45:41Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "8e170930ce66db",
+   "date": "2026-12-27T19:32:22Z",
+   "addedAt": "2026-12-27T20:45:32Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "title_en": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "summary_en": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "pending": false,
+   "title_ru": "Google добавит ограничения в Gemini, чтобы не ослаблять криптографию",
+   "simple": "Google планирует ввести ограничения в работе модели Gemini, чтобы она не ухудшала безопасность шифрования. Это делается из соображений безопасности.",
+   "term": "guardrails — набор ограничений, встроенных в ИИ, чтобы предотвратить нежелательное поведение модели.",
+   "use": [],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "27efa4f483e1f5",
+   "date": "2026-12-27T17:00:00Z",
+   "addedAt": "2026-12-27T20:45:32Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "title_en": "Asia-Pacific ends 2026 on high cyber alert",
+   "summary_en": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+   "pending": false,
+   "title_ru": "В Азиатско‑Тихоокеанском регионе рост киберугроз из‑за AI‑поддержки атак",
+   "simple": "Регион завершил 2026 год с повышенной киберугрозой после подозрительной атаки, использующей ИИ, на платёжную систему Китая и серии утечек данных. Это показывает, как ИИ может усиливать кибератаки.",
+   "term": "AI‑assisted attack — кибератака, в которой используются инструменты искусственного интеллекта для автоматизации или улучшения её эффективности.",
+   "use": [],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "7ae5d5093d752f",
    "date": "2026-12-27T14:50:31Z",
@@ -12858,48 +12894,6 @@
    ],
    "money": null,
    "category": "Применение",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "294380d1fa5d8b",
-   "date": "2026-12-04T15:30:06Z",
-   "addedAt": "2026-12-04T22:35:55Z",
-   "source": "Hugging Face",
-   "sourceType": "company",
-   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-   "title_en": "Ash: a leading Physical AI model built for the edge",
-   "summary_en": "",
-   "pending": false,
-   "title_ru": "Ash — физическая AI‑модель для работы на периферийных устройствах",
-   "simple": "Компания Hugging Face представила модель Ash, оптимизированную для выполнения ИИ‑задач непосредственно на небольших устройствах без облака. Это важно для приложений, где нужен быстрый отклик и конфиденциальность данных.",
-   "term": "Периферийные устройства — небольшие компьютеры (смартфоны, датчики), работающие рядом с источником данных.",
-   "use": [
-    "Изучите возможности модели Ash для своих проектов с ограниченными ресурсами.",
-    "Рассмотрите локальное развертывание ИИ, чтобы снизить задержки и повысить безопасность."
-   ],
-   "money": null,
-   "category": "Модели",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "23bfdd1f01f905",
-   "date": "2026-12-04T15:00:10Z",
-   "addedAt": "2026-12-04T22:35:56Z",
-   "source": "BleepingComputer",
-   "sourceType": "media",
-   "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-   "title_en": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-   "summary_en": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
-   "pending": false,
-   "title_ru": "AI упрощает взлом: «vibe hacking» становится доступнее",
-   "simple": "Исследователи отметили, что ИИ помогает людям легче модифицировать устройства, проводить исследования безопасности и даже совершать кибератаки. Технология снижает технический порог входа в хакерскую деятельность.",
-   "term": "vibe hacking — использование ИИ для автоматизации поиска уязвимостей и модификации поведения устройств.",
-   "use": [
-    "Следите за обновлениями безопасности ваших устройств и устанавливайте патчи.",
-    "Оцените риски использования сторонних скриптов, которые могут содержать AI‑генерированные эксплойты."
-   ],
-   "money": null,
-   "category": "Безопасность",
    "model": "openai/gpt-oss-120b"
   }
  ]
