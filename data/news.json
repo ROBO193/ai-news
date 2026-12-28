@@ -1,7 +1,223 @@
 {
- "updated": "2026-12-28T09:57:14Z",
+ "updated": "2026-12-28T20:54:22Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "c7432ebaf23457",
+   "date": "2026-12-28T20:33:01Z",
+   "addedAt": "2026-12-28T20:53:56Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "title_en": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "summary_en": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "pending": false,
+   "title_ru": "5 уроков для основателей AI‑стартапов к 2027 году",
+   "simple": "В статье делятся опытом инвесторы и руководители о том, как OpenAI и Anthropic выходят на новые рынки. Они дают пять рекомендаций, как оставаться конкурентоспособными в ближайшие годы.",
+   "term": "",
+   "use": [
+    "Оцените, какие новые рынки могут быть интересны вашему проекту.",
+    "Разработайте план адаптации продукта под требования новых клиентов.",
+    "Следите за стратегиями крупных игроков, чтобы предвидеть изменения в отрасли."
+   ],
+   "money": null,
+   "category": "Рынки и экономика",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "a996544897333d",
+   "date": "2026-12-28T16:33:04Z",
+   "addedAt": "2026-12-28T20:53:56Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "title_en": "I’m ready to hand my inbox over to AI",
+   "summary_en": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+   "pending": false,
+   "title_ru": "Я хочу полностью отдать свой почтовый ящик ИИ",
+   "simple": "Автор рассказывает, как устал от постоянного управления электронной почтой и рассматривает возможность полностью автоматизировать её с помощью ИИ. Это может упростить работу с письмами и сэкономить время.",
+   "term": "",
+   "use": [
+    "Попробуйте сервисы, которые автоматически сортируют и отвечают на письма.",
+    "Настройте правила фильтрации, чтобы ИИ мог удалять спам без вашего вмешательства.",
+    "Регулярно проверяйте, как ИИ обрабатывает важные сообщения, чтобы избежать потери информации."
+   ],
+   "money": null,
+   "category": "Применение",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "4489be778a72fa",
+   "date": "2026-12-28T16:00:00Z",
+   "addedAt": "2026-12-28T20:53:55Z",
+   "source": "Google AI",
+   "sourceType": "company",
+   "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "title_en": "6 ways to stick to your 2027 resolutions with Search",
+   "summary_en": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+   "pending": false,
+   "title_ru": "6 способов достичь целей 2027 с помощью поиска",
+   "simple": "В виде анимации показано, как разные продукты можно искать в Google, чтобы помочь выполнить новогодние резолюции. Идея в том, что поиск может стать инструментом для достижения целей.",
+   "term": "",
+   "use": [
+    "Используйте поисковые запросы с конкретными целями, например «как научиться программировать за месяц».",
+    "Сохраняйте полезные ссылки в закладки для быстрого доступа к ресурсам.",
+    "Регулярно проверяйте новые результаты поиска, чтобы находить свежие материалы."
+   ],
+   "money": null,
+   "category": "Применение",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "9f189192657b58",
+   "date": "2026-12-28T15:45:22Z",
+   "addedAt": "2026-12-28T20:53:56Z",
+   "source": "BleepingComputer",
+   "sourceType": "media",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "title_en": "Mistral AI discloses breach, asks users to rotate credentials",
+   "summary_en": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+   "pending": false,
+   "title_ru": "Mistral AI сообщает о взломе и советует сменить пароли",
+   "simple": "Компания Mistral AI раскрыла, что её сервис Vibe был взломан, и просит клиентов обновить учётные данные. Это важно для защиты данных пользователей.",
+   "term": "Vibe — облачная платформа компании Mistral AI для разработки и тестирования моделей ИИ.",
+   "use": [
+    "Смените пароли и включите двухфакторную аутентификацию в сервисах Mistral AI.",
+    "Проверьте, нет ли подозрительной активности в своих аккаунтах.",
+    "Обновите свои процедуры безопасности, чтобы предотвратить подобные инциденты."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "90f9ffd6b6044e",
+   "date": "2026-12-28T15:23:54Z",
+   "addedAt": "2026-12-28T20:53:56Z",
+   "source": "BleepingComputer",
+   "sourceType": "media",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+   "title_en": "Anthropic removes Claude app system scanner after privacy backlash",
+   "summary_en": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+   "pending": false,
+   "title_ru": "Anthropic убрала сканер системы в приложении Claude после критики конфиденциальности",
+   "simple": "После того как исследователь обнаружил, что приложение Claude собирает данные о пользователях, компания Anthropic отключила эту функцию. Это показывает рост внимания к приватности в ИИ‑продуктах.",
+   "term": "Устройство‑фингерпринтинг — сбор уникальных данных о компьютере пользователя для идентификации.",
+   "use": [
+    "Обновите приложение Claude до последней версии без сканера.",
+    "Проверьте настройки конфиденциальности в используемых ИИ‑инструментах.",
+    "Следите за новостями о сборе данных, чтобы своевременно реагировать."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "15b7a4e9afcab7",
+   "date": "2026-12-28T15:13:10Z",
+   "addedAt": "2026-12-28T20:53:56Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "title_en": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "summary_en": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
+   "pending": false,
+   "title_ru": "Трамп не подпишет закон об ограничении экспорта AI‑чипов в Китай",
+   "simple": "Президент Дональд Трамп заявил, что не будет подписывать закон, ограничивающий поставки продвинутых AI‑чипов в Китай, но позволит ему стать законом. Это может повлиять на международные отношения и рынок технологий.",
+   "term": "",
+   "use": [
+    "Отслеживайте изменения в законодательстве, чтобы понять, как они влияют на поставки технологий.",
+    "Оцените, как ограничения могут отразиться на ваших проектах, использующих AI‑чипы.",
+    "Подготовьте альтернативные поставщики или решения на случай новых регуляций."
+   ],
+   "money": null,
+   "category": "Регулирование",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "535832d7115bdf",
+   "date": "2026-12-28T13:00:38Z",
+   "addedAt": "2026-12-28T20:53:56Z",
+   "source": "Ars Technica",
+   "sourceType": "media",
+   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "title_en": "2026 was the year that AI changed security forever",
+   "summary_en": "The good, the bad, and the hype of AI's role in today's security regimens.",
+   "pending": false,
+   "title_ru": "2026 год: ИИ изменил безопасность навсегда",
+   "simple": "ИИ стал ключевым элементом современных систем защиты. Это важно, потому что технологии могут как укреплять, так и подрывать безопасность.",
+   "term": "Фронтирные модели — самые продвинутые ИИ‑модели, находящиеся на границе возможностей текущих технологий.",
+   "use": [
+    "Обратите внимание на новые инструменты мониторинга, использующие ИИ, при выборе решений для защиты данных.",
+    "Оцените, как ИИ может автоматизировать реагирование на инциденты в вашей компании."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "dc2af5aa04935b",
+   "date": "2026-12-28T11:00:00Z",
+   "addedAt": "2026-12-28T20:53:56Z",
+   "source": "Wired",
+   "sourceType": "media",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+   "title_en": "Math Drama Is Officially the Sexiest Drama",
+   "summary_en": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+   "pending": false,
+   "title_ru": "AI превратил математику в «самую сексуальную» драму",
+   "simple": "ИИ стал причиной роста интереса к математике, вызывая опасения у специалистов. Это может повлиять на спрос на математические навыки.",
+   "term": "Генеративный ИИ — система, создающая новые тексты, коды или изображения на основе обученных данных.",
+   "use": [
+    "Изучите, как ИИ может помогать в решении сложных задач, чтобы повысить свою конкурентоспособность.",
+    "Следите за курсами, где обучают работе с ИИ‑инструментами для математики."
+   ],
+   "money": null,
+   "category": "Применение",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "889b886f687bb5",
+   "date": "2026-12-28T10:00:00Z",
+   "addedAt": "2026-12-28T20:53:56Z",
+   "source": "Wired",
+   "sourceType": "media",
+   "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+   "title_en": "The Most Dangerous People on the Internet in 2026",
+   "summary_en": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+   "pending": false,
+   "title_ru": "Самые опасные люди в интернете в 2026 году",
+   "simple": "В списке лидеров угроз оказались ИИ‑специалисты и хакеры, использующие ИИ. Это показывает, как ИИ может усиливать киберриски.",
+   "term": "Киберугроза — любой акт, использующий цифровые технологии для нанесения вреда.",
+   "use": [
+    "Укрепите свои пароли и включите двухфакторную аутентификацию, учитывая рост ИИ‑поддерживаемых атак.",
+    "Следите за новостями о ИИ‑угрозах, чтобы своевременно обновлять защитные меры."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "89a3a6fec92336",
+   "date": "2026-12-28T08:55:00Z",
+   "addedAt": "2026-12-28T20:53:56Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "title_en": "Can a word-guessing game keep AI under control?",
+   "summary_en": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "pending": false,
+   "title_ru": "Можно ли игрой в слова контролировать ИИ?",
+   "simple": "Сервис Perplexity предлагает тестировать способности передовых ИИ через игру‑угадайку, но процесс сложнее, чем кажется. Это интересно для оценки реальных возможностей моделей.",
+   "term": "Перплексия — мера того, насколько модель «запутана» при предсказании следующего слова; используется для оценки качества ИИ.",
+   "use": [
+    "Попробуйте сервис Perplexity, чтобы понять, насколько сильны текущие модели ИИ в вашем деле.",
+    "Используйте результаты тестов для выбора подходящей модели для конкретных задач."
+   ],
+   "money": null,
+   "category": "Исследования",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "c642704b49e212",
    "date": "2026-12-28T06:00:46Z",
@@ -784,6 +1000,27 @@
    "model": "openai/gpt-oss-120b"
   },
   {
+   "id": "ceb80ababb200f",
+   "date": "2026-12-23T18:06:53Z",
+   "addedAt": "2026-12-28T20:53:56Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "title_en": "The year AI broke our faith in the written world",
+   "summary_en": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
+   "pending": false,
+   "title_ru": "Год, когда ИИ подорвал доверие к письменному миру",
+   "simple": "ИИ‑текстов стало столько, что издатели начали отказываться от книг, подозреваемых в использовании ИИ, а премии вручают сомнительные работы. Это меняет восприятие авторства.",
+   "term": "Большая языковая модель — ИИ, обученный на огромных объёмах текста и способный генерировать связные тексты.",
+   "use": [
+    "Будьте внимательны к источникам информации и проверяйте тексты на наличие ИИ‑генерации.",
+    "Если вы пишете контент, учитывайте, что использование ИИ может вызвать вопросы у редакций и читателей."
+   ],
+   "money": null,
+   "category": "Применение",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
    "id": "1ba3804944262f",
    "date": "2026-12-23T17:22:03Z",
    "addedAt": "2026-12-26T03:07:18Z",
@@ -1347,6 +1584,27 @@
    ],
    "money": null,
    "category": "Исследования",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "24aa254149a068",
+   "date": "2026-12-22T19:04:50Z",
+   "addedAt": "2026-12-28T20:53:56Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+   "title_en": "The AI race to where?",
+   "summary_en": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]",
+   "pending": false,
+   "title_ru": "Гонка за развитие ИИ: куда она ведёт?",
+   "simple": "В статье обсуждается, что темпы развития искусственного интеллекта кажутся медленными, несмотря на большие инвестиции и ослабление требований к безопасности. Это важно, потому что ускорение может привести к новым рискам и возможностям.",
+   "term": "Гонка ИИ — конкуренция стран и компаний в разработке и внедрении искусственного интеллекта, часто сопровождающаяся большими вложениями и снижением стандартов безопасности.",
+   "use": [
+    "Следите за новостями о регуляции ИИ, чтобы адаптировать свои проекты к меняющимся требованиям.",
+    "Изучайте базовые принципы этики ИИ, чтобы избежать потенциальных проблем в будущих разработках."
+   ],
+   "money": null,
+   "category": "Регулирование",
    "model": "openai/gpt-oss-120b"
   },
   {
@@ -12644,262 +12902,6 @@
    ],
    "money": null,
    "category": "Модели",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "ee1fd140c698d9",
-   "date": "2026-12-05T13:00:00Z",
-   "addedAt": "2026-12-05T14:29:23Z",
-   "source": "Wired",
-   "sourceType": "media",
-   "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-   "title_en": "Vagueposting Is Fueling AI-Related Encryption Panic",
-   "summary_en": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
-   "pending": false,
-   "title_ru": "Паника вокруг шифрования из‑за слухов об ИИ",
-   "simple": "Неделя громких заявлений и спекуляций заставила людей думать, что шифрование уже взломано из‑за ИИ, но это не так. Это важно, потому что многие боятся, что их данные могут стать уязвимыми.",
-   "term": "шифрование — процесс преобразования данных в код, который нельзя прочитать без специального ключа.",
-   "use": [
-    "Проверьте, какие протоколы шифрования используют ваши сервисы, и убедитесь, что они актуальны.",
-    "Не меняйте настройки безопасности только из страха, а опирайтесь на официальные рекомендации экспертов."
-   ],
-   "money": null,
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "819f28e69b8a52",
-   "date": "2026-12-05T09:00:00Z",
-   "addedAt": "2026-12-05T22:22:26Z",
-   "source": "OpenAI",
-   "sourceType": "company",
-   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-   "title_en": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-   "summary_en": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-   "pending": false,
-   "title_ru": "OpenAI и Anthropic призвали ускорить переход к постквантовой криптографии",
-   "simple": "OpenAI и Anthropic сообщили о слабостях в текущих онлайн‑криптосистемах и поддержали более быстрый переход к стандартам NIST, устойчивым к квантовым компьютерам. Это важно, потому что безопасность данных может зависеть от этих технологий.",
-   "term": "постквантовая криптография — методы шифрования, которые остаются надёжными даже в эпоху мощных квантовых компьютеров",
-   "use": [
-    "Следите за обновлениями стандартов NIST, если отвечаете за безопасность ИТ‑систем.",
-    "Обновите используемые библиотеки шифрования до версий, поддерживающих постквантовые алгоритмы.",
-    "Проведите аудит текущих криптопротоколов на наличие известных уязвимостей."
-   ],
-   "money": null,
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "eb725a415862e7",
-   "date": "2026-12-05T06:14:18Z",
-   "addedAt": "2026-12-05T14:29:23Z",
-   "source": "Simon Willison",
-   "sourceType": "expert",
-   "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
-   "title_en": "Quoting Lawrence Lessig",
-   "summary_en": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t ordinary people get the same privilege? [...] Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff. — Lawrence…",
-   "pending": false,
-   "title_ru": "Искусственный интеллект и двойные стандарты в написании текстов",
-   "simple": "Автор сравнивает, как известные люди используют помощников для написания, но обычных людей часто критикуют за то же самое с ИИ. Это поднимает вопрос о справедливости и этике использования ИИ в работе.",
-   "term": "",
-   "use": [
-    "Если вы используете ИИ для создания контента, открыто указывайте это в описании.",
-    "Сравните свои тексты, созданные ИИ, с оригинальными, чтобы контролировать качество."
-   ],
-   "money": null,
-   "category": "Регулирование",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "b60826091ad0e1",
-   "date": "2026-12-05T01:29:08Z",
-   "addedAt": "2026-12-07T15:40:56Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-   "title_en": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-   "summary_en": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-   "pending": false,
-   "title_ru": "Nvidia объясняет задержку отчёта проблемой «tone at the top»",
-   "simple": "Компания Nvidia указала, что её квартальный отчёт задерживается из‑за проблем с корпоративной культурой и руководством. Это подчеркивает важность управленческих вопросов в технологических фирмах.",
-   "term": "Tone at the top — уровень ответственности и примера, задаваемый высшим руководством компании, влияющий на всю организацию.",
-   "use": [
-    "Обратите внимание на корпоративную культуру при выборе партнёров в ИИ‑проектах.",
-    "Если вы руководите командой, формируйте открытость и ответственность, чтобы избежать подобных проблем."
-   ],
-   "money": null,
-   "category": "Регулирование",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "dde2fffd59d46f",
-   "date": "2026-12-05T00:14:47Z",
-   "addedAt": "2026-12-05T04:28:08Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-   "title_en": "OpenAI’s annualized revenue reportedly hovers at $50B",
-   "summary_en": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-   "pending": false,
-   "title_ru": "OpenAI сообщает о годовом доходе около $50 млрд",
-   "simple": "OpenAI, по сообщениям, имеет годовой доход около 50 миллиардов долларов, но квартальный рост застыл и возникли проблемы с биллингом новых моделей. Это важно для понимания масштабов рынка ИИ.",
-   "term": "",
-   "use": [
-    "Отслеживайте новости о новых моделях OpenAI, чтобы понять, какие возможности они открывают для вашего бизнеса.",
-    "Подумайте, как интегрировать готовые сервисы OpenAI в свои продукты, учитывая возможные проблемы с оплатой.",
-    "Следите за изменениями рекламных доходов, если используете рекламные инструменты в своих проектах."
-   ],
-   "money": null,
-   "category": "Рынки и экономика",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "0e8759300aa8b9",
-   "date": "2026-12-04T22:07:35Z",
-   "addedAt": "2026-12-07T15:40:56Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-   "title_en": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-   "summary_en": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-   "pending": false,
-   "title_ru": "TSMC инвестирует ещё $100 млрд в завод в Аризоне",
-   "simple": "Полупроводниковый гигант TSMC объявил о дополнительном вложении в 100 млрд долларов в свой новый завод в Аризоне, чтобы удовлетворить растущий спрос на чипы, в том числе для ИИ‑приложений.",
-   "term": "Чип — микросхема, на которой выполняются вычисления, в том числе задачи искусственного интеллекта.",
-   "use": [
-    "Следите за новостями о производстве чипов, чтобы планировать свои ИИ‑проекты с учётом доступности оборудования.",
-    "Если вы разрабатываете ИИ‑модели, учитывайте возможности новых чипов для ускорения инференса."
-   ],
-   "money": null,
-   "category": "Железо",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "7afd873653051f",
-   "date": "2026-12-04T21:47:34Z",
-   "addedAt": "2026-12-07T15:40:56Z",
-   "source": "The Verge",
-   "sourceType": "media",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-   "title_en": "Welcome to the age of AI paranoia",
-   "summary_en": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't […]",
-   "pending": false,
-   "title_ru": "Эра паранойи вокруг ИИ в Голливуде",
-   "simple": "В киноиндустрии растёт недоверие к использованию ИИ‑технологий: зрители отказываются поддерживать проекты, где применяются машинно‑созданные материалы, а студии скрывают своё использование ИИ, что усиливает страхи.",
-   "term": "",
-   "use": [
-    "Будьте открыты с аудиторией о том, где использовался ИИ, чтобы избежать недоверия.",
-    "Если вы работаете в медиа, изучите, какие части продукта можно заменить ИИ без ущерба восприятию.",
-    "Следите за реакцией зрителей, чтобы корректировать степень применения ИИ в своих проектах."
-   ],
-   "money": null,
-   "category": "Применение",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "a37aed59ac67f8",
-   "date": "2026-12-04T21:02:42Z",
-   "addedAt": "2026-12-04T22:35:55Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-   "title_en": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-   "summary_en": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-   "pending": false,
-   "title_ru": "OpenAI ограничивает независимых оценщиков",
-   "simple": "OpenAI запустила программу для независимых экспертов, но уже сталкивается с жалобами. Это может повлиять на прозрачность оценки моделей.",
-   "term": "",
-   "use": [
-    "Следите за официальными анонсами OpenAI о новых правилах доступа к их лабораториям.",
-    "Если вы работаете в сфере AI‑консалтинга, уточните у клиентов, какие ограничения могут возникнуть при сотрудничестве с OpenAI."
-   ],
-   "money": null,
-   "category": "Регулирование",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "d11da8cbbe9cb6",
-   "date": "2026-12-04T20:37:49Z",
-   "addedAt": "2026-12-04T22:35:55Z",
-   "source": "Ars Technica",
-   "sourceType": "media",
-   "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-   "title_en": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-   "summary_en": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
-   "pending": false,
-   "title_ru": "Стартап робособов падает после увольнения со‑основателя",
-   "simple": "В стартапе, разрабатывающем боевых роботов, произошёл конфликт: со‑основатель уволен, а компания не выплатила зарплату. Это привело к судебным разбирательствам.",
-   "term": "",
-   "use": [
-    "Будьте осторожны при выборе партнёров в проектах с робототехникой – проверяйте финансовую стабильность компании.",
-    "Если вы ищете работу в подобных стартапах, уточняйте условия оплаты и наличие резервных фондов."
-   ],
-   "money": null,
-   "category": "Применение",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "bc43c86f307822",
-   "date": "2026-12-04T19:48:39Z",
-   "addedAt": "2026-12-04T22:35:55Z",
-   "source": "Ars Technica",
-   "sourceType": "media",
-   "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-   "title_en": "Ars Live: How to make sure AI benefits society",
-   "summary_en": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-   "pending": false,
-   "title_ru": "Как обеспечить пользу ИИ для общества",
-   "simple": "В рамках мероприятия Ars Live эксперты обсуждают, как сделать так, чтобы искусственный интеллект приносил пользу людям. В разговоре участвует Алондра Нельсон, соавтор проекта «AI Bill of Rights».",
-   "term": "",
-   "use": [
-    "Посетите открытые вебинары и лекции по этике ИИ, чтобы понять, какие практики стоит внедрять в своей работе.",
-    "Если вы разрабатываете ИИ‑продукты, учитывайте принципы «AI Bill of Rights» при проектировании функций."
-   ],
-   "money": null,
-   "category": "Регулирование",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "b8ef15878878f6",
-   "date": "2026-12-04T18:52:15Z",
-   "addedAt": "2026-12-06T04:01:14Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-   "title_en": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-   "summary_en": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-   "pending": false,
-   "title_ru": "Свидетельство Дженсена Хуана усилило проблемы Nvidia",
-   "simple": "Глава Nvidia Дженсен Хуанг выступил в Конгрессе, пытаясь опровергнуть историю о контрабанде чипов, но его слова лишь усугубили ситуацию. Это важно, потому что компания находится под повышенным вниманием регуляторов и инвесторов.",
-   "term": "Контрабанда чипов — незаконный ввоз микросхем, часто для обхода экспортных ограничений.",
-   "use": [
-    "Следите за новостями о регулятивных рисках в сфере полупроводников.",
-    "Если вы работаете в ИТ‑секторе, учитывайте возможные задержки поставок чипов.",
-    "Для инвесторов: оценивайте влияние политических заявлений на стоимость акций компаний."
-   ],
-   "money": null,
-   "category": "Регулирование",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "14801dcea69b8d",
-   "date": "2026-12-04T18:48:52Z",
-   "addedAt": "2026-12-04T22:35:56Z",
-   "source": "Simon Willison",
-   "sourceType": "expert",
-   "url": "https://simonwillison.net/2026/Dec/4/november/",
-   "title_en": "November sponsors-only newsletter",
-   "summary_en": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here , as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy! Tags: newsletter",
-   "pending": false,
-   "title_ru": "Новостная рассылка о LLM для спонсоров",
-   "simple": "В ноябрьском выпуске закрытой рассылки рассказывается о новых точках роста больших языковых моделей (LLM), их влиянии на разработку и примерах применения. Подписка стоит $10 в месяц.",
-   "term": "LLM — большие языковые модели, обученные на огромных объёмах текста и способные генерировать связный текст.",
-   "use": [
-    "Подпишитесь на рассылку, если хотите получать свежие идеи о применении LLM в своих проектах.",
-    "Изучите упомянутые кейсы, чтобы понять, какие задачи в вашем бизнесе можно автоматизировать с помощью LLM."
-   ],
-   "money": null,
-   "category": "Применение",
    "model": "openai/gpt-oss-120b"
   }
  ]
