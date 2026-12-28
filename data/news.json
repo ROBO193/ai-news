@@ -1,7 +1,73 @@
 {
- "updated": "2026-12-28T01:20:34Z",
+ "updated": "2026-12-28T09:57:14Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "c642704b49e212",
+   "date": "2026-12-28T06:00:46Z",
+   "addedAt": "2026-12-28T09:56:57Z",
+   "source": "Help Net Security",
+   "sourceType": "media",
+   "url": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/",
+   "title_en": "Companies give AI agents human-level access, often without a key security control",
+   "summary_en": "Organizations that let AI agents work with the same or broader permissions than their human colleagues are more than twice as likely to report missing at least one of the controls needed to trace and stop those agents, a new survey by identity company Ory shows. Of the participants whose agents hold human-level permissions or more, 51% answered “no” for at least one of five security capabilities. Where agents are kept on narrower permissions, the … More → The post Companies give AI agents human-level access, often without a key security control appeared first on Help Net Security .",
+   "pending": false,
+   "title_ru": "Компании дают ИИ‑агентам права уровня человека без контроля",
+   "simple": "Организации позволяют ИИ‑агентам работать с теми же или более широкими правами, что и сотрудники. По опросу, такие компании вдвое чаще теряют контроль над агентами.",
+   "term": "AI‑агент — программный помощник, который может выполнять задачи, используя права доступа, как человек",
+   "use": [
+    "Проверьте, какие права предоставляете ИИ‑системам в вашей компании.",
+    "Ограничьте доступ ИИ‑агентов только тем, что действительно необходимо для их работы.",
+    "Внедрите регулярные проверки и логи действий ИИ‑агентов."
+   ],
+   "money": null,
+   "category": "Агенты",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "bedd8d78cf48f2",
+   "date": "2026-12-28T05:30:31Z",
+   "addedAt": "2026-12-28T09:56:57Z",
+   "source": "Help Net Security",
+   "sourceType": "media",
+   "url": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
+   "title_en": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
+   "summary_en": "In this series of Help Net Security interviews, CISOs from various industries share their insights into the security issues they encounter and how they are addressing them. They discuss the expanding responsibilities of security leaders, AI governance, vulnerability prioritization, industrial cybersecurity, and the future of security operations. The interviews also explore how organizations can manage evolving risks, allocate security resources, and strengthen operational resilience. U.S. Bank CISO says the security role keeps growing and no … More → The post CISOs on when to trust AI, which flaws need fixing first and where money should go appeared first on Help Net Security .",
+   "pending": false,
+   "title_ru": "CISO о доверии к ИИ, приоритетах исправления уязвимостей и бюджете",
+   "simple": "Главы отделов безопасности делятся опытом использования ИИ, рассказывают, какие проблемы нужно решать в первую очередь и куда направлять средства. Это важно для компаний, которые планируют внедрять ИИ в безопасность.",
+   "term": "AI‑governance — управление использованием ИИ, включая правила, контроль и оценку рисков",
+   "use": [
+    "Определите в своей организации правила использования ИИ в безопасности.",
+    "Сфокусируйтесь на устранении самых критичных уязвимостей перед внедрением новых ИИ‑инструментов.",
+    "Выделите часть бюджета на обучение персонала работе с ИИ‑системами."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "6c628c13540b85",
+   "date": "2026-12-28T05:00:31Z",
+   "addedAt": "2026-12-28T09:56:57Z",
+   "source": "Help Net Security",
+   "sourceType": "media",
+   "url": "https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/",
+   "title_en": "The old data you delete today could be what AI needs tomorrow",
+   "summary_en": "Companies are clearing out old data to save on storage, and many of them are finding out later that they needed it. That’s what technology leaders around the world told Seagate when the storage maker asked how they decide what stays and what goes. Some had to redo work. Others were left with a bill far bigger than they’d want to explain. It’s easy to see how this happens. Storage costs money, systems fill up, … More → The post The old data you delete today could be what AI needs tomorrow appeared first on Help Net Security .",
+   "pending": false,
+   "title_ru": "Удалённые сегодня данные могут понадобиться ИИ завтра",
+   "simple": "Компании удаляют старые данные, чтобы сэкономить место, но позже понимают, что эти данные нужны для обучения ИИ. Это показывает, как важно продумывать политику хранения данных.",
+   "term": "Data retention — политика сохранения данных на протяжении определённого времени для последующего использования",
+   "use": [
+    "Создайте план, который определяет, какие данные стоит хранить для будущих ИИ‑проектов.",
+    "Регулярно оценивайте стоимость хранения versus потенциальную ценность данных для ИИ.",
+    "Внедрите архивирование данных вместо полного удаления, если они могут понадобиться позже."
+   ],
+   "money": null,
+   "category": "Исследования",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "8e170930ce66db",
    "date": "2026-12-27T19:32:22Z",
@@ -12831,66 +12897,6 @@
    "use": [
     "Подпишитесь на рассылку, если хотите получать свежие идеи о применении LLM в своих проектах.",
     "Изучите упомянутые кейсы, чтобы понять, какие задачи в вашем бизнесе можно автоматизировать с помощью LLM."
-   ],
-   "money": null,
-   "category": "Применение",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "4e02ed2490cfa8",
-   "date": "2026-12-04T18:45:03Z",
-   "addedAt": "2026-12-04T22:35:55Z",
-   "source": "The Verge",
-   "sourceType": "media",
-   "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-   "title_en": "Trump is flip-flopping on Jensen Huang — or is he?",
-   "summary_en": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
-   "pending": false,
-   "title_ru": "Трамп меняет позицию по Nvidia после слушаний в Сенате",
-   "simple": "Трамп заявил, что после допроса Дженсена Хуана в Сенате не увидел признаков преступления. Это может быть интересно, потому что Nvidia — ключевой игрок в сфере искусственного интеллекта.",
-   "term": "Сенатский комитет — группа сенаторов, рассматривающая законопроекты и вызывающая экспертов для допросов.",
-   "use": [],
-   "money": null,
-   "category": "Регулирование",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "3acae8b2289804",
-   "date": "2026-12-04T17:11:26Z",
-   "addedAt": "2026-12-04T22:35:55Z",
-   "source": "The Verge",
-   "sourceType": "media",
-   "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-   "title_en": "DoorDash systems were hacked using ‘automated AI tools’",
-   "summary_en": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
-   "pending": false,
-   "title_ru": "Хакеры использовали AI‑инструменты для взлома DoorDash",
-   "simple": "DoorDash сообщил о утечке адресов и контактов пользователей после атаки, в которой злоумышленники применяли автоматизированные AI‑инструменты. Это показывает, как ИИ может облегчать кибератаки.",
-   "term": "AI‑инструменты — программы, использующие искусственный интеллект для автоматизации задач, в том числе взлома.",
-   "use": [
-    "Проверьте, какие данные о вас находятся в сервисах и обновите пароли.",
-    "Подумайте о двухфакторной аутентификации для важных аккаунтов."
-   ],
-   "money": null,
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "9d208886566157",
-   "date": "2026-12-04T16:00:00Z",
-   "addedAt": "2026-12-04T22:35:51Z",
-   "source": "OpenAI",
-   "sourceType": "company",
-   "url": "https://openai.com/index/expanding-ai-access-california-government",
-   "title_en": "Expanding AI access for California’s public servants",
-   "summary_en": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-   "pending": false,
-   "title_ru": "Калифорния предлагает бесплатный ChatGPT Enterprise для госслужащих",
-   "simple": "Госагентства Калифорнии могут получить ChatGPT Enterprise без ежемесячной платы и со скидкой на использование. Это упрощает доступ к ИИ‑инструментам для государственных задач.",
-   "term": "ChatGPT Enterprise — платформа с расширенными возможностями ИИ для бизнеса и организаций.",
-   "use": [
-    "Обратитесь в IT‑отдел вашего учреждения за доступом к ChatGPT Enterprise.",
-    "Используйте ИИ для автоматизации рутинных запросов граждан."
    ],
    "money": null,
    "category": "Применение",
