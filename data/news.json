@@ -1,7 +1,28 @@
 {
- "updated": "2026-12-28T20:54:22Z",
+ "updated": "2026-12-29T03:46:21Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "a5afb46d3620af",
+   "date": "2026-12-28T22:30:28Z",
+   "addedAt": "2026-12-29T03:46:13Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "title_en": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "summary_en": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+   "pending": false,
+   "title_ru": "AI может создать новые уязвимости к 2027 году",
+   "simple": "Искусственный интеллект пока не уничтожил рабочие места, но усиливает конкуренцию для младших программистов и создает новые задачи по защите от киберугроз. Это важно, потому что спрос на специалистов по кибербезопасности может вырасти.",
+   "term": "Киберугроза — потенциальная возможность атаки на компьютерные системы, часто связанная с уязвимостями в программном обеспечении.",
+   "use": [
+    "Следите за новыми вакансиями в сфере кибербезопасности и рассматривайте обучение в этой области.",
+    "Обновляйте свои навыки программирования, чтобы оставаться конкурентоспособными среди автоматизируемых задач."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "c7432ebaf23457",
    "date": "2026-12-28T20:33:01Z",
@@ -12880,28 +12901,6 @@
    ],
    "money": null,
    "category": "Рынки и экономика",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "84099a80f39a3b",
-   "date": "2026-12-05T14:09:12Z",
-   "addedAt": "2026-12-05T22:22:29Z",
-   "source": "The Verge",
-   "sourceType": "media",
-   "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-   "title_en": "How to train your robot, with Odyssey CEO Oliver Cameron",
-   "summary_en": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
-   "pending": false,
-   "title_ru": "Как обучать роботов: интервью с CEO Odyssey Оливером Кэмероном",
-   "simple": "В подкасте обсуждают, как компания Odyssey создает так называемые world models — модели, способные управлять роботами в реальном мире. Это интересно, потому что такие модели могут сделать роботов более автономными.",
-   "term": "world model — модель, которая предсказывает последствия действий в реальном мире и использует эти предсказания для управления устройствами",
-   "use": [
-    "Посмотрите запись интервью, чтобы понять подход к обучению роботов.",
-    "Изучите базовые принципы world models, если работаете с робототехникой или планируете её внедрять.",
-    "Попробуйте применить идеи из интервью в небольших проектах с симуляторами роботов."
-   ],
-   "money": null,
-   "category": "Модели",
    "model": "openai/gpt-oss-120b"
   }
  ]
