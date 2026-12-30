@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-30T17:46:07Z",
+ "updated": "2026-12-30T23:45:23Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "22494c23da082e",
+   "date": "2026-12-30T22:47:28Z",
+   "addedAt": "2026-12-30T23:45:15Z",
+   "source": "BleepingComputer",
+   "sourceType": "media",
+   "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+   "title_en": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+   "summary_en": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+   "pending": false,
+   "title_ru": "NSA предупреждает о уязвимостях в популярных алгоритмах шифрования",
+   "simple": "Служба безопасности США заявила, что исследования в ИИ‑лабораториях выявили слабости в алгоритмах ECC, DSA и Diffie‑Hellman. Это может поставить под угрозу защиту веб‑трафика и удалённого доступа.",
+   "term": "ECC — эллиптическая кривая, используемая в криптографии для создания ключей, обеспечивающих безопасность соединений",
+   "use": [
+    "Проверьте, какие протоколы шифрования используют ваши сервисы и обновите их до более надёжных вариантов, если это возможно.",
+    "Следите за рекомендациями производителей программного обеспечения о переходе на новые алгоритмы.",
+    "Если вы разрабатываете приложения, рассмотрите возможность внедрения постквантовых методов шифрования."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "d790ec403df2c2",
    "date": "2026-12-30T15:27:00Z",
@@ -12862,28 +12884,6 @@
     "Обратите внимание на требования платформ к раскрытию использования ИИ в своих проектах.",
     "Если вы создаёте контент, учитывайте, что аудитория может проверять его на наличие ИИ‑генерации.",
     "При работе с ИИ‑инструментами фиксируйте, какие части создаёт модель, чтобы быть готовыми к проверкам."
-   ],
-   "money": null,
-   "category": "Регулирование",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "01fef3f40621eb",
-   "date": "2026-12-07T15:47:33Z",
-   "addedAt": "2026-12-08T05:09:24Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-   "title_en": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-   "summary_en": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-   "pending": false,
-   "title_ru": "OpenAI пытается отклонить иски по школьной стрельбе, суд отказал скрыть диалоги ChatGPT",
-   "simple": "OpenAI просит суд отклонить иски, связанные со школьной стрельбой, и не считает себя ответственной. Суд отклонил попытку компании скрыть фрагменты разговоров с ChatGPT от публичного доступа.",
-   "term": "ChatGPT — чат‑бот на основе большой языковой модели, генерирующий ответы на запросы пользователей.",
-   "use": [
-    "Следите за юридическими новостями о применении ИИ, чтобы понимать риски в своей работе.",
-    "Если вы используете ChatGPT в бизнесе, учитывайте, что диалоги могут стать публичными в судебных процессах.",
-    "Подготовьте политику конфиденциальности, учитывающую возможный доступ к перепискам с ИИ."
    ],
    "money": null,
    "category": "Регулирование",
