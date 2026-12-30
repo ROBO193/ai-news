@@ -1,7 +1,117 @@
 {
- "updated": "2026-12-29T20:51:52Z",
+ "updated": "2026-12-30T01:56:06Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "1651f3127d9765",
+   "date": "2026-12-30T01:28:11Z",
+   "addedAt": "2026-12-30T01:55:49Z",
+   "source": "Simon Willison",
+   "sourceType": "expert",
+   "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+   "title_en": "Jarvis",
+   "summary_en": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+   "pending": false,
+   "title_ru": "Голосовое управление 3D‑печатью через OpenAI",
+   "simple": "Автор использует технологию Skydive от OpenAI, чтобы голосом создавать 3D‑модели в Bambu Studio и отправлять их на принтер. Это напоминает работу Джарвиса из фильмов о Тони Старке.",
+   "term": "LLM — крупная языковая модель, способная генерировать текст и выполнять команды по запросу пользователя",
+   "use": [
+    "Попробуйте связать ваш 3D‑софт с голосовым помощником, чтобы ускорить прототипирование.",
+    "Экспериментируйте с описанием простых форм вслух, чтобы проверить точность модели.",
+    "Обратите внимание на качество микрофона и шумоподавление для стабильной работы."
+   ],
+   "money": null,
+   "category": "Агенты",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "01bbc1661e7537",
+   "date": "2026-12-30T01:19:23Z",
+   "addedAt": "2026-12-30T01:55:49Z",
+   "source": "Simon Willison",
+   "sourceType": "expert",
+   "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+   "title_en": "Quoting Amos Wenger",
+   "summary_en": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . — Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai",
+   "pending": false,
+   "title_ru": "Амос Вэнгер о переходе от ручного кодинга к AI‑помощи",
+   "simple": "В интервью Амос Вэнгер рассказывает, что раньше любил писать код вручную, а теперь использует AI‑ассистенты, чувствуя большую свободу действий. Он подчёркивает, что каждый выбирает свой путь в программировании.",
+   "term": "AI‑assisted programming — программирование с помощью искусственного интеллекта, который предлагает или генерирует код.",
+   "use": [
+    "Попробуйте интегрировать в ваш редактор кода AI‑помощник, чтобы ускорить рутинные задачи.",
+    "Сравните результаты ручного и AI‑генерируемого кода, чтобы понять сильные стороны каждого подхода.",
+    "Обучитесь формулировать запросы к модели, чтобы получать более точные предложения кода."
+   ],
+   "money": null,
+   "category": "Разработка",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "fe00794231f422",
+   "date": "2026-12-30T00:02:26Z",
+   "addedAt": "2026-12-30T01:55:49Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "title_en": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "summary_en": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+   "pending": false,
+   "title_ru": "Внутренний взгляд Meta на AI от главы AI‑подразделения",
+   "simple": "Внутренний доклад главы AI‑подразделения Meta раскрывает более мрачную картину развития искусственного интеллекта, чем публичные заявления компании. Это показывает разницу между публичным имиджем и реальными ожиданиями.",
+   "term": "AI‑chief — руководитель, отвечающий за стратегию и развитие искусственного интеллекта в компании.",
+   "use": [
+    "Следите за официальными заявлениями компаний и сравнивайте их с независимыми источниками, чтобы формировать более объективное представление.",
+    "Если вы работаете в сфере AI, учитывайте возможные внутренние риски и ограничения, о которых могут не говорить публично.",
+    "Обратите внимание на то, как компании позиционируют свои технологии в публичных и закрытых кругах."
+   ],
+   "money": null,
+   "category": "Регулирование",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "64ebc72ed8fedc",
+   "date": "2026-12-29T23:23:56Z",
+   "addedAt": "2026-12-30T01:55:49Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "title_en": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "summary_en": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+   "pending": false,
+   "title_ru": "Лучшие материалы 2026 года: AI, кибербезопасность и другие темы",
+   "simple": "TechCrunch опубликовал подборку самых интересных материалов 2026 года, среди которых статьи о кибербезопасности, искусственном интеллекте, электромобилях и климатических технологиях. Это полезный обзор для тех, кто хочет быть в курсе трендов.",
+   "term": "",
+   "use": [
+    "Подпишитесь на рассылку TechCrunch, чтобы регулярно получать подобные подборки.",
+    "Выберите одну из тем, например AI, и изучите связанные статьи для профессионального развития.",
+    "Сохраните ссылки на интересные материалы, чтобы вернуться к ним позже при работе над проектами."
+   ],
+   "money": null,
+   "category": "Применение",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "f8c877cc7fa48d",
+   "date": "2026-12-29T23:02:50Z",
+   "addedAt": "2026-12-30T01:55:49Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "title_en": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "summary_en": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
+   "pending": false,
+   "title_ru": "Глава AI Meta назвал людей «тупыми» и предсказал пост‑AI общество без работы",
+   "simple": "На закрытом мероприятии глава AI‑подразделения Meta, Александер Ванг, заявил, что искусственный интеллект скоро превзойдёт возможности людей, и предположил, что в будущем люди могут перестать работать. Его высказывания вызвали обсуждение в СМИ.",
+   "term": "post‑AI society — общество, в котором большинство задач выполняет искусственный интеллект, а роль человека меняется.",
+   "use": [
+    "Обдумайте, какие навыки могут оставаться востребованными в автоматизированном мире, например креативность и эмоциональный интеллект.",
+    "Следите за трендами в автоматизации, чтобы заранее адаптировать свою карьеру к меняющимся требованиям.",
+    "Если вы руководите командой, начните обсуждать стратегии переобучения сотрудников в контексте растущего AI."
+   ],
+   "money": null,
+   "category": "Исследования",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "9228559bb9654a",
    "date": "2026-12-29T20:15:00Z",
@@ -12772,116 +12882,6 @@
    ],
    "money": null,
    "category": "Агенты",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "c3e2f9fc7676d6",
-   "date": "2026-12-07T11:21:08Z",
-   "addedAt": "2026-12-07T15:40:56Z",
-   "source": "MIT Technology Review",
-   "sourceType": "media",
-   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-   "title_en": "OpenAI’s chief scientist: “We must establish a stopping point”",
-   "summary_en": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
-   "pending": false,
-   "title_ru": "Главный учёный OpenAI призывает установить пределы развития ИИ",
-   "simple": "Якоб Пачокки из OpenAI выразил опасения, что бесконтрольное развитие ИИ может привести к гонке вооружений и опасным системам. Он считает, что необходимо установить ограничения.",
-   "term": "",
-   "use": [
-    "Следите за публичными обсуждениями и рекомендациями по регулированию ИИ.",
-    "Учитывайте эти опасения при планировании проектов, связанных с ИИ, и внедряйте этические проверки.",
-    "Поддерживайте диалог в своей организации о возможных рисках ИИ."
-   ],
-   "money": null,
-   "category": "Регулирование",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "370e6ca039d198",
-   "date": "2026-12-07T07:03:41Z",
-   "addedAt": "2026-12-08T05:09:24Z",
-   "source": "Simon Willison",
-   "sourceType": "expert",
-   "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
-   "title_en": "datasette-llm 0.3a0",
-   "summary_en": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. #14 Today's advent calendar video includes a demo of this feature at 4m26s . It looks like this: Tags: llm , datasette",
-   "pending": false,
-   "title_ru": "datasette-llm 0.3a0: новые настройки моделей в Datasette",
-   "simple": "В новой версии datasette-llm добавлена возможность управлять, какие модели ИИ использовать и какие блокировать через веб‑интерфейс. Изменения сохраняются в базе данных и фиксируются в истории правок.",
-   "term": "LLM (Large Language Model) — крупная языковая модель, обученная на огромных объёмах текста и способная генерировать связные ответы.",
-   "use": [
-    "Попробуйте включить новую функцию в своём проекте, чтобы контролировать доступ к различным ИИ‑моделям.",
-    "Настройте разрешения для моделей, чтобы ограничить использование нежелательных или дорогих сервисов.",
-    "Отслеживайте историю изменений, чтобы видеть, кто и какие модели менял."
-   ],
-   "money": null,
-   "category": "Open source",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "21811669dfc5d2",
-   "date": "2026-12-07T05:33:18Z",
-   "addedAt": "2026-12-07T15:40:57Z",
-   "source": "Simon Willison",
-   "sourceType": "expert",
-   "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-   "title_en": "LLM UI Smells & How to Avoid Them",
-   "summary_en": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments : Monospace \"Eyebrows\" & Tactical Furniture - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section. Context Leakage in Copy & Headers where the model can't resist adding \"All files processed locally in your browser\" to any tool that…",
-   "pending": false,
-   "title_ru": "Типичные ошибки в интерфейсах, созданных LLM, и как их избежать",
-   "simple": "В статье собраны характерные «запахи» текста, генерируемого крупными языковыми моделями, и даны рекомендации, как их не допускать при дизайне UI. Примеры включают странные заголовки и утечки контекста.",
-   "term": "",
-   "use": [
-    "При использовании LLM для создания UI проверяйте текст на наличие странных заголовков и избыточных фраз.",
-    "Избегайте передачи в запросах лишних данных, чтобы не раскрывать конфиденциальную информацию.",
-    "Тестируйте полученный дизайн на реальных пользователях, чтобы убедиться в читаемости и логичности."
-   ],
-   "money": null,
-   "category": "Разработка",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "40bcf391c440e7",
-   "date": "2026-12-07T00:00:00Z",
-   "addedAt": "2026-12-07T15:40:56Z",
-   "source": "Hugging Face",
-   "sourceType": "company",
-   "url": "https://huggingface.co/blog/harness-adapters-for-all",
-   "title_en": "Harness Adapters for All, Now!",
-   "summary_en": "",
-   "pending": false,
-   "title_ru": "Адаптеры теперь доступны всем",
-   "simple": "Hugging Face выпустила открытый набор адаптеров, которые можно подключать к различным моделям. Это упрощает настройку ИИ под конкретные задачи без полного переобучения.",
-   "term": "Адаптер — небольшая доработka к модели, позволяющая быстро менять её поведение под новую задачу без полного переобучения.",
-   "use": [
-    "Попробуйте подключить готовый адаптер к своей модели, чтобы решить новую задачу быстрее.",
-    "Изучите документацию Hugging Face о том, как интегрировать адаптеры в ваш проект.",
-    "Обратите внимание на совместимость адаптера с выбранной моделью, чтобы избежать ошибок."
-   ],
-   "money": null,
-   "category": "Open source",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "f336363ab7e2cf",
-   "date": "2026-12-06T21:42:49Z",
-   "addedAt": "2026-12-06T21:56:47Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-   "title_en": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-   "summary_en": "Anything is recommending that its app-building customers migrate to rival Replit.",
-   "pending": false,
-   "title_ru": "Стартап Anything закрывает конструктор AI‑приложений",
-   "simple": "Компания Anything прекратила работу своего сервиса для создания AI‑приложений и советует клиентам перейти к конкуренту Replit. Это важно для тех, кто уже использует их платформу.",
-   "term": "AI‑конструктор — сервис, позволяющий без программирования собрать приложение на базе искусственного интеллекта",
-   "use": [
-    "Перейдите на Replit, чтобы сохранить уже созданные проекты.",
-    "Экспортируйте код и данные из Anything до закрытия сервиса.",
-    "Оцените, нужны ли вам функции AI‑конструктора дальше, или лучше перейти к самостоятельной разработке."
-   ],
-   "money": null,
-   "category": "Разработка",
    "model": "openai/gpt-oss-120b"
   }
  ]
