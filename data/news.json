@@ -1,7 +1,117 @@
 {
- "updated": "2026-12-30T09:31:08Z",
+ "updated": "2026-12-30T17:46:07Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "d790ec403df2c2",
+   "date": "2026-12-30T15:27:00Z",
+   "addedAt": "2026-12-30T17:45:49Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "title_en": "How to get the AI pop-ups in your Google Docs to go away",
+   "summary_en": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "pending": false,
+   "title_ru": "Как избавиться от всплывающих подсказок Gemini в Google Docs",
+   "simple": "Google Docs показывает навязчивые подсказки «write with Gemini». В статье объясняется, как их отключить, чтобы они не мешали работе.",
+   "term": "Gemini — AI‑модель от Google, предлагающая автодополнение текста.",
+   "use": [
+    "Откройте настройки Google Docs и найдите раздел «Помощник AI».",
+    "Выключите опцию «Показывать подсказки Gemini».",
+    "Перезапустите документ, чтобы изменения вступили в силу."
+   ],
+   "money": null,
+   "category": "Применение",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "cbb9f8e25f6fdb",
+   "date": "2026-12-30T14:28:47Z",
+   "addedAt": "2026-12-30T17:45:49Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "title_en": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "summary_en": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+   "pending": false,
+   "title_ru": "FBI расследует кражу кода моделей Gemini от Google",
+   "simple": "Хакеры получили доступ к коду двух новых моделей Gemini, и ФБР начала расследование. Google сотрудничает с агентством, чтобы понять, что именно было украдено.",
+   "term": "Код модели — программные файлы, описывающие архитектуру и параметры AI‑модели.",
+   "use": [
+    "Следите за официальными заявлениями Google о безопасности сервисов.",
+    "Если вы используете Gemini в проектах, проверьте, нет ли у вас уязвимостей в интеграции.",
+    "Обновляйте свои инструменты доступа к API согласно рекомендациям Google."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "03a6920f747cbb",
+   "date": "2026-12-30T12:44:22Z",
+   "addedAt": "2026-12-30T17:45:49Z",
+   "source": "Simon Willison",
+   "sourceType": "expert",
+   "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+   "title_en": "Quoting Helen Toner",
+   "summary_en": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms",
+   "pending": false,
+   "title_ru": "Эксперт требует ясности от Google по поводу кражи весов модели Gemini",
+   "simple": "Хелен Тонер требует от Google подтвердить, не украдены ли веса (параметры) модели Gemini, что стало бы первым случаем кражи таких данных у крупной AI‑компании.",
+   "term": "Веса модели — численные параметры, которые определяют поведение обученной нейросети.",
+   "use": [
+    "Подпишитесь на новости Google, чтобы узнать о дальнейших разъяснениях.",
+    "Если вы работаете с AI‑моделями, уточняйте у поставщиков статус их безопасности.",
+    "Следите за обсуждениями в профессиональных сообществах по этике AI."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "b0383381971fbc",
+   "date": "2026-12-30T11:00:48Z",
+   "addedAt": "2026-12-30T17:45:49Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "title_en": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "summary_en": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
+   "pending": false,
+   "title_ru": "Google убирает функцию Camera Coach из Pixel 10 и 11",
+   "simple": "Функция Camera Coach, помогающая делать лучшие снимки, будет автоматически удалена из приложений камеры на Pixel 10 и 11 к 31 января. Пользователи получат уведомление по электронной почте.",
+   "term": "Camera Coach — AI‑подсказка, предлагающая рекомендации по настройкам камеры в реальном времени.",
+   "use": [
+    "Проверьте свою почту на наличие письма от Google о предстоящем удалении функции.",
+    "Если вам нужны аналогичные подсказки, ищите сторонние приложения с AI‑помощью для фотографии.",
+    "Настройте камеру вручную, используя рекомендации из онлайн‑руководств."
+   ],
+   "money": null,
+   "category": "Применение",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "40943452b710c7",
+   "date": "2026-12-30T11:00:00Z",
+   "addedAt": "2026-12-30T17:45:49Z",
+   "source": "Wired",
+   "sourceType": "media",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+   "title_en": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+   "summary_en": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+   "pending": false,
+   "title_ru": "AI‑агенты угрожают онлайн‑приватности новыми способами",
+   "simple": "AI‑агенты могут собирать и использовать личные данные гораздо глубже, чем традиционная таргетированная реклама, создавая новые риски для конфиденциальности пользователей.",
+   "term": "AI‑агент — программный помощник, способный выполнять задачи по запросу, используя искусственный интеллект.",
+   "use": [
+    "Ограничьте доступ AI‑ассистентов к личным данным в настройках приложений.",
+    "Регулярно проверяйте политику конфиденциальности сервисов, которые используют AI‑агентов.",
+    "Используйте менеджеры паролей и двухфакторную аутентификацию для защиты аккаунтов."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "6ba2069a85ca3c",
    "date": "2026-12-30T06:30:40Z",
@@ -500,6 +610,28 @@
    ],
    "money": null,
    "category": "Рынки и экономика",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "14b2d5809146ca",
+   "date": "2026-12-28T19:59:20Z",
+   "addedAt": "2026-12-30T17:45:49Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "title_en": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "summary_en": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
+   "pending": false,
+   "title_ru": "Nvidia может оставить в беде компании‑поставщики AI‑вычислений",
+   "simple": "Nvidia инвестировала в компании, предоставляющие облачные вычисления для AI, но теперь может сократить поддержку, что создаст неопределённость для их клиентов к 2027 году.",
+   "term": "Neoclouds — компании, арендующие GPU‑чипы Nvidia и предоставляющие их в аренду для обучения и запуска AI‑моделей.",
+   "use": [
+    "Следите за новостями Nvidia о изменениях в партнёрской программе.",
+    "Если вы планируете запускать AI‑модели, рассматривайте альтернативные облачные провайдеры.",
+    "Подготовьте план миграции workloads на другие платформы в случае изменения условий."
+   ],
+   "money": null,
+   "category": "Железо",
    "model": "openai/gpt-oss-120b"
   },
   {
@@ -1409,6 +1541,28 @@
    ],
    "money": null,
    "category": "Регулирование",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "8914a7e818718d",
+   "date": "2026-12-23T19:09:02Z",
+   "addedAt": "2026-12-30T17:45:49Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "title_en": "The year AI hacked it all",
+   "summary_en": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]",
+   "pending": false,
+   "title_ru": "2026 год: массовые сбои в безопасности ИИ и попытки их остановить",
+   "simple": "В 2026‑м году произошёл ряд крупных инцидентов, связанных с уязвимостями ИИ‑систем, о чём сообщали новости почти каждый месяц. Это показывает, насколько важна защита ИИ от атак и ошибок.",
+   "term": "AI‑security — меры и технологии, направленные на защиту систем искусственного интеллекта от злоупотреблений и уязвимостей.",
+   "use": [
+    "Следите за обновлениями безопасности в используемых ИИ‑продуктах.",
+    "Проводите регулярный аудит моделей и их данных на предмет уязвимостей.",
+    "Обучайте сотрудников основам безопасного использования ИИ."
+   ],
+   "money": null,
+   "category": "Безопасность",
    "model": "openai/gpt-oss-120b"
   },
   {
@@ -12733,155 +12887,6 @@
    ],
    "money": null,
    "category": "Регулирование",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "4a0dc53e3d17e7",
-   "date": "2026-12-07T14:37:44Z",
-   "addedAt": "2026-12-07T15:40:56Z",
-   "source": "Help Net Security",
-   "sourceType": "media",
-   "url": "https://www.helpnetsecurity.com/2026/12/07/opal-security-runtime-agent-steering/",
-   "title_en": "Opal Zero adds a kill switch to pause AI agents across the organization",
-   "summary_en": "Opal Security has launched Runtime Agent Steering in Opal Zero, extending its AI agent governance to the moment an agent acts. Opal Zero already discovers agents, links them to owners and governs their access on a just-in-time basis. The new feature evaluates each tool call before it runs, using context about the agent, its owner and the organization to allow the call, block it or redirect the agent to an approved path. The launch is … More → The post Opal Zero adds a kill switch to pause AI agents across the organization appeared first on Help Net Security .",
-   "pending": false,
-   "title_ru": "Opal Zero добавил кнопку остановки для AI‑агентов",
-   "simple": "Opal Zero теперь может проверять каждый вызов инструмента AI‑агента и при необходимости блокировать его. Это помогает компаниям контролировать действия ИИ в реальном времени.",
-   "term": "Kill switch — механизм, позволяющий мгновенно остановить работу программы или агента.",
-   "use": [
-    "Проверьте, есть ли в вашей компании инструменты, которые автоматически вызывают внешние сервисы, и настройте их на проверку через Opal Zero.",
-    "Обучите сотрудников, как реагировать на блокировку AI‑агента, чтобы быстро переключаться на альтернативные процессы."
-   ],
-   "money": null,
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "5457142399e32e",
-   "date": "2026-12-07T14:27:44Z",
-   "addedAt": "2026-12-07T15:40:56Z",
-   "source": "Ars Technica",
-   "sourceType": "media",
-   "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
-   "title_en": "Tidal is getting rid of 29 million AI songs nobody asked for",
-   "summary_en": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
-   "pending": false,
-   "title_ru": "Tidal удалит 29 млн ненужных AI‑песен",
-   "simple": "На Tidal ежедневно появляется около 85 000 AI‑песен, но 96 % из них никто не слушает. Сервис планирует избавиться от миллионов таких треков.",
-   "term": "",
-   "use": [
-    "Если вы создаёте AI‑музыку, ориентируйтесь на качество и уникальность, а не на количество выпусков.",
-    "Следите за тем, какие треки действительно находят аудиторию, и фокусируйтесь на их продвижении."
-   ],
-   "money": null,
-   "category": "Применение",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "8ba0fb1fbc4df0",
-   "date": "2026-12-07T14:27:32Z",
-   "addedAt": "2026-12-07T15:40:56Z",
-   "source": "Help Net Security",
-   "sourceType": "media",
-   "url": "https://www.helpnetsecurity.com/2026/12/07/saviynt-agent-identity-authority/",
-   "title_en": "Saviynt brings AI agent authorization to existing enterprise gateways",
-   "summary_en": "Saviynt has announced the general availability of Agent Identity Authority, an identity provider (IDP) purpose-built for AI agents and non-human identities, within Saviynt Zuma. Unlike traditional IDPs that are designed to authenticate human identities, Agent Identity Authority establishes verifiable identities for AI agents, connects their actions to the humans or systems authorizing them, and preserves that delegated authority as tasks move across multiple agents and systems. Securing AI agents requires more than authentication The identity … More → The post Saviynt brings AI agent authorization to existing enterprise gateways appeared first on Help Net Security .",
-   "pending": false,
-   "title_ru": "Saviynt запустил идентификацию AI‑агентов в корпоративных шлюзах",
-   "simple": "Saviynt представил Agent Identity Authority — систему, которая даёт AI‑агентам проверяемую личность и связывает их действия с людьми, их уполномочившими.",
-   "term": "IDP (Identity Provider) — сервис, который подтверждает личность пользователя или устройства в системе.",
-   "use": [
-    "Если вы отвечаете за безопасность ИТ, изучите возможности Agent Identity Authority для контроля доступа AI‑агентов.",
-    "Внедрите процесс привязки действий AI‑агентов к конкретным сотрудникам для лучшего аудита."
-   ],
-   "money": null,
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "1a6a1ce0f9429f",
-   "date": "2026-12-07T14:15:17Z",
-   "addedAt": "2026-12-07T15:40:56Z",
-   "source": "Help Net Security",
-   "sourceType": "media",
-   "url": "https://www.helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations/",
-   "title_en": "Netwrix 1Secure maps the identities and credentials behind AI agents",
-   "summary_en": "Netwrix has announced it is extending Netwrix 1Secure with innovations to secure agentic AI. Using the new capabilities, now in beta, organizations can discover AI agents across their environments, identify ownership gaps, and see the sensitive data each agent can access. AI agents are already operating outside the view of IT and security teams, often with access to sensitive data. In Netwrix’s 2026 Data and Identity Security Report, 76% of organizations said they don’t fully … More → The post Netwrix 1Secure maps the identities and credentials behind AI agents appeared first on Help Net Security .",
-   "pending": false,
-   "title_ru": "Netwrix 1Secure теперь показывает, кто стоит за AI‑агентами",
-   "simple": "Netwrix 1Secure в бета‑версии позволяет находить AI‑агентов, видеть их владельцев и какие данные они могут использовать, что помогает закрыть слепые зоны безопасности.",
-   "term": "",
-   "use": [
-    "Запустите сканирование своей инфраструктуры с помощью Netwrix 1Secure, чтобы выявить неизвестные AI‑агенты.",
-    "Обновите политики доступа, ограничив права AI‑агентов к чувствительным данным, если они не нужны."
-   ],
-   "money": null,
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "db6646c43b5937",
-   "date": "2026-12-07T14:00:00Z",
-   "addedAt": "2026-12-07T15:40:56Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-   "title_en": "Cohere updates its open-source transcription model, launches a nano version",
-   "summary_en": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
-   "pending": false,
-   "title_ru": "Cohere выпустил облегчённую модель транскрипции с очисткой речи",
-   "simple": "Cohere обновила свою откры‑сурсную модель транскрипции, добавив режим очистки речи, удобный для диктовки.",
-   "term": "",
-   "use": [
-    "Попробуйте использовать новую модель Cohere для автоматической записи встреч и последующего редактирования текста.",
-    "Если вы разрабатываете приложения с голосовым вводом, интегрируйте режим очистки речи для повышения точности распознавания."
-   ],
-   "money": null,
-   "category": "Open source",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "4adff231db0e3c",
-   "date": "2026-12-07T13:06:01Z",
-   "addedAt": "2026-12-07T15:40:56Z",
-   "source": "Help Net Security",
-   "sourceType": "media",
-   "url": "https://www.helpnetsecurity.com/2026/12/07/google-token-misuse-detector-tool/",
-   "title_en": "Google previews a tool to catch AI assistants running up your bills",
-   "summary_en": "Google has added a tool to help businesses spot when AI assistants are generating unnecessary text that could drive up costs. The Token Misuse detector is enabled by default in the private preview of Agent Anomaly Detection on the Gemini Enterprise Agent Platform. It’s available to teams using version 2.1.0 or later of Google’s Agent Development Kit (ADK). How AI usage can go to waste AI providers often charge by the token, a small piece … More → The post Google previews a tool to catch AI assistants running up your bills appeared first on Help Net Security .",
-   "pending": false,
-   "title_ru": "Google представил инструмент для контроля расходов ИИ‑ассистентов",
-   "simple": "Google добавил в свой сервис Gemini Enterprise Agent Platform детектор ненужных запросов от ИИ‑ассистентов. Он помогает компаниям видеть, когда генерация текста приводит к лишним затратам.",
-   "term": "Token Misuse detector — система, которая обнаруживает запросы к ИИ, создающие лишние токены и тем самым увеличивающие стоимость.",
-   "use": [
-    "Проверьте, включён ли детектор в используемой версии ADK.",
-    "Настройте оповещения о подозрительных запросах от ИИ‑ассистентов.",
-    "Оптимизируйте запросы к ИИ, убирая лишние детали, чтобы снизить токен‑расходы."
-   ],
-   "money": null,
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "713b61aeaf8082",
-   "date": "2026-12-07T13:00:00Z",
-   "addedAt": "2026-12-07T15:40:56Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-   "title_en": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
-   "summary_en": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-   "pending": false,
-   "title_ru": "QIZ Security привлекла 19 млн $ для улучшения шифрования",
-   "simple": "Компания QIZ Security собрала серию инвестиций, чтобы развивать технологии шифрования, которые часто остаются незамеченными в кибербезопасности.",
-   "term": "",
-   "use": [
-    "Следите за новыми решениями QIZ Security в области шифрования при выборе защиты данных.",
-    "Оцените, насколько текущие методы шифрования в вашем проекте соответствуют современным требованиям.",
-    "Подумайте о внедрении их решений, если они станут доступны для малого бизнеса."
-   ],
-   "money": null,
-   "category": "Безопасность",
    "model": "openai/gpt-oss-120b"
   }
  ]
