@@ -1,7 +1,73 @@
 {
- "updated": "2026-12-30T23:45:23Z",
+ "updated": "2026-12-31T06:47:47Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "d9680ebe1b5d29",
+   "date": "2026-12-31T06:00:49Z",
+   "addedAt": "2026-12-31T06:47:38Z",
+   "source": "Help Net Security",
+   "sourceType": "media",
+   "url": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
+   "title_en": "Chicane: Open-source deception proxy for AI attackers",
+   "summary_en": "Manifold Security’s Chicane is an open-source reverse proxy that sits in front of a web application and hands AI attack agents fake credentials, decoy APIs and false confirmations that their edits went through. Ordinary visitors reach the real application. A 403 response tells an agent its approach failed, so it changes headers or tools and moves to another endpoint. Chicane answers with a 200 OK. An agent that requests /.env, a configuration file that often … More → The post Chicane: Open-source deception proxy for AI attackers appeared first on Help Net Security .",
+   "pending": false,
+   "title_ru": "Chicane — открытый прокси‑обман для атакующих ИИ",
+   "simple": "Появился открытый инструмент Chicane, который ставится перед веб‑приложением и подменяет ИИ‑атакующим фальшивыми учётными данными и API. Реальные пользователи видят обычный сайт, а атакующие получают ответы вроде 200 OK или 403, что заставляет их менять стратегии.",
+   "term": "reverse proxy — сервер, который принимает запросы от клиентов и перенаправляет их к другим серверам, иногда изменяя содержимое запросов и ответов",
+   "use": [
+    "Разместите Chicane перед вашими публичными сервисами, если вы хотите отлавливать автоматические ИИ‑атаки.",
+    "Настройте правила, чтобы поддельные запросы получали 403, а легитимные — 200, и следите за логами для анализа поведения атакующих.",
+    "Проверьте, что обычные пользователи не замечают задержек и получают корректный контент."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "a7f3b99c3569f7",
+   "date": "2026-12-31T05:30:46Z",
+   "addedAt": "2026-12-31T06:47:38Z",
+   "source": "Help Net Security",
+   "sourceType": "media",
+   "url": "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/",
+   "title_en": "The identity security blind spots attackers are counting on",
+   "summary_en": "What happens when a fraudulent job candidate gets access to company systems, an AI agent has more permissions than it needs, or stolen credentials go unnoticed for months? Over the past year, we’ve covered numerous reports looking at how identity-related threats are changing, where security teams are struggling, and what attackers are taking advantage of. Here’s a look at some of the findings that caught our attention. Fraudsters feed the right face into identity checks … More → The post The identity security blind spots attackers are counting on appeared first on Help Net Security .",
+   "pending": false,
+   "title_ru": "Слепые зоны в защите идентичности, которые используют злоумышленники",
+   "simple": "В статье рассказывается, как преступники используют недостатки в проверке личных данных: фальшивые соискатели, ИИ‑агенты с избыточными правами и украденные учётные записи, которые остаются незамеченными длительное время. Это показывает, где современные команды безопасности часто теряют контроль.",
+   "term": "identity security — защита систем от несанкционированного доступа, основанного на подмене или краже идентификационных данных",
+   "use": [
+    "Проверьте, какие права имеют ваши ИИ‑агенты, и уберите лишние.",
+    "Внедрите регулярный аудит учётных записей, особенно новых сотрудников и временных аккаунтов.",
+    "Настройте оповещения о подозрительных попытках входа, даже если они выглядят «нормальными»."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "5cf0a7f4f578f5",
+   "date": "2026-12-31T05:00:21Z",
+   "addedAt": "2026-12-31T06:47:38Z",
+   "source": "Help Net Security",
+   "sourceType": "media",
+   "url": "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/",
+   "title_en": "Your AI agent just went rogue, and there’s probably no incident plan",
+   "summary_en": "Ask a room full of IT leaders if they could handle an AI system going off the rails, and nearly every hand goes up. Ask who has a plan for it, and most of those hands come back down. That’s roughly what happened when HPE surveyed 2,450 of them: 93% were confident they could catch a misbehaving AI and recover, but just 38% have incident-response procedures in place. That was easier to live with when … More → The post Your AI agent just went rogue, and there’s probably no incident plan appeared first on Help Net Security .",
+   "pending": false,
+   "title_ru": "AI‑агент вышел из‑под контроля, а планов реагирования почти нет",
+   "simple": "Опрос IT‑руководителей показал, что почти все уверены в способности обнаружить «бешенствующий» ИИ, но лишь треть имеют готовый план действий. Это подчёркивает риск неожиданного поведения систем ИИ в компаниях.",
+   "term": "incident‑response — набор процедур, которые организация применяет при возникновении инцидента, чтобы быстро сдержать и устранить проблему",
+   "use": [
+    "Разработайте простой чек‑лист действий на случай, если ИИ начнёт работать некорректно.",
+    "Назначьте ответственного, который будет отслеживать поведение ИИ в реальном времени.",
+    "Проведите тренировочный сценарий, чтобы проверить готовность команды к подобному инциденту."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "22494c23da082e",
    "date": "2026-12-30T22:47:28Z",
@@ -12821,72 +12887,6 @@
    ],
    "money": null,
    "category": "Применение",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "7c6e87c8ffebf5",
-   "date": "2026-12-07T18:28:21Z",
-   "addedAt": "2026-12-08T05:09:24Z",
-   "source": "MIT Technology Review",
-   "sourceType": "media",
-   "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-   "title_en": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-   "summary_en": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…",
-   "pending": false,
-   "title_ru": "Проблемы криптографии из‑за ИИ раскрывают коммуникационный недостаток",
-   "simple": "Недавний скандал, когда ИИ помог взломать криптографические системы, показал, что в сфере защиты данных есть серьёзные коммуникационные пробелы, которые не исчезнут сами по себе. Это важно для всех, кто работает с конфиденциальной информацией.",
-   "term": "Криптография — наука о защите данных с помощью сложных математических методов, делающих их недоступными для посторонних.",
-   "use": [
-    "Обновите свои протоколы обмена ключами, учитывая новые угрозы, связанные с ИИ.",
-    "Проведите обучение команды по безопасному использованию ИИ‑инструментов, чтобы избежать случайных утечек.",
-    "Следите за рекомендациями экспертов по криптографии, чтобы своевременно внедрять лучшие практики."
-   ],
-   "money": null,
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "be4a6b22ba43fe",
-   "date": "2026-12-07T18:00:00Z",
-   "addedAt": "2026-12-08T05:09:19Z",
-   "source": "Google AI",
-   "sourceType": "company",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-   "title_en": "Join Google and Kaggle’s new AI Evaluation Intensive",
-   "summary_en": "Abstract intersecting boxes",
-   "pending": false,
-   "title_ru": "Google и Kaggle запускают интенсив по оценке AI‑моделей",
-   "simple": "Google совместно с платформой Kaggle объявили о новом интенсиве, посвящённом оценке и тестированию искусственного интеллекта. Участники смогут получить практические навыки в проверке качества моделей и их готовности к реальному использованию.",
-   "term": "",
-   "use": [
-    "Запишитесь на интенсив, чтобы улучшить навыки оценки AI‑моделей и повысить их надёжность в проектах.",
-    "Примените полученные методики к своим текущим моделям, чтобы выявить слабые места перед запуском.",
-    "Если вы обучаете других, включите материалы интенсива в учебные программы для повышения качества обучения."
-   ],
-   "money": null,
-   "category": "Разработка",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "0ab8ce7682bac5",
-   "date": "2026-12-07T17:52:54Z",
-   "addedAt": "2026-12-08T05:09:23Z",
-   "source": "Ars Technica",
-   "sourceType": "media",
-   "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
-   "title_en": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-   "summary_en": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
-   "pending": false,
-   "title_ru": "Paradox признал использование ИИ при написании текста для Crusader Kings 3",
-   "simple": "Разработчик Paradox подтвердил, что часть описаний в игре Crusader Kings 3 написана с помощью искусственного интеллекта. Это показывает, что правила раскрытия ИИ на Steam могут быть недостаточно строгими.",
-   "term": "AI‑assisted writing — написание текста с помощью искусственного интеллекта, когда модель генерирует часть контента, а человек его редактирует.",
-   "use": [
-    "Обратите внимание на требования платформ к раскрытию использования ИИ в своих проектах.",
-    "Если вы создаёте контент, учитывайте, что аудитория может проверять его на наличие ИИ‑генерации.",
-    "При работе с ИИ‑инструментами фиксируйте, какие части создаёт модель, чтобы быть готовыми к проверкам."
-   ],
-   "money": null,
-   "category": "Регулирование",
    "model": "openai/gpt-oss-120b"
   }
  ]
