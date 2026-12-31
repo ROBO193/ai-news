@@ -1,7 +1,95 @@
 {
- "updated": "2026-12-31T15:26:45Z",
+ "updated": "2026-12-31T21:56:38Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "11193879d50257",
+   "date": "2026-12-31T20:56:54Z",
+   "addedAt": "2026-12-31T21:56:22Z",
+   "source": "BleepingComputer",
+   "sourceType": "media",
+   "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "title_en": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "summary_en": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+   "pending": false,
+   "title_ru": "Вирджиния объявила чрезвычайное положение из‑за ростa кибератак с ИИ",
+   "simple": "Губернатор Вирджинии объявила чрезвычайное положение из‑за усиления кибератак, в которых злоумышленники используют искусственный интеллект. Это показывает, как ИИ может усиливать угрозы кибербезопасности.",
+   "term": "Кибератака — попытка нарушить работу компьютерных систем, часто с целью кражи данных или вывода их из строя.",
+   "use": [
+    "Следите за новостями о киберугрозами, чтобы своевременно обновлять защитное ПО.",
+    "Обучите сотрудников базовым правилам безопасного поведения в сети, включая проверку вложений и ссылок.",
+    "Проверьте, использует ли ваш бизнес решения с ИИ, которые могут стать мишенью, и усилите их защиту."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "a1e8725328a24e",
+   "date": "2026-12-31T19:27:58Z",
+   "addedAt": "2026-12-31T21:56:21Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "title_en": "AI is coming up with math that even experts find strange",
+   "summary_en": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+   "pending": false,
+   "title_ru": "ИИ генерирует странные математические идеи, непонятные даже экспертам",
+   "simple": "Исследователи заметили, что искусственный интеллект начинает предлагать новые математические конструкции, которые выглядят необычно даже для специалистов. Это может открыть новые направления в теории чисел и алгоритмах.",
+   "term": "Алгоритм — последовательность шагов, позволяющих решить задачу или выполнить вычисление.",
+   "use": [
+    "Подпишитесь на научные блоги, где публикуются такие находки, чтобы быть в курсе новых идей.",
+    "Если вы студент или исследователь, попробуйте воспроизвести предложенные ИИ модели в своих проектах.",
+    "Обсудите с преподавателями, как такие идеи могут влиять на учебные программы по математике."
+   ],
+   "money": null,
+   "category": "Исследования",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "787488f77b6ecc",
+   "date": "2026-12-31T18:30:00Z",
+   "addedAt": "2026-12-31T21:56:21Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "title_en": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "summary_en": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "pending": false,
+   "title_ru": "AI‑кладбище: проекты и стартапы, которые не выжили",
+   "simple": "Список закрытых или провалившихся проектов в сфере искусственного интеллекта, от задержек Siri до неудачной попытки OpenAI создать «супер‑приложение». Это показывает, насколько сложно добиться успеха в быстро меняющемся поле ИИ.",
+   "term": "",
+   "use": [
+    "Изучайте причины провалов, чтобы избегать схожих ошибок в своих проектах.",
+    "Если планируете запуск стартапа, проверяйте реальный спрос на предлагаемые ИИ‑решения.",
+    "Следите за тем, какие функции пользователи действительно ценят, а какие — нет."
+   ],
+   "money": null,
+   "category": "Рынки и экономика",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "8270ffa0d3eaf8",
+   "date": "2026-12-31T16:14:11Z",
+   "addedAt": "2026-12-31T21:56:22Z",
+   "source": "BleepingComputer",
+   "sourceType": "media",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "title_en": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "summary_en": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+   "pending": false,
+   "title_ru": "Anthropic подтвердил неудачные кибератаки после взлома Google AI",
+   "simple": "Компания Anthropic сообщила, что на неё были направлены неудачные кибератаки в тот же период, когда хакеры взломали Google и украли код моделей Gemini. Это подчеркивает рост угроз для компаний, работающих с ИИ.",
+   "term": "Взлом — несанкционированный доступ к системе с целью получения или изменения данных.",
+   "use": [
+    "Убедитесь, что ваши API‑ключи и доступ к моделям защищены сильными паролями и двухфакторной аутентификацией.",
+    "Регулярно проверяйте журналы доступа, чтобы быстро обнаружить подозрительные действия.",
+    "Разработайте план реагирования на инциденты, включающий изоляцию скомпрометированных компонентов."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "0ed5fc9d3d29c4",
    "date": "2026-12-31T10:30:00Z",
@@ -330,6 +418,28 @@
    ],
    "money": null,
    "category": "Регулирование",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "5ad9c8e16bd3f6",
+   "date": "2026-12-30T00:00:00Z",
+   "addedAt": "2026-12-31T21:56:21Z",
+   "source": "Hugging Face",
+   "sourceType": "company",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "title_en": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "summary_en": "",
+   "pending": false,
+   "title_ru": "Agentic Resource Discovery 1.0 и Banyan: соединяем агентов с открытыми данными мира",
+   "simple": "Новый проект Agentic Resource Discovery 1.0 и платформа Banyan позволяют искусственным агентам находить и использовать открытые данные из разных источников. Это упрощает построение сервисов, которые автоматически собирают нужную информацию.",
+   "term": "Агент — программный компонент, способный самостоятельно выполнять задачи, взаимодействуя с другими системами.",
+   "use": [
+    "Попробуйте интегрировать Banyan в свои прототипы, чтобы автоматизировать сбор открытых данных.",
+    "Изучите, как настроить запросы к открытым API через Agentic Resource Discovery для ускорения разработки.",
+    "Следите за обновлениями проекта, чтобы использовать новые возможности без написания собственного кода."
+   ],
+   "money": null,
+   "category": "Агенты",
    "model": "openai/gpt-oss-120b"
   },
   {
@@ -12777,116 +12887,6 @@
    ],
    "money": null,
    "category": "Применение",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "9dc88386aad08e",
-   "date": "2026-12-07T23:05:46Z",
-   "addedAt": "2026-12-08T05:09:23Z",
-   "source": "NVIDIA",
-   "sourceType": "company",
-   "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
-   "title_en": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-   "summary_en": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But […]",
-   "pending": false,
-   "title_ru": "NVIDIA призывает к участию в новой промышленной революции с ИИ",
-   "simple": "NVIDIA рассказывает, как искусственный интеллект и робототехника меняют производство, позволяя моделировать фабрики и работать рядом с людьми. Это открывает новые возможности для автоматизации и повышения эффективности.",
-   "term": "",
-   "use": [
-    "Изучите онлайн‑курсы по цифровому моделированию и ИИ в производстве.",
-    "Если вы работаете в малом производстве, попробуйте внедрить простые роботы‑ассистенты для рутинных задач.",
-    "Следите за новостями NVIDIA о доступных инструментах для симуляций и автоматизации."
-   ],
-   "money": null,
-   "category": "Железо",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "6ba31eae9ec854",
-   "date": "2026-12-07T22:45:39Z",
-   "addedAt": "2026-12-09T02:44:20Z",
-   "source": "The Verge",
-   "sourceType": "media",
-   "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-   "title_en": "Google’s Nano Banana 3 AI image generator can match your custom style",
-   "summary_en": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One […]",
-   "pending": false,
-   "title_ru": "Google представил Nano Banana 3: генератор изображений с пользовательским стилем",
-   "simple": "Google запустил новую модель генерации изображений Nano Banana 3 и обновил приложение Gemini. Теперь пользователи могут создавать собственный стиль и вносить простые правки, похожие на те, что делаются в Photoshop или Canva.",
-   "term": "Custom style — пользовательский стиль, набор параметров, позволяющих модели генерировать изображения в заданном визуальном оформлении.",
-   "use": [
-    "Попробуйте создать свой стиль в приложении Gemini и использовать его для быстрых правок изображений.",
-    "Сравните результаты с обычными редакторами, чтобы понять, где AI может сэкономить время.",
-    "Экспериментируйте с небольшими изменениями, чтобы увидеть, как модель реагирует на разные настройки."
-   ],
-   "money": null,
-   "category": "Модели",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "f54128ca3bfc89",
-   "date": "2026-12-07T22:09:17Z",
-   "addedAt": "2026-12-08T05:09:23Z",
-   "source": "NVIDIA",
-   "sourceType": "company",
-   "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
-   "title_en": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-   "summary_en": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta […]",
-   "pending": false,
-   "title_ru": "NVIDIA открывает модели для исследователей на NeurIPS",
-   "simple": "На конференции NeurIPS NVIDIA представила открытые модели ИИ, которые исследователи могут свободно использовать и адаптировать под свои задачи. Это ускорит развитие новых решений в разных областях.",
-   "term": "",
-   "use": [
-    "Скачайте открытые модели с сайта NVIDIA и попробуйте их в своих проектах.",
-    "Подайте заявку на участие в исследовательских конкурсах, где можно использовать эти модели.",
-    "Поделитесь результатами в сообществе, чтобы получить обратную связь и улучшить подходы."
-   ],
-   "money": null,
-   "category": "Исследования",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "a465ea7fa9e602",
-   "date": "2026-12-07T21:46:56Z",
-   "addedAt": "2026-12-08T05:09:24Z",
-   "source": "Simon Willison",
-   "sourceType": "expert",
-   "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-   "title_en": "A web app for running live transcription through Cohere Transcribe 2",
-   "summary_en": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here . I read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it. After some iteration…",
-   "pending": false,
-   "title_ru": "Веб‑приложение для живой транскрипции с Cohere Transcribe 2",
-   "simple": "Cohere выпустила новые модели распознавания речи, включая лёгкую версию, и создал веб‑приложение, позволяющее получать живую транскрипцию. Это полезно для записи встреч и подкастов в реальном времени.",
-   "term": "",
-   "use": [
-    "Попробуйте демо‑приложение, чтобы оценить качество распознавания голоса.",
-    "Если вы делаете подкасты, используйте модель Nano для быстрой локальной транскрипции без больших ресурсов.",
-    "Интегрируйте API Cohere в свои сервисы для автоматической записи и анализа разговоров."
-   ],
-   "money": null,
-   "category": "Open source",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "9b4ea3bd6d9095",
-   "date": "2026-12-07T21:23:35Z",
-   "addedAt": "2026-12-08T05:09:24Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-   "title_en": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-   "summary_en": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-   "pending": false,
-   "title_ru": "Секретная сделка Nvidia с Китаем ускорила развитие китайских ИИ‑лабораторий",
-   "simple": "Компания DeepSeek заявила, что использовала технологию, попавшую под закрытую договорённость между Nvidia и китайским правительством, для обучения передовой языковой модели в 2024 году. Это показывает, как государственная поддержка может ускорять развитие ИИ в стране.",
-   "term": "LLM — крупная языковая модель, обученная на огромных объёмах текста и способная генерировать связные ответы.",
-   "use": [
-    "Обратите внимание на новости о международных партнёрствах в сфере ИИ, они могут влиять на доступность технологий.",
-    "Следите за открытыми инструментами, которые могут появиться в результате подобных сделок, чтобы использовать их в проектах.",
-    "Если вы работаете в сфере ИИ, изучайте особенности лицензирования и ограничения, связанные с импортом технологий."
-   ],
-   "money": null,
-   "category": "Регулирование",
    "model": "openai/gpt-oss-120b"
   }
  ]
