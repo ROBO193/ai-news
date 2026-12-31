@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-31T06:47:47Z",
+ "updated": "2026-12-31T15:26:45Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "0ed5fc9d3d29c4",
+   "date": "2026-12-31T10:30:00Z",
+   "addedAt": "2026-12-31T15:26:36Z",
+   "source": "Wired",
+   "sourceType": "media",
+   "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+   "title_en": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+   "summary_en": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+   "pending": false,
+   "title_ru": "Что пациенты должны знать об ИИ‑сокращателях в медицине",
+   "simple": "ИИ будет записывать и транскрибировать ваши визиты к врачу. Это может ускорить работу, но есть вопросы о конфиденциальности и ваших правах.",
+   "term": "ИИ‑сокращатель — система, которая автоматически преобразует разговорную речь врача в текстовую запись.",
+   "use": [
+    "Обратите внимание, что запись может сохраняться в электронных медкартах, спросите врача о доступе к этим данным.",
+    "Если вы пациент, уточните, как будет использоваться ваш голос и кто имеет к нему доступ.",
+    "При необходимости, попросите копию транскрипции для личных записей."
+   ],
+   "money": null,
+   "category": "Применение",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "d9680ebe1b5d29",
    "date": "2026-12-31T06:00:49Z",
@@ -786,6 +808,28 @@
    ],
    "money": null,
    "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "c6effd7a310eec",
+   "date": "2026-12-28T15:41:27Z",
+   "addedAt": "2026-12-31T15:26:36Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "title_en": "2026’s biggest power play",
+   "summary_en": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
+   "pending": false,
+   "title_ru": "Meta построит AI‑центр в Луизиане, требующий в три раза больше электроэнергии, чем Новый Орлеан",
+   "simple": "Meta открывает дата‑центр для ИИ в Луизиане, который будет потреблять огромные объёмы электроэнергии, и планирует построить новые газовые электростанции. Это показывает растущий спрос на вычислительные мощности для ИИ.",
+   "term": "Дата‑центр — крупный объект, где размещаются серверы для обработки и хранения данных, в том числе ИИ‑моделей.",
+   "use": [
+    "Следите за локальными инициативами по энергоэффективности, если ваш бизнес зависит от ИИ‑вычислений.",
+    "Если вы специалист по ИТ‑инфраструктуре, изучите требования к охлаждению и энергопотреблению крупных ИИ‑центров.",
+    "При планировании проектов с ИИ учитывайте возможные ограничения в энергоснабжении."
+   ],
+   "money": null,
+   "category": "Железо",
    "model": "openai/gpt-oss-120b"
   },
   {
@@ -12843,50 +12887,6 @@
    ],
    "money": null,
    "category": "Регулирование",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "3f1b15fb070afa",
-   "date": "2026-12-07T20:41:43Z",
-   "addedAt": "2026-12-08T05:09:23Z",
-   "source": "The Verge",
-   "sourceType": "media",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-   "title_en": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-   "summary_en": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]",
-   "pending": false,
-   "title_ru": "Nvidia, Microsoft и OpenAI объединяются для связи AI‑агентов",
-   "simple": "OpenAI, Nvidia, Microsoft и Notion поддержали инициативу по созданию стандарта «Interoperable Context», позволяющего AI‑агентам обмениваться навыками, плагинами и инструкциями между разными платформами. Это может упростить интеграцию разных сервисов и расширить возможности ИИ‑помощников.",
-   "term": "Interoperable Context — набор правил, позволяющих разным AI‑системам совместно использовать данные и функции.",
-   "use": [
-    "Попробуйте подключать к своим проектам плагины, совместимые с новым стандартом, чтобы расширить функциональность.",
-    "Следите за обновлениями платформ, которые планируют поддерживать этот стандарт, чтобы быстро адаптировать свои решения.",
-    "Если вы разрабатываете AI‑агентов, учитывайте возможность их взаимодействия с другими системами через единый протокол."
-   ],
-   "money": null,
-   "category": "Агенты",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "9c635c989ec3f5",
-   "date": "2026-12-07T20:00:00Z",
-   "addedAt": "2026-12-08T05:09:24Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-   "title_en": "Suno wants to redefine what counts as AI-generated music with new label",
-   "summary_en": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-   "pending": false,
-   "title_ru": "Suno меняет правила маркировки AI‑созданной музыки",
-   "simple": "Музыкальная платформа Suno объявила о новом лейбле, который будет указывать, что в треке использовались ИИ‑технологии, даже если их вклад был минимален. Это поможет слушателям понять степень участия искусственного интеллекта в создании музыки.",
-   "term": "AI‑генерированная музыка — композиции, созданные полностью или частично с помощью алгоритмов искусственного интеллекта.",
-   "use": [
-    "Если вы музыкант, учитывайте новый лейбл при публикации треков, чтобы быть прозрачным для аудитории.",
-    "Следите за требованиями платформ к маркировке AI‑контента, чтобы избежать проблем с авторскими правами.",
-    "Используйте AI‑инструменты для экспериментов, но помните о необходимости указывать их участие согласно новому лейблу."
-   ],
-   "money": null,
-   "category": "Применение",
    "model": "openai/gpt-oss-120b"
   }
  ]
