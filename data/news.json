@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-31T21:56:38Z",
+ "updated": "2027-01-01T02:51:35Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "3c8da843a2a499",
+   "date": "2026-12-31T23:33:36Z",
+   "addedAt": "2027-01-01T02:51:27Z",
+   "source": "Simon Willison",
+   "sourceType": "expert",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "title_en": "Grok 5 and River-1-Base",
+   "summary_en": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7. The SpaceXSI announcement has more details than we usually get from a closed frontier lab:…",
+   "pending": false,
+   "title_ru": "SpaceX представила модель Grok 5, превзошедшую конкурентов",
+   "simple": "SpaceX анонсировала новую модель Grok 5, которая по их внутренним тестам лучше существующих публичных моделей. Это может быть интересно тем, кто следит за развитием ИИ в индустрии космоса и автопроизводства.",
+   "term": "Super Intelligence — термин, обозначающий гипотетический уровень искусственного интеллекта, способный решать задачи лучше любого человека.",
+   "use": [
+    "Оцените, как новые возможности модели могут улучшить автоматизацию в вашем проекте.",
+    "Следите за публикациями SpaceX, чтобы узнать, когда модель станет доступна для тестирования.",
+    "Подумайте, какие задачи в вашей работе могут выиграть от более мощного ИИ‑моделя."
+   ],
+   "money": null,
+   "category": "Модели",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "11193879d50257",
    "date": "2026-12-31T20:56:54Z",
@@ -12865,28 +12887,6 @@
    ],
    "money": null,
    "category": "Разработка",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "b9c85b8a188201",
-   "date": "2026-12-07T23:21:34Z",
-   "addedAt": "2026-12-08T05:09:24Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-   "title_en": "Instinct and DoorDash team up for agent-led deliveries",
-   "summary_en": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-   "pending": false,
-   "title_ru": "Instinct и DoorDash запускают автоматизированные доставки через ИИ",
-   "simple": "Instinct и DoorDash объявили о совместном проекте, где искусственный интеллект будет самостоятельно заказывать и доставлять еду, например буррито. Это шаг к полной автоматизации процесса доставки.",
-   "term": "",
-   "use": [
-    "Подпишитесь на сервис, чтобы протестировать автоматический заказ еды.",
-    "Следите за новыми функциями в приложении DoorDash, которые могут упростить планирование питания.",
-    "Если вы владелец ресторана, изучите возможности интеграции с их системой для ускорения обработки заказов."
-   ],
-   "money": null,
-   "category": "Применение",
    "model": "openai/gpt-oss-120b"
   }
  ]
