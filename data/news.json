@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:51:35Z",
+ "updated": "2027-01-01T11:25:03Z",
  "failedSources": [],
  "items": [
   {
@@ -1156,6 +1156,28 @@
    ],
    "money": null,
    "category": "Исследования",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "9c96e181c4914d",
+   "date": "2026-12-27T22:15:00Z",
+   "addedAt": "2027-01-01T11:24:55Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "title_en": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "summary_en": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+   "pending": false,
+   "title_ru": "Трамп предупреждает, что ограничения экспорта чипов могут привести к конфликту из‑за Тайваня",
+   "simple": "Трамп, от имени президента США, предупредил республиканцев, что новые ограничения на экспорт полупроводников могут спровоцировать войну за Тайвань. Это важно, потому что чипы нужны для многих AI‑технологий.",
+   "term": "Полупроводниковый чип — микросхема, используемая в компьютерах и устройствах для обработки данных, в том числе в системах искусственного интеллекта.",
+   "use": [
+    "Следите за новостями о регулировании экспорта технологий, чтобы понять, как они могут влиять на ваш бизнес.",
+    "Если вы работаете с импортом или экспортом электроники, подготовьте альтернативные поставки.",
+    "Оцените, как возможные ограничения могут отразиться на стоимости и доступности AI‑оборудования."
+   ],
+   "money": null,
+   "category": "Регулирование",
    "model": "openai/gpt-oss-120b"
   },
   {
@@ -12865,28 +12887,6 @@
    ],
    "money": null,
    "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "a941d232ddf26b",
-   "date": "2026-12-07T23:57:32Z",
-   "addedAt": "2026-12-08T05:09:24Z",
-   "source": "Simon Willison",
-   "sourceType": "expert",
-   "url": "https://simonwillison.net/2026/Dec/7/llm/",
-   "title_en": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-   "summary_en": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well. The second is the llm openai endpoint command, which can be. used to run prompts against any OpenAI-compatible API endpoint in a single command. Thanks to uvx you don't…",
-   "pending": false,
-   "title_ru": "Новый CLI‑инструмент LLM с поддержкой рассуждений и OpenAI",
-   "simple": "Вышел обновлённый командный инструмент для работы с большими языковыми моделями (LLM), который показывает процесс рассуждения модели и умеет обращаться к OpenAI. Это упрощает отладку и интеграцию в проекты.",
-   "term": "LLM — крупная языковая модель, обученная предсказывать следующий токен текста.",
-   "use": [
-    "Установите последнюю версию LLM и попробуйте включить вывод reasoning‑токенов.",
-    "Подключите OpenAI endpoint, чтобы использовать мощные модели без локального обучения.",
-    "Интегрируйте LLM в свои скрипты для автоматизации задач, например генерацию текста или анализ данных."
-   ],
-   "money": null,
-   "category": "Разработка",
    "model": "openai/gpt-oss-120b"
   }
  ]
