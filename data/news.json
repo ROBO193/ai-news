@@ -1,7 +1,51 @@
 {
- "updated": "2027-01-01T11:25:03Z",
+ "updated": "2027-01-01T20:01:05Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "953292800cf8fe",
+   "date": "2027-01-01T16:56:47Z",
+   "addedAt": "2027-01-01T20:00:56Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "title_en": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "summary_en": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
+   "pending": false,
+   "title_ru": "Anthropic случайно передала данные чатов и местоположения третьей стороне",
+   "simple": "Компания Anthropic призналась, что более двух лет отправляла названия чатов и данные о местоположении пользователей в сервис Sift, предназначенный для борьбы с мошенничеством. Ошибка показала, что данные передавались без необходимости.",
+   "term": "Claude — название крупной языковой модели, разработанной Anthropic, аналогичной ChatGPT.",
+   "use": [
+    "Проверьте политику конфиденциальности сервисов, которыми пользуетесь, на предмет передачи данных третьим сторонам.",
+    "Если вы используете продукты Anthropic, уточните у провайдера, какие данные собираются и как они защищаются.",
+    "При работе с чувствительной информацией избегайте ввода личных данных в чат‑боты без уверенности в их защите."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "b9e991443f3964",
+   "date": "2027-01-01T12:00:59Z",
+   "addedAt": "2027-01-01T20:00:56Z",
+   "source": "Ars Technica",
+   "sourceType": "media",
+   "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+   "title_en": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "summary_en": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+   "pending": false,
+   "title_ru": "Physical AI: как искусственный интеллект меняет работу, войну и робототехнику",
+   "simple": "Тенденции Physical AI показывают, что ИИ всё больше интегрируется в физические процессы: от автоматизации производства до применения в военных системах и робототехнике. Это может изменить способы выполнения задач в разных отраслях.",
+   "term": "Physical AI — применение искусственного интеллекта к управлению реальными физическими объектами и процессами.",
+   "use": [
+    "Следите за новыми инструментами автоматизации, которые используют ИИ, чтобы повысить эффективность в своей работе.",
+    "Если вы занимаетесь робототехникой, изучите возможности ИИ для улучшения управления и адаптации роботов.",
+    "В бизнесе оцените, какие процессы можно оптимизировать с помощью ИИ‑управляемых систем."
+   ],
+   "money": null,
+   "category": "Применение",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "3c8da843a2a499",
    "date": "2026-12-31T23:33:36Z",
@@ -12840,50 +12884,6 @@
     "Обновляйте Windows сразу после выхода патчей, чтобы защититься от найденных уязвимостей.",
     "Если вы разработчик, изучите, как AI‑агенты могут помогать в тестировании безопасности вашего ПО.",
     "Следите за новостями о новых патчах от Microsoft, особенно если используете серверные версии Windows."
-   ],
-   "money": null,
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "9d8294588bf0e2",
-   "date": "2026-12-08T05:00:00Z",
-   "addedAt": "2026-12-08T16:52:05Z",
-   "source": "OpenAI",
-   "sourceType": "company",
-   "url": "https://openai.com/index/millennium-expands-openai-access",
-   "title_en": "Millennium expands access to OpenAI models and expertise",
-   "summary_en": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-   "pending": false,
-   "title_ru": "Millennium расширяет доступ к моделям OpenAI и экспертизе",
-   "simple": "Компания Millennium получила многолетнее соглашение, позволяющее её сотрудникам пользоваться ChatGPT и Codex. Инженеры OpenAI будут продолжать работать с командами инвестиционной фирмы, что может ускорить внедрение ИИ в финансовый сектор.",
-   "term": "ChatGPT — чат‑бот на основе большой языковой модели, генерирующий тексты по запросу пользователя.",
-   "use": [
-    "Попробуйте подключить ChatGPT к своим аналитическим процессам через Millennium, чтобы ускорить подготовку отчетов.",
-    "Обучите сотрудников базовым навыкам работы с Codex для автоматизации рутинного кода.",
-    "Следите за новостями о совместных проектах, чтобы вовремя внедрять новые ИИ‑решения в свои продукты."
-   ],
-   "money": null,
-   "category": "Модели",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "6a72d12fd233ff",
-   "date": "2026-12-08T01:25:53Z",
-   "addedAt": "2026-12-08T05:09:24Z",
-   "source": "BleepingComputer",
-   "sourceType": "media",
-   "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-   "title_en": "AARP takes systems offline over AI-related security concerns",
-   "summary_en": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
-   "pending": false,
-   "title_ru": "AARP отключает сервисы из‑за проблем с безопасностью ИИ",
-   "simple": "AARP временно вывела часть онлайн‑сервисов из‑за опасений, связанных с быстрым развитием искусственного интеллекта. Это может повлиять на доступ к аккаунтам участников.",
-   "term": "",
-   "use": [
-    "Следите за уведомлениями от AARP о восстановлении доступа.",
-    "Если вы используете их сервисы, подготовьте альтернативные способы входа.",
-    "Обратите внимание на усиление паролей и двухфакторную аутентификацию."
    ],
    "money": null,
    "category": "Безопасность",
