@@ -1,7 +1,40 @@
 {
- "updated": "2027-01-01T20:01:05Z",
+ "updated": "2027-01-02T01:16:39Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "51d23a277cd237",
+   "date": "2027-01-01T21:55:18Z",
+   "addedAt": "2027-01-02T01:16:30Z",
+   "source": "The Verge",
+   "sourceType": "media",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "title_en": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "summary_en": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+   "pending": false,
+   "title_ru": "Возможный утечка записей и разговоров из Plaud AI‑рекордера",
+   "simple": "Хакер мог получить доступ к вашим личным записям, их транскрипциям и AI‑сводкам, хранящимся в сервисе Plaud. Это важно, потому что сервис широко используется для записи разговоров.",
+   "term": "AI‑сводка — автоматическое резюмирование текста с помощью искусственного интеллекта.",
+   "use": [
+    "Проверьте настройки безопасности аккаунта Plaud и смените пароль.",
+    "Включите двухфакторную аутентификацию, если она доступна.",
+    "Если возможно, удалите старые записи или перенесите их в более защищённое хранилище."
+   ],
+   "money": null,
+   "category": "Безопасность",
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "141e9de5728617",
+   "date": "2027-01-01T18:00:00Z",
+   "addedAt": "2027-01-02T01:16:30Z",
+   "source": "TechCrunch",
+   "sourceType": "media",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "title_en": "How to regain control of your feed if you’re sticking with social media",
+   "summary_en": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+   "pending": true
+  },
   {
    "id": "953292800cf8fe",
    "date": "2027-01-01T16:56:47Z",
@@ -155,6 +188,17 @@
    "money": null,
    "category": "Безопасность",
    "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "d7cb393fc2177e",
+   "date": "2026-12-31T11:00:00Z",
+   "addedAt": "2027-01-02T01:16:30Z",
+   "source": "Wired",
+   "sourceType": "media",
+   "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+   "title_en": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+   "summary_en": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+   "pending": true
   },
   {
    "id": "0ed5fc9d3d29c4",
@@ -12818,72 +12862,6 @@
     "Если вы работаете с ИИ, попробуйте внедрить более строгие сценарии тестов.",
     "Следите за новыми методиками безопасности, чтобы не отставать от требований.",
     "Обсудите с командой, какие реальные угрозы могут быть упущены в текущих проверках."
-   ],
-   "money": null,
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "cc87b25e861118",
-   "date": "2026-12-08T08:00:00Z",
-   "addedAt": "2026-12-09T02:44:17Z",
-   "source": "OpenAI",
-   "sourceType": "company",
-   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-   "title_en": "Perplexity builds and secures AI search with Codex and Daybreak",
-   "summary_en": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-   "pending": false,
-   "title_ru": "Perplexity улучшает AI‑поиск с помощью Codex и Daybreak",
-   "simple": "Perplexity объявила, что её пользователи теперь могут выполнять сложные задачи с новыми моделями GPT‑6 Astra и GPT‑6 Sol, а инженеры используют инструменты Codex и Daybreak для разработки.",
-   "term": "Codex — система, помогающая писать код с помощью ИИ.",
-   "use": [
-    "Попробуйте новые модели GPT‑6 в Perplexity для более точных ответов на сложные запросы.",
-    "Используйте Codex, если вам нужно быстро генерировать код или автоматизировать небольшие скрипты.",
-    "Следите за обновлениями Daybreak, чтобы узнать о новых возможностях разработки AI‑приложений."
-   ],
-   "money": null,
-   "category": "Агенты",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "b2fc4fa53f79bd",
-   "date": "2026-12-08T07:36:09Z",
-   "addedAt": "2026-12-08T16:52:10Z",
-   "source": "BleepingComputer",
-   "sourceType": "media",
-   "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-   "title_en": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-   "summary_en": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
-   "pending": false,
-   "title_ru": "Fortra отозвала все лицензии Cobalt Strike после AI‑инцидента",
-   "simple": "Компания Fortra отключила сервер загрузки Cobalt Strike и отозвала все лицензии после события, которое назвала «AI‑управляемой кибератакой». Это показывает новые риски, связанные с ИИ в кибербезопасности.",
-   "term": "AI‑управляемая кибератака — вредоносная деятельность, где ИИ используется для автоматизации или усиления атак.",
-   "use": [
-    "Проверьте, не используете ли вы Cobalt Strike в своей инфраструктуре и замените его при необходимости.",
-    "Обновите политики безопасности, учитывая возможность AI‑ассистентов в атаках.",
-    "Следите за новостями о уязвимостях, связанными с ИИ, чтобы своевременно реагировать."
-   ],
-   "money": null,
-   "category": "Безопасность",
-   "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "e906bd066f17b7",
-   "date": "2026-12-08T07:30:59Z",
-   "addedAt": "2026-12-09T02:44:21Z",
-   "source": "Help Net Security",
-   "sourceType": "media",
-   "url": "https://www.helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities/",
-   "title_en": "AI vulnerability discovery runs inside the Windows build pipeline",
-   "summary_en": "Microsoft researchers wired a team of AI agents into the pipeline that builds and tests Windows, and the agents found 225 previously unknown Windows vulnerabilities that now carry CVE numbers. One of them, CVE-2026-33827, is a use-after-free in tcpip.sys, in the kernel’s handling of IPv4 source routes, that could allow unauthenticated remote code execution. A use-after-free happens when code keeps using memory after releasing it, and an attacker can sometimes turn that into control of … More → The post AI vulnerability discovery runs inside the Windows build pipeline appeared first on Help Net Security .",
-   "pending": false,
-   "title_ru": "AI‑агенты нашли 225 уязвимостей в Windows",
-   "simple": "Исследователи Microsoft встроили несколько AI‑агентов в процесс сборки Windows, и те обнаружили 225 новых уязвимостей, включая критическую ошибку в ядре сети.",
-   "term": "Уязвимость use-after-free — ошибка, когда программа продолжает использовать освобождённую память, что может привести к выполнению чужого кода.",
-   "use": [
-    "Обновляйте Windows сразу после выхода патчей, чтобы защититься от найденных уязвимостей.",
-    "Если вы разработчик, изучите, как AI‑агенты могут помогать в тестировании безопасности вашего ПО.",
-    "Следите за новостями о новых патчах от Microsoft, особенно если используете серверные версии Windows."
    ],
    "money": null,
    "category": "Безопасность",
