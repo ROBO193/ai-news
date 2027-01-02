@@ -1,7 +1,29 @@
 {
- "updated": "2027-01-02T01:16:39Z",
+ "updated": "2027-01-02T07:54:37Z",
  "failedSources": [],
  "items": [
+  {
+   "id": "e95e6495008e72",
+   "date": "2027-01-01T23:58:18Z",
+   "addedAt": "2027-01-02T07:54:28Z",
+   "source": "Simon Willison",
+   "sourceType": "expert",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "title_en": "2026 in LLMs: The year of tools in a loop",
+   "summary_en": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a lot . This post is my annual attempt to capture the key trends from the past year. It's the fourth time I've done this - see Stuff we figured out about AI in 2023 , Things we learned about LLMs in 2024 , and 2025: The year in LLMs for…",
+   "pending": false,
+   "title_ru": "2026 год: инструменты и агенты в LLM, почти весь код пишет ИИ",
+   "simple": "В 2026 году крупные лаборатории нашли прибыльную модель, благодаря которой Anthropic провела IPO на триллион долларов. Агентные программы стали обычным типом софта, а большинство кода теперь пишет ИИ, что меняет процесс разработки.",
+   "term": "Агент — программа, которая самостоятельно принимает решения и взаимодействует с другими сервисами, используя большие языковые модели.",
+   "use": [
+    "Попробуйте интегрировать готовые агентные решения в свои проекты, чтобы автоматизировать рутинные задачи.",
+    "Изучите возможности автогенерации кода с помощью LLM, чтобы ускорить разработку.",
+    "Следите за новыми инструментами‑плагинами, которые позволяют связывать ИИ с вашими сервисами."
+   ],
+   "money": null,
+   "category": "Разработка",
+   "model": "openai/gpt-oss-120b"
+  },
   {
    "id": "51d23a277cd237",
    "date": "2027-01-01T21:55:18Z",
@@ -23,17 +45,6 @@
    "money": null,
    "category": "Безопасность",
    "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "141e9de5728617",
-   "date": "2027-01-01T18:00:00Z",
-   "addedAt": "2027-01-02T01:16:30Z",
-   "source": "TechCrunch",
-   "sourceType": "media",
-   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
-   "title_en": "How to regain control of your feed if you’re sticking with social media",
-   "summary_en": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
-   "pending": true
   },
   {
    "id": "953292800cf8fe",
@@ -188,17 +199,6 @@
    "money": null,
    "category": "Безопасность",
    "model": "openai/gpt-oss-120b"
-  },
-  {
-   "id": "d7cb393fc2177e",
-   "date": "2026-12-31T11:00:00Z",
-   "addedAt": "2027-01-02T01:16:30Z",
-   "source": "Wired",
-   "sourceType": "media",
-   "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
-   "title_en": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
-   "summary_en": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
-   "pending": true
   },
   {
    "id": "0ed5fc9d3d29c4",
